@@ -40,6 +40,9 @@ jobs:
         with:
           # La version vient de go.mod : une seule source de vérité.
           go-version-file: go.mod
+          # Sans check-latest, setup-go prend la version 1.x déjà présente sur
+          # le runner, parfois en retard d'un correctif sur la dernière.
+          check-latest: true
           # Le module n'a aucune dépendance, donc pas de go.sum : le cache
           # n'aurait rien à restaurer et se contenterait d'avertir.
           cache: false

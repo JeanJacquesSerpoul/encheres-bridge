@@ -1940,31 +1940,31 @@
   "id": "2C.2D.2NT.5NT",
   "seq": "2C 2D 2NT",
   "call": "5NT",
-  "cond": "(balanced or semibalanced) and hl >= 15 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and hl >= 14 and S < 4 and H < 4",
   "forcing": "INV",
-  "meaning": "15+ HL régulier : proposition de grand chelem",
-  "meaning_en": "15+ HL balanced: grand-slam invitation",
-  "status": "sef"
+  "meaning": "14+ HL régulier : proposition de grand chelem",
+  "meaning_en": "14+ HL balanced: grand-slam invitation",
+  "status": "choix"
  },
  {
   "id": "2C.2D.2NT.6NT",
   "seq": "2C 2D 2NT",
   "call": "6NT",
-  "cond": "(balanced or semibalanced) and 12 <= hl <= 14 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and 11 <= hl <= 13 and S < 4 and H < 4",
   "forcing": "SO",
-  "meaning": "12-14 HL régulier : petit chelem",
-  "meaning_en": "12-14 HL balanced: small slam",
-  "status": "sef"
+  "meaning": "11-13 HL régulier : petit chelem",
+  "meaning_en": "11-13 HL balanced: small slam",
+  "status": "choix"
  },
  {
   "id": "2C.2D.2NT.4NT",
   "seq": "2C 2D 2NT",
   "call": "4NT",
-  "cond": "(balanced or semibalanced) and hl == 11 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and hl == 10 and S < 4 and H < 4",
   "forcing": "INV",
-  "meaning": "11 HL régulier : proposition de petit chelem",
-  "meaning_en": "11 HL balanced: small-slam invitation",
-  "status": "sef"
+  "meaning": "10 HL régulier : proposition de petit chelem",
+  "meaning_en": "10 HL balanced: small-slam invitation",
+  "status": "choix"
  },
  {
   "id": "2NT.r.5NT",
@@ -38686,6 +38686,46 @@
   "status": "infere"
  },
  {
+  "id": "1H.2C.x.6NT",
+  "seq": "1H 2C 2H|2H|3C",
+  "call": "6NT",
+  "cond": "hcp >= 18 and H <= 2",
+  "forcing": "SO",
+  "meaning": "18+ H face à l'ouverture : petit chelem à SA",
+  "meaning_en": "18+ HCP opposite the opening: small slam in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "1H.2D.x.6NT",
+  "seq": "1H 2D 2H|2H|3D",
+  "call": "6NT",
+  "cond": "hcp >= 18 and H <= 2",
+  "forcing": "SO",
+  "meaning": "18+ H face à l'ouverture : petit chelem à SA",
+  "meaning_en": "18+ HCP opposite the opening: small slam in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "1S.2C.x.6NT",
+  "seq": "1S 2C 2S|2H|3C",
+  "call": "6NT",
+  "cond": "hcp >= 18 and S <= 2",
+  "forcing": "SO",
+  "meaning": "18+ H face à l'ouverture : petit chelem à SA",
+  "meaning_en": "18+ HCP opposite the opening: small slam in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "1S.2D.x.6NT",
+  "seq": "1S 2D 2S|2H|3D",
+  "call": "6NT",
+  "cond": "hcp >= 18 and S <= 2",
+  "forcing": "SO",
+  "meaning": "18+ H face à l'ouverture : petit chelem à SA",
+  "meaning_en": "18+ HCP opposite the opening: small slam in notrump",
+  "status": "infere"
+ },
+ {
   "id": "1H.2C.x.3NT",
   "seq": "1H 2C 2H|2H|3C",
   "call": "3NT",
@@ -38993,6 +39033,36 @@
   "forcing": "SO",
   "meaning": "Manche dans la majeure",
   "meaning_en": "Game in the major",
+  "status": "infere"
+ },
+ {
+  "id": "1H.1S.3H.6NT",
+  "seq": "1H 1S 3H",
+  "call": "6NT",
+  "cond": "hcp >= 16 and H >= 2",
+  "forcing": "SO",
+  "meaning": "16+ H face au saut de l'ouvreur : petit chelem à SA",
+  "meaning_en": "16+ HCP opposite opener's jump rebid: small slam in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "1C|1D.1H|1S.3C.6NT",
+  "seq": "1C|1D 1H|1S 3C",
+  "call": "6NT",
+  "cond": "hcp >= 16 and C >= 2",
+  "forcing": "SO",
+  "meaning": "16+ H face au saut de l'ouvreur : petit chelem à SA",
+  "meaning_en": "16+ HCP opposite opener's jump rebid: small slam in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "1C|1D.1H|1S.3D.6NT",
+  "seq": "1C|1D 1H|1S 3D",
+  "call": "6NT",
+  "cond": "hcp >= 16 and D >= 2",
+  "forcing": "SO",
+  "meaning": "16+ H face au saut de l'ouvreur : petit chelem à SA",
+  "meaning_en": "16+ HCP opposite opener's jump rebid: small slam in notrump",
   "status": "infere"
  },
  {
@@ -41174,6 +41244,138 @@
   "meaning": "Majeure 6e, 4e couleur et courte : la manche à la couleur plutôt que 3SA",
   "meaning_en": "Six-card major, a side four-card suit and a shortness: game in the suit rather than 3NT",
   "status": "infere"
+ },
+ {
+  "id": "fa.1H.4H.bw",
+  "seq": "1H 2C|2D * 4H",
+  "call": "4NT",
+  "cond": "hcp >= 17 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Réserves face à l'arrivée rapide : Blackwood",
+  "meaning_en": "Extras opposite the fast arrival: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "fa.1S.4S.bw",
+  "seq": "1S 2C|2D|2H * 4S",
+  "call": "4NT",
+  "cond": "hcp >= 17 and (true)",
+  "forcing": "ASK",
+  "meaning": "Réserves face à l'arrivée rapide : Blackwood",
+  "meaning_en": "Extras opposite the fast arrival: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "fa.1S.4H.bw",
+  "seq": "1S 2H * 4H",
+  "call": "4NT",
+  "cond": "hcp >= 17 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Réserves face à l'arrivée rapide : Blackwood",
+  "meaning_en": "Extras opposite the fast arrival: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "o.1C.4H.bw",
+  "seq": "1C 4H",
+  "call": "4NT",
+  "cond": "hcp >= 16 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Ouverture forte face au semi-barrage : Blackwood",
+  "meaning_en": "Strong opening opposite the semi-preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "o.1C.4S.bw",
+  "seq": "1C 4S",
+  "call": "4NT",
+  "cond": "hcp >= 16 and (true)",
+  "forcing": "ASK",
+  "meaning": "Ouverture forte face au semi-barrage : Blackwood",
+  "meaning_en": "Strong opening opposite the semi-preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "o.1D.4H.bw",
+  "seq": "1D 4H",
+  "call": "4NT",
+  "cond": "hcp >= 16 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Ouverture forte face au semi-barrage : Blackwood",
+  "meaning_en": "Strong opening opposite the semi-preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "o.1D.4S.bw",
+  "seq": "1D 4S",
+  "call": "4NT",
+  "cond": "hcp >= 16 and (true)",
+  "forcing": "ASK",
+  "meaning": "Ouverture forte face au semi-barrage : Blackwood",
+  "meaning_en": "Strong opening opposite the semi-preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "js.1C|1D 2H.3NT.r.bw",
+  "seq": "1C|1D 2H 3NT 4H",
+  "call": "4NT",
+  "cond": "hcp >= 12 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Fit face à la réponse à saut (16+) : Blackwood",
+  "meaning_en": "Fit opposite the jump response (16+): Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "js.1C|1D 2S.3NT.r.bw",
+  "seq": "1C|1D 2S 3NT 4S",
+  "call": "4NT",
+  "cond": "hcp >= 12 and (true)",
+  "forcing": "ASK",
+  "meaning": "Fit face à la réponse à saut (16+) : Blackwood",
+  "meaning_en": "Fit opposite the jump response (16+): Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "js.1H 2S.3NT.r.bw",
+  "seq": "1H 2S 3NT 4S",
+  "call": "4NT",
+  "cond": "hcp >= 12 and (true)",
+  "forcing": "ASK",
+  "meaning": "Fit face à la réponse à saut (16+) : Blackwood",
+  "meaning_en": "Fit opposite the jump response (16+): Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "js.1S 3H.3NT.r.bw",
+  "seq": "1S 3H 3NT 4H",
+  "call": "4NT",
+  "cond": "hcp >= 12 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Fit face à la réponse à saut (16+) : Blackwood",
+  "meaning_en": "Fit opposite the jump response (16+): Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
  },
  {
   "id": "gen.end.pass",

@@ -985,34 +985,34 @@
 # A.6 Ouverture de 2SA (et 2♣ – 2♦ – 2SA)
 # ======================================================================
 # en: A.6 2NT opening (and 2♣ – 2♦ – 2NT)
-# Les mêmes règles s'appliquent après 2♣ – 2♦ – 2SA (22-23 HL) : `seq` est une liste. Seules les propositions de chelem à SA ont leurs propres règles, aux zones décalées d'un point.
-# en: The same rules apply after 2♣ – 2♦ – 2NT (22-23 HL): `seq` is a list. Only the notrump slam bids have their own rules, with ranges one point lower.
-# Après 2♣ – 2♦ – 2SA (22-23 HL), les zones du répondant sont décalées de 1 point(s) vers le bas.
-# en: After 2♣ – 2♦ – 2NT (22-23 HL), responder's ranges move down by 1 point(s).
+# Les mêmes règles s'appliquent après 2♣ – 2♦ – 2SA (22-23 HL) : `seq` est une liste. Seules les propositions de chelem à SA ont leurs propres règles, aux zones décalées de deux points.
+# en: The same rules apply after 2♣ – 2♦ – 2NT (22-23 HL): `seq` is a list. Only the notrump slam bids have their own rules, with ranges two points lower.
+# Après 2♣ – 2♦ – 2SA (22-23 HL, deux points de plus que 2SA), les zones du répondant sont décalées de 2 points vers le bas.
+# en: After 2♣ – 2♦ – 2NT (22-23 HL, two points more than 2NT), responder's ranges move down by 2 points.
 - id: 2C.2D.2NT.5NT
   seq: "2C 2D 2NT"
   call: 5NT
-  cond: "(balanced or semibalanced) and hl >= 15 and S < 4 and H < 4"
+  cond: "(balanced or semibalanced) and hl >= 14 and S < 4 and H < 4"
   forcing: INV
-  meaning: "15+ HL régulier : proposition de grand chelem"
-  meaning_en: "15+ HL balanced: grand-slam invitation"
-  status: sef
+  meaning: "14+ HL régulier : proposition de grand chelem"
+  meaning_en: "14+ HL balanced: grand-slam invitation"
+  status: choix
 - id: 2C.2D.2NT.6NT
   seq: "2C 2D 2NT"
   call: 6NT
-  cond: "(balanced or semibalanced) and 12 <= hl <= 14 and S < 4 and H < 4"
+  cond: "(balanced or semibalanced) and 11 <= hl <= 13 and S < 4 and H < 4"
   forcing: SO
-  meaning: "12-14 HL régulier : petit chelem"
-  meaning_en: "12-14 HL balanced: small slam"
-  status: sef
+  meaning: "11-13 HL régulier : petit chelem"
+  meaning_en: "11-13 HL balanced: small slam"
+  status: choix
 - id: 2C.2D.2NT.4NT
   seq: "2C 2D 2NT"
   call: 4NT
-  cond: "(balanced or semibalanced) and hl == 11 and S < 4 and H < 4"
+  cond: "(balanced or semibalanced) and hl == 10 and S < 4 and H < 4"
   forcing: INV
-  meaning: "11 HL régulier : proposition de petit chelem"
-  meaning_en: "11 HL balanced: small-slam invitation"
-  status: sef
+  meaning: "10 HL régulier : proposition de petit chelem"
+  meaning_en: "10 HL balanced: small-slam invitation"
+  status: choix
 - id: 2NT.r.5NT
   seq: "2NT"
   call: 5NT
@@ -13936,6 +13936,15 @@
   meaning: "Fit, 11-12"
   meaning_en: "Fit, 11-12"
   status: infere
+- id: "{o}.2{m}.x.6NT"
+  for: [{o: 1H, M: H, m: C}, {o: 1H, M: H, m: D}, {o: 1S, M: S, m: C}, {o: 1S, M: S, m: D}]
+  seq: "{o} 2{m} 2{M}|2H|3{m}"
+  call: 6NT
+  cond: "hcp >= 18 and {M} <= 2"
+  forcing: SO
+  meaning: "18+ H face à l'ouverture : petit chelem à SA"
+  meaning_en: "18+ HCP opposite the opening: small slam in notrump"
+  status: infere
 - id: "{o}.2{m}.x.3NT"
   for: [{o: 1H, M: H, m: C}, {o: 1H, M: H, m: D}, {o: 1S, M: S, m: C}, {o: 1S, M: S, m: D}]
   seq: "{o} 2{m} 2{M}|2H|3{m}"
@@ -14030,6 +14039,15 @@
   forcing: SO
   meaning: "Manche dans la majeure"
   meaning_en: "Game in the major"
+  status: infere
+- id: "{o}.{r}.3{X}.6NT"
+  for: [{o: 1H, r: 1S, X: H}, {o: "1C|1D", r: "1H|1S", X: C}, {o: "1C|1D", r: "1H|1S", X: D}]
+  seq: "{o} {r} 3{X}"
+  call: 6NT
+  cond: "hcp >= 16 and {X} >= 2"
+  forcing: SO
+  meaning: "16+ H face au saut de l'ouvreur : petit chelem à SA"
+  meaning_en: "16+ HCP opposite opener's jump rebid: small slam in notrump"
   status: infere
 - id: "{o}.{r}.3{X}.3NT"
   for: [{o: 1H, r: 1S, X: H}, {o: 1H, r: 1NT, X: H}, {o: 1S, r: 1NT, X: S}, {o: "1C|1D", r: "1H|1S", X: C}, {o: "1C|1D", r: "1H|1S", X: D}]
@@ -14812,6 +14830,47 @@
   meaning: "Majeure 6e, 4e couleur et courte : la manche à la couleur plutôt que 3SA"
   meaning_en: "Six-card major, a side four-card suit and a shortness: game in the suit rather than 3NT"
   status: infere
+
+# --- 2 sur 1 et arrivée rapide à la manche en majeure : l'ouvreur qui a des réserves demande les clés plutôt que de passer
+# en: 2-over-1 and fast arrival at game in a major: an opener with extras asks for keycards rather than passing
+- id: "fa.1{O}.4{M}.bw"
+  for: [{O: H, M: H, r: "2C|2D", km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {O: S, M: S, r: "2C|2D|2H", km: "true"}, {O: S, M: H, r: "2H", km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}]
+  seq: "1{O} {r} * 4{M}"
+  call: 4NT
+  cond: "hcp >= 17 and ({km})"
+  forcing: ASK
+  meaning: "Réserves face à l'arrivée rapide : Blackwood"
+  meaning_en: "Extras opposite the fast arrival: Blackwood"
+  status: infere
+  alert: true
+  trump: "{M}"
+
+# --- 1m – 4M (semi-barrage, 10 H au plus) : l'ouvreur fort demande les clés
+# en: 1m – 4M (semi-preempt, 10 HCP at most): a strong opener asks for keycards
+- id: "o.1{m}.4{M}.bw"
+  for: [{m: C, M: H, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {m: C, M: S, km: "true"}, {m: D, M: H, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {m: D, M: S, km: "true"}]
+  seq: "1{m} 4{M}"
+  call: 4NT
+  cond: "hcp >= 16 and ({km})"
+  forcing: ASK
+  meaning: "Ouverture forte face au semi-barrage : Blackwood"
+  meaning_en: "Strong opening opposite the semi-preempt: Blackwood"
+  status: infere
+  alert: true
+  trump: "{M}"
+# --- réponse à saut (16+, 6 cartes), 3SA, puis la manche dans la majeure du répondant : l'ouvreur demande les clés
+# en: jump response (16+, six cards), 3NT, then game in responder's major: opener asks for keycards
+- id: "js.{s}.3NT.r.bw"
+  for: [{s: "1C|1D 2H", X: H, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {s: "1C|1D 2S", X: S, km: "true"}, {s: "1H 2S", X: S, km: "true"}, {s: "1S 3H", X: H, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}]
+  seq: "{s} 3NT 4{X}"
+  call: 4NT
+  cond: "hcp >= 12 and ({km})"
+  forcing: ASK
+  meaning: "Fit face à la réponse à saut (16+) : Blackwood"
+  meaning_en: "Fit opposite the jump response (16+): Blackwood"
+  status: infere
+  alert: true
+  trump: "{X}"
 
 # --- fin générique : après une manche ou un chelem, on passe
 # en: generic end: after a game or a slam, pass

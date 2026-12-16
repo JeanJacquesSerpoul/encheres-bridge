@@ -1,5 +1,5 @@
 # ── Stage 1: Build ──────────────────────────────────────────────────────────
-FROM golang:1.22-alpine AS builder
+FROM golang:1.27-alpine AS builder
 
 WORKDIR /src
 
@@ -15,7 +15,7 @@ RUN mkdir /out && CGO_ENABLED=0 GOOS=linux GOARCH=amd64 \
     go build -ldflags "-s -w" -o /out/openrouter_proxy .
 
 # ── Stage 2: Runtime ────────────────────────────────────────────────────────
-FROM alpine:3.19
+FROM alpine:3.25
 
 # ca-certificates: required for TLS calls to openrouter.ai
 RUN apk add --no-cache ca-certificates

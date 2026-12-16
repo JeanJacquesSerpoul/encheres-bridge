@@ -738,10 +738,10 @@
    "1NT (X) 4NT"
   ],
   "call": "6NT",
-  "cond": "hl >= 15",
+  "cond": "hl >= 16",
   "forcing": "SO",
-  "meaning": "15-17 HL : accepte le petit chelem",
-  "meaning_en": "15-17 HL: accepts the small-slam invitation",
+  "meaning": "16-17 HL : accepte le petit chelem",
+  "meaning_en": "16-17 HL: accepts the small-slam invitation",
   "status": "choix"
  },
  {
@@ -1940,7 +1940,7 @@
   "id": "2C.2D.2NT.5NT",
   "seq": "2C 2D 2NT",
   "call": "5NT",
-  "cond": "balanced and hl >= 15 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and hl >= 15 and S < 4 and H < 4",
   "forcing": "INV",
   "meaning": "15+ HL régulier : proposition de grand chelem",
   "meaning_en": "15+ HL balanced: grand-slam invitation",
@@ -1950,7 +1950,7 @@
   "id": "2C.2D.2NT.6NT",
   "seq": "2C 2D 2NT",
   "call": "6NT",
-  "cond": "balanced and 12 <= hl <= 14 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and 12 <= hl <= 14 and S < 4 and H < 4",
   "forcing": "SO",
   "meaning": "12-14 HL régulier : petit chelem",
   "meaning_en": "12-14 HL balanced: small slam",
@@ -1960,7 +1960,7 @@
   "id": "2C.2D.2NT.4NT",
   "seq": "2C 2D 2NT",
   "call": "4NT",
-  "cond": "balanced and hl == 11 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and hl == 11 and S < 4 and H < 4",
   "forcing": "INV",
   "meaning": "11 HL régulier : proposition de petit chelem",
   "meaning_en": "11 HL balanced: small-slam invitation",
@@ -1970,7 +1970,7 @@
   "id": "2NT.r.5NT",
   "seq": "2NT",
   "call": "5NT",
-  "cond": "balanced and hl >= 16 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and hl >= 16 and S < 4 and H < 4",
   "forcing": "INV",
   "meaning": "16+ HL régulier : proposition de grand chelem",
   "meaning_en": "16+ HL balanced: grand-slam invitation",
@@ -1980,7 +1980,7 @@
   "id": "2NT.r.6NT",
   "seq": "2NT",
   "call": "6NT",
-  "cond": "balanced and 13 <= hl <= 15 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and 13 <= hl <= 15 and S < 4 and H < 4",
   "forcing": "SO",
   "meaning": "13-15 HL régulier : petit chelem",
   "meaning_en": "13-15 HL balanced: small slam",
@@ -1990,7 +1990,7 @@
   "id": "2NT.r.4NT",
   "seq": "2NT",
   "call": "4NT",
-  "cond": "balanced and hl == 12 and S < 4 and H < 4",
+  "cond": "(balanced or semibalanced) and hl == 12 and S < 4 and H < 4",
   "forcing": "INV",
   "meaning": "12 HL régulier : proposition de petit chelem",
   "meaning_en": "12 HL balanced: small-slam invitation",
@@ -2505,15 +2505,15 @@
  {
   "id": "2NT.end2.pass",
   "seq": [
-   "2NT 3NT|4NT|5NT",
-   "2C 2D 2NT 3NT|4NT|5NT",
-   "2D 2H|2S 2NT 3NT|4NT|5NT"
+   "2NT 3NT",
+   "2C 2D 2NT 3NT",
+   "2D 2H|2S 2NT 3NT"
   ],
   "call": "P",
   "cond": "true",
   "forcing": "NF",
-  "meaning": "Fin (sur 4SA/5SA : l'ouvreur maximum peut accepter, non codé)",
-  "meaning_en": "End (over 4NT/5NT: a maximum opener may accept, not coded)",
+  "meaning": "Fin (sur 4SA/5SA quantitatifs, l'ouvreur répond plus bas : q.2NT.*)",
+  "meaning_en": "End (over quantitative 4NT/5NT, opener answers further down: q.2NT.*)",
   "status": "infere"
  },
  {

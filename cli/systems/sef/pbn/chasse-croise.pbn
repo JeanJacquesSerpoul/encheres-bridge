@@ -900,3 +900,378 @@
 1NT {15-17 HL regulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 3-3-3-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 3-3-3-4.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 12H (12 HL), 4-5-3-1. | Stayman (5-4 in the majors, 6+ HCP). Here 12 HCP (12 HL), 4-5-3-1.} Pass
 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 3-3-3-4. | Stayman: no 4-card major. Here 15 HCP (15 HL), 3-3-3-4.} Pass 3S {Chasse-croise : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 12H (12 HL), 4-5-3-1. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 12 HCP (12 HL), 4-5-3-1.} Pass
 4H {Fit 5-3 dans la majeure 5e du repondant. Ici 15H (15 HL), 3-3-3-4. | 5-3 fit in responder's 5-card major. Here 15 HCP (15 HL), 3-3-3-4.} Pass Pass {Contrat final atteint (defaut). Ici 12H (12 HL), 4-5-3-1. | Final contract reached (default). Here 12 HCP (12 HL), 4-5-3-1.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T4.K43.AKQ87.Q74 Q52.AJ87.J94.JT2 AKJ83.T962.6.A53 976.Q5.T532.K986"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 2-3-5-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 2-3-5-3.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 12H (13 HL), 5-4-1-3. | Stayman (5-4 in the majors, 6+ HCP). Here 12 HCP (13 HL), 5-4-1-3.} Pass
+2D {Stayman : pas de majeure 4e. Ici 14H (15 HL), 2-3-5-3. | Stayman: no 4-card major. Here 14 HCP (15 HL), 2-3-5-3.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 12H (13 HL), 5-4-1-3. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 12 HCP (13 HL), 5-4-1-3.} Pass
+3NT {Pas de fit. Ici 14H (15 HL), 2-3-5-3. | No fit. Here 14 HCP (15 HL), 2-3-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 5-4-1-3. | Final contract reached (default). Here 12 HCP (13 HL), 5-4-1-3.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:AKQ.872.AQJ3.654 JT9.53.T976.JT97 8652.AKJT9.2.K82 743.Q64.K854.AQ3"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (16 HL), 3-3-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (16 HL), 3-3-4-3.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (12 HL), 4-5-1-3. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (12 HL), 4-5-1-3.} Pass
+2D {Stayman : pas de majeure 4e. Ici 16H (16 HL), 3-3-4-3. | Stayman: no 4-card major. Here 16 HCP (16 HL), 3-3-4-3.} Pass 3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (12 HL), 4-5-1-3. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (12 HL), 4-5-1-3.} Pass
+4H {Fit 5-3 dans la majeure 5e du répondant. Ici 16H (16 HL), 3-3-4-3. | 5-3 fit in responder's 5-card major. Here 16 HCP (16 HL), 3-3-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 4-5-1-3. | Final contract reached (default). Here 11 HCP (12 HL), 4-5-1-3.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:64.763.9852.T762 QT5.AKT.KJ63.Q83 A82.984.T74.AKJ5 KJ973.QJ52.AQ.94"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 3-3-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 3-3-4-3.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 13H (13 HL), 5-4-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 13 HCP (13 HL), 5-4-2-2.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 3-3-4-3. | Stayman: no 4-card major. Here 15 HCP (15 HL), 3-3-4-3.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 13H (13 HL), 5-4-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 13 HCP (13 HL), 5-4-2-2.}
+Pass 4S {Fit 5-3 dans la majeure 5e du répondant. Ici 15H (15 HL), 3-3-4-3. | 5-3 fit in responder's 5-card major. Here 15 HCP (15 HL), 3-3-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 5-4-2-2. | Final contract reached (default). Here 13 HCP (13 HL), 5-4-2-2.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:K86.K987.QJ764.T T53.JT.A85.AKQ83 Q74.A6.KT2.97542 AJ92.Q5432.93.J6"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 3-2-3-5. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 3-2-3-5.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 8H (8 HL), 4-5-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 8 HCP (8 HL), 4-5-2-2.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 14H (15 HL), 3-2-3-5. | Stayman: no 4-card major. Here 14 HCP (15 HL), 3-2-3-5.} Pass 3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 8H (8 HL), 4-5-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 8 HCP (8 HL), 4-5-2-2.}
+Pass 3NT {Pas de fit. Ici 14H (15 HL), 3-2-3-5. | No fit. Here 14 HCP (15 HL), 3-2-3-5.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 4-5-2-2. | Final contract reached (default). Here 8 HCP (8 HL), 4-5-2-2.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:832.Q864.QJT4.T5 KJ965.A952..K872 T4.JT3.A9532.A96 AQ7.K7.K876.QJ43"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 3-2-4-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 3-2-4-4.}
+Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (12 HL), 5-4-0-4. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (12 HL), 5-4-0-4.} Pass 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 3-2-4-4. | Stayman: no 4-card major. Here 15 HCP (15 HL), 3-2-4-4.}
+Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (12 HL), 5-4-0-4. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (12 HL), 5-4-0-4.} Pass 4S {Fit 5-3 dans la majeure 5e du répondant. Ici 15H (15 HL), 3-2-4-4. | 5-3 fit in responder's 5-card major. Here 15 HCP (15 HL), 3-2-4-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 5-4-0-4. | Final contract reached (default). Here 11 HCP (12 HL), 5-4-0-4.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:7.Q85.K9854.JT92 KT.JT2.QJ2.AK543 QJ852.A96.63.Q76 A9643.K743.AT7.8"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 2-3-3-5. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 2-3-3-5.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (11 HL), 5-4-3-1. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (11 HL), 5-4-3-1.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 14H (15 HL), 2-3-3-5. | Stayman: no 4-card major. Here 14 HCP (15 HL), 2-3-3-5.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (11 HL), 5-4-3-1. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (11 HL), 5-4-3-1.}
+Pass 3NT {Pas de fit. Ici 14H (15 HL), 2-3-3-5. | No fit. Here 14 HCP (15 HL), 2-3-3-5.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 5-4-3-1. | Final contract reached (default). Here 11 HCP (11 HL), 5-4-3-1.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:6.743.KJ62.Q8752 A7.K82.A975.KJ43 JT985.QJT.84.A96 KQ432.A965.QT3.T"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 2-3-4-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 2-3-4-4.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (12 HL), 5-4-3-1. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (12 HL), 5-4-3-1.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 2-3-4-4. | Stayman: no 4-card major. Here 15 HCP (15 HL), 2-3-4-4.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (12 HL), 5-4-3-1. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (12 HL), 5-4-3-1.}
+Pass 3NT {Pas de fit. Ici 15H (15 HL), 2-3-4-4. | No fit. Here 15 HCP (15 HL), 2-3-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 5-4-3-1. | Final contract reached (default). Here 11 HCP (12 HL), 5-4-3-1.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:JT982.A832.A.752 753.7.KJT854.K84 K64.KQ5.Q732.AJ6 AQ.JT964.96.QT93"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 3-3-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 3-3-4-3.} Pass
+2C {Stayman (5-4 majeur, 6+ H). Ici 9H (8 HL), 5-4-1-3. | Stayman (5-4 in the majors, 6+ HCP). Here 9 HCP (8 HL), 5-4-1-3.} Pass 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 3-3-4-3. | Stayman: no 4-card major. Here 15 HCP (15 HL), 3-3-4-3.} Pass
+3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 9H (8 HL), 5-4-1-3. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 9 HCP (8 HL), 5-4-1-3.} Pass 4S {Fit 5-3 dans la majeure 5e du répondant. Ici 15H (15 HL), 3-3-4-3. | 5-3 fit in responder's 5-card major. Here 15 HCP (15 HL), 3-3-4-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 9H (8 HL), 5-4-1-3. | Final contract reached (default). Here 9 HCP (8 HL), 5-4-1-3.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:KJ43.AJT96.J83.2 QT65.3.974.AQT75 A7.Q75.AKQ6.9643 982.K842.T52.KJ8"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 2-3-4-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 2-3-4-4.} Pass
+2C {Stayman (5-4 majeur, 6+ H). Ici 10H (11 HL), 4-5-3-1. | Stayman (5-4 in the majors, 6+ HCP). Here 10 HCP (11 HL), 4-5-3-1.} Pass 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 2-3-4-4. | Stayman: no 4-card major. Here 15 HCP (15 HL), 2-3-4-4.} Pass
+3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 10H (11 HL), 4-5-3-1. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 10 HCP (11 HL), 4-5-3-1.} Pass 4H {Fit 5-3 dans la majeure 5e du répondant. Ici 15H (15 HL), 2-3-4-4. | 5-3 fit in responder's 5-card major. Here 15 HCP (15 HL), 2-3-4-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 10H (11 HL), 4-5-3-1. | Final contract reached (default). Here 10 HCP (11 HL), 4-5-3-1.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:J2.J32.KJ9.98653 Q76.KT.AT76.AKJT T93.A985.Q832.72 AK854.Q764.54.Q4"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 17H (17 HL), 3-2-4-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 17 HCP (17 HL), 3-2-4-4.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (12 HL), 5-4-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (12 HL), 5-4-2-2.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 17H (17 HL), 3-2-4-4. | Stayman: no 4-card major. Here 17 HCP (17 HL), 3-2-4-4.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (12 HL), 5-4-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (12 HL), 5-4-2-2.}
+Pass 4S {Fit 5-3 dans la majeure 5e du répondant. Ici 17H (17 HL), 3-2-4-4. | 5-3 fit in responder's 5-card major. Here 17 HCP (17 HL), 3-2-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 5-4-2-2. | Final contract reached (default). Here 11 HCP (12 HL), 5-4-2-2.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:865.Q876.Q73.K97 AQJ.52.A84.AJ654 T94.94.K52.QT832 K732.AKJT3.JT96."]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (17 HL), 3-2-3-5. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (17 HL), 3-2-3-5.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 12H (13 HL), 4-5-4-0. | Stayman (5-4 in the majors, 6+ HCP). Here 12 HCP (13 HL), 4-5-4-0.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 16H (17 HL), 3-2-3-5. | Stayman: no 4-card major. Here 16 HCP (17 HL), 3-2-3-5.} Pass 3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 12H (13 HL), 4-5-4-0. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 12 HCP (13 HL), 4-5-4-0.}
+Pass 3NT {Pas de fit. Ici 16H (17 HL), 3-2-3-5. | No fit. Here 16 HCP (17 HL), 3-2-3-5.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 4-5-4-0. | Final contract reached (default). Here 12 HCP (13 HL), 4-5-4-0.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:62.K52.AKQ7.AJ73 AT8.J63.9.KT9865 K9543.AQ74.T.Q42 QJ7.T98.J865432."]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 17H (17 HL), 2-3-4-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 17 HCP (17 HL), 2-3-4-4.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (11 HL), 5-4-1-3. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (11 HL), 5-4-1-3.} Pass
+2D {Stayman : pas de majeure 4e. Ici 17H (17 HL), 2-3-4-4. | Stayman: no 4-card major. Here 17 HCP (17 HL), 2-3-4-4.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (11 HL), 5-4-1-3. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (11 HL), 5-4-1-3.} Pass
+3NT {Pas de fit. Ici 17H (17 HL), 2-3-4-4. | No fit. Here 17 HCP (17 HL), 2-3-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 5-4-1-3. | Final contract reached (default). Here 11 HCP (11 HL), 5-4-1-3.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:JT63.KQ8.JT63.92 AKQ72.6543.Q5.65 54.AT2.A874.T874 98.J97.K92.AKQJ3"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 2-3-3-5. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 2-3-3-5.}
+Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 11H (12 HL), 5-4-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 11 HCP (12 HL), 5-4-2-2.} Pass 2D {Stayman : pas de majeure 4e. Ici 14H (15 HL), 2-3-3-5. | Stayman: no 4-card major. Here 14 HCP (15 HL), 2-3-3-5.}
+Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 11H (12 HL), 5-4-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 11 HCP (12 HL), 5-4-2-2.} Pass 3NT {Pas de fit. Ici 14H (15 HL), 2-3-3-5. | No fit. Here 14 HCP (15 HL), 2-3-3-5.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 5-4-2-2. | Final contract reached (default). Here 11 HCP (12 HL), 5-4-2-2.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:J6.Q65.AJ4.QT965 AQ92.T8432.Q8.87 K853.J7.K6532.43 T74.AK9.T97.AKJ2"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 3-3-3-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 3-3-3-4.}
+Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 8H (8 HL), 4-5-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 8 HCP (8 HL), 4-5-2-2.} Pass 2D {Stayman : pas de majeure 4e. Ici 15H (15 HL), 3-3-3-4. | Stayman: no 4-card major. Here 15 HCP (15 HL), 3-3-3-4.}
+Pass 3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 8H (8 HL), 4-5-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 8 HCP (8 HL), 4-5-2-2.} Pass 4H {Fit 5-3 dans la majeure 5e du répondant. Ici 15H (15 HL), 3-3-3-4. | 5-3 fit in responder's 5-card major. Here 15 HCP (15 HL), 3-3-3-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 4-5-2-2. | Final contract reached (default). Here 8 HCP (8 HL), 4-5-2-2.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:82.5.AJT8.KT8763 Q4.KT6.KQ962.AQ9 JT973.8743.75.J4 AK65.AQJ92.43.52"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (17 HL), 2-3-5-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (17 HL), 2-3-5-3.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 14H (15 HL), 4-5-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 14 HCP (15 HL), 4-5-2-2.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 16H (17 HL), 2-3-5-3. | Stayman: no 4-card major. Here 16 HCP (17 HL), 2-3-5-3.} Pass 3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 14H (15 HL), 4-5-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 14 HCP (15 HL), 4-5-2-2.}
+Pass 4H {Fit 5-3 dans la majeure 5e du répondant. Ici 16H (17 HL), 2-3-5-3. | 5-3 fit in responder's 5-card major. Here 16 HCP (17 HL), 2-3-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 4-5-2-2. | Final contract reached (default). Here 14 HCP (15 HL), 4-5-2-2.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:T97.KQJ62.98.864 Q8.873.AKJ63.KQJ KJ6.T.QT542.AT73 A5432.A954.7.952"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (17 HL), 2-3-5-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (17 HL), 2-3-5-3.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 8H (8 HL), 5-4-1-3. | Stayman (5-4 in the majors, 6+ HCP). Here 8 HCP (8 HL), 5-4-1-3.}
+Pass 2D {Stayman : pas de majeure 4e. Ici 16H (17 HL), 2-3-5-3. | Stayman: no 4-card major. Here 16 HCP (17 HL), 2-3-5-3.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 8H (8 HL), 5-4-1-3. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 8 HCP (8 HL), 5-4-1-3.}
+Pass 3NT {Pas de fit. Ici 16H (17 HL), 2-3-5-3. | No fit. Here 16 HCP (17 HL), 2-3-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 5-4-1-3. | Final contract reached (default). Here 8 HCP (8 HL), 5-4-1-3.}
+Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T653.AJ965.J.KJ8 984.T74.982.9764 KJ.K32.KQT5.A532 AQ72.Q8.A7643.QT"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (15 HL), 2-3-4-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (15 HL), 2-3-4-4.} X {5+ cartes ♣/♦ et 4 cartes ♥/♠. Ici 14H (14 HL), 4-2-5-2. | 5+ ♣/♦ cards and 4 ♥/♠ cards. Here 14 HCP (14 HL), 4-2-5-2.}
+2C {Stayman (5-4 majeur, 6+ H). Ici 10H (10 HL), 4-5-1-3. | Stayman (5-4 in the majors, 6+ HCP). Here 10 HCP (10 HL), 4-5-1-3.} Pass 2D {Stayman : pas de majeure 4e. Ici 16H (15 HL), 2-3-4-4. | Stayman: no 4-card major. Here 16 HCP (15 HL), 2-3-4-4.} Pass
+3S {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 10H (10 HL), 4-5-1-3. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 10 HCP (10 HL), 4-5-1-3.} Pass 4H {Fit 5-3 dans la majeure 5e du répondant. Ici 16H (15 HL), 2-3-4-4. | 5-3 fit in responder's 5-card major. Here 16 HCP (15 HL), 2-3-4-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 4-5-1-3. | Final contract reached (default). Here 10 HCP (10 HL), 4-5-1-3.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:A97.543.K3.AQJ43 K.KT82.J98.T9852 JT532.QJ97.Q54.K Q864.A6.AT762.76"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 3-3-2-5. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 3-3-2-5.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 9H (8 HL), 5-4-3-1. | Stayman (5-4 in the majors, 6+ HCP). Here 9 HCP (8 HL), 5-4-3-1.} Pass
+2D {Stayman : pas de majeure 4e. Ici 14H (15 HL), 3-3-2-5. | Stayman: no 4-card major. Here 14 HCP (15 HL), 3-3-2-5.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 9H (8 HL), 5-4-3-1. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 9 HCP (8 HL), 5-4-3-1.} Pass
+4S {Fit 5-3 dans la majeure 5e du répondant. Ici 14H (15 HL), 3-3-2-5. | 5-3 fit in responder's 5-card major. Here 14 HCP (15 HL), 3-3-2-5.} Pass Pass {Contrat final atteint (défaut). Ici 9H (8 HL), 5-4-3-1. | Final contract reached (default). Here 9 HCP (8 HL), 5-4-3-1.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:9.76.9743.KJ9643 QJ764.K954.A5.82 AT852.A832.T8.Q5 K3.QJT.KQJ62.AT7"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (17 HL), 2-3-5-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (17 HL), 2-3-5-3.}
+Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 10H (11 HL), 5-4-2-2. | Stayman (5-4 in the majors, 6+ HCP). Here 10 HCP (11 HL), 5-4-2-2.} Pass 2D {Stayman : pas de majeure 4e. Ici 16H (17 HL), 2-3-5-3. | Stayman: no 4-card major. Here 16 HCP (17 HL), 2-3-5-3.}
+Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 10H (11 HL), 5-4-2-2. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 10 HCP (11 HL), 5-4-2-2.} Pass 3NT {Pas de fit. Ici 16H (17 HL), 2-3-5-3. | No fit. Here 16 HCP (17 HL), 2-3-5-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 10H (11 HL), 5-4-2-2. | Final contract reached (default). Here 10 HCP (11 HL), 5-4-2-2.} Pass
+
+[Event "Entrainement Transfert chasse-croise - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:AK5.J87.Q8.KJ873 Q43.KT43.A643.94 JT762.AQ95..QT65 98.62.KJT9752.A2"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 3-3-2-5. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 3-3-2-5.} Pass 2C {Stayman (5-4 majeur, 6+ H). Ici 9H (9 HL), 5-4-0-4. | Stayman (5-4 in the majors, 6+ HCP). Here 9 HCP (9 HL), 5-4-0-4.} Pass
+2D {Stayman : pas de majeure 4e. Ici 14H (15 HL), 3-3-2-5. | Stayman: no 4-card major. Here 14 HCP (15 HL), 3-3-2-5.} Pass 3H {Chassé-croisé : 5 cartes dans l'autre majeure, 4 dans celle-ci, 8+ H. Ici 9H (9 HL), 5-4-0-4. | Crisscross: 5 cards in the other major, 4 in this one, 8+ HCP. Here 9 HCP (9 HL), 5-4-0-4.} Pass
+4S {Fit 5-3 dans la majeure 5e du répondant. Ici 14H (15 HL), 3-3-2-5. | 5-3 fit in responder's 5-card major. Here 14 HCP (15 HL), 3-3-2-5.} Pass Pass {Contrat final atteint (défaut). Ici 9H (9 HL), 5-4-0-4. | Final contract reached (default). Here 9 HCP (9 HL), 5-4-0-4.} Pass

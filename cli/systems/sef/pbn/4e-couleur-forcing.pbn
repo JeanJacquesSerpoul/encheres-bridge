@@ -950,3 +950,385 @@ Pass Pass
 2D {Bicolore, 4+ cartes. Ici 13H (14 HL), 1-5-4-3. | Two-suiter, 4+ cards. Here 13 HCP (14 HL), 1-5-4-3.} Pass 3C {4e couleur forcing. Ici 12H (13 HL), 5-2-3-3. | Fourth suit forcing. Here 12 HCP (13 HL), 5-2-3-3.} Pass
 3NT {Arret dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 13H (14 HL), 1-5-4-3. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 13 HCP (14 HL), 1-5-4-3.} Pass Pass Pass
 
+[Event "Entrainement 4e couleur forcing - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:K9752.KT943.8.62 A864.J.KQT62.Q95 3.Q72.AJ9753.K74 QJT.A865.4.AJT83"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 4-1-5-3. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 4-1-5-3.} Pass 1H {4+ cœurs, 5+ H. Ici 12H (13 HL), 3-4-1-5. | 4+ hearts, 5+ HCP. Here 12 HCP (13 HL), 3-4-1-5.}
+Pass 1S {4+ piques. Ici 12H (12 HL), 4-1-5-3. | 4+ spades. Here 12 HCP (12 HL), 4-1-5-3.} Pass 2C {4e couleur forcing. Ici 12H (13 HL), 3-4-1-5. | Fourth suit forcing. Here 12 HCP (13 HL), 3-4-1-5.}
+Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 12H (12 HL), 4-1-5-3. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 12 HCP (12 HL), 4-1-5-3.} Pass 3NT {Manche à SA. Ici 12H (13 HL), 3-4-1-5. | Game in NT. Here 12 HCP (13 HL), 3-4-1-5.}
+Pass Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 4-1-5-3. | Final contract reached (default). Here 12 HCP (12 HL), 4-1-5-3.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:2.A2.AT9765.AT65 AT986.QJ4.2.J842 K753.76.KJ3.KQ93 QJ4.KT9853.Q84.7"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 1-2-6-4. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 1-2-6-4.} Pass 1S {4+ piques, 5+ H. Ici 12H (12 HL), 4-2-3-4. | 4+ spades, 5+ HCP. Here 12 HCP (12 HL), 4-2-3-4.} Pass
+2C {Bicolore ♦/♣. Ici 12H (12 HL), 1-2-6-4. | ♦/♣ two-suiter. Here 12 HCP (12 HL), 1-2-6-4.} Pass 2H {4e couleur forcing. Ici 12H (12 HL), 4-2-3-4. | Fourth suit forcing. Here 12 HCP (12 HL), 4-2-3-4.} Pass
+2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 12H (12 HL), 1-2-6-4. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 12 HCP (12 HL), 1-2-6-4.} Pass 3NT {Manche à SA. Ici 12H (12 HL), 4-2-3-4. | Game in NT. Here 12 HCP (12 HL), 4-2-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 1-2-6-4. | Final contract reached (default). Here 12 HCP (12 HL), 1-2-6-4.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:A984.AJ9.K86.653 63.K8.JT72.KT987 KJ5.76542.5.AQJ2 QT72.QT3.AQ943.4"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 4-3-3-3. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 4-3-3-3.} Pass 1H {4+ cœurs, 5+ H. Ici 11H (11 HL), 3-5-1-4. | 4+ hearts, 5+ HCP. Here 11 HCP (11 HL), 3-5-1-4.} Pass
+1S {4+ piques. Ici 12H (12 HL), 4-3-3-3. | 4+ spades. Here 12 HCP (12 HL), 4-3-3-3.} Pass 2D {4e couleur forcing. Ici 11H (11 HL), 3-5-1-4. | Fourth suit forcing. Here 11 HCP (11 HL), 3-5-1-4.} Pass
+2H {3 cartes dans la majeure du répondant. Ici 12H (12 HL), 4-3-3-3. | 3 cards in responder's major. Here 12 HCP (12 HL), 4-3-3-3.} Pass 4H {Fit 5-3 : manche. Ici 11H (11 HL), 3-5-1-4. | 5-3 fit: game. Here 11 HCP (11 HL), 3-5-1-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 4-3-3-3. | Final contract reached (default). Here 12 HCP (12 HL), 4-3-3-3.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:T753.J5.J865.QJ5 QJ986.K2.A9742.2 AK.QT63.QT3.8643 42.A9874.K.AKT97"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 14H (14 HL), 2-5-1-5. | 5+ hearts, 12+ HCP. Here 14 HCP (14 HL), 2-5-1-5.}
+Pass 1S {4+ piques, 5+ H. Ici 10H (11 HL), 5-2-5-1. | 4+ spades, 5+ HCP. Here 10 HCP (11 HL), 5-2-5-1.} Pass 2C {Bicolore, 4+ cartes. Ici 14H (14 HL), 2-5-1-5. | Two-suiter, 4+ cards. Here 14 HCP (14 HL), 2-5-1-5.}
+Pass 2D {4e couleur forcing. Ici 10H (11 HL), 5-2-5-1. | Fourth suit forcing. Here 10 HCP (11 HL), 5-2-5-1.} Pass 3C {Répétition de la 2e couleur : 5 cartes. Ici 14H (14 HL), 2-5-1-5. | Rebid of the second suit: 5 cards. Here 14 HCP (14 HL), 2-5-1-5.}
+Pass 3NT {Manche à SA. Ici 10H (11 HL), 5-2-5-1. | Game in NT. Here 10 HCP (11 HL), 5-2-5-1.} Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 2-5-1-5. | Final contract reached (default). Here 14 HCP (14 HL), 2-5-1-5.}
+Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:T752.Q6.A952.J98 K6.A9432.KQJT6.T QJ8.J.873.A76543 A943.KT875.4.KQ2"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass 1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 2-5-5-1. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 2-5-5-1.} Pass 1S {4+ piques, 5+ H. Ici 12H (12 HL), 4-5-1-3. | 4+ spades, 5+ HCP. Here 12 HCP (12 HL), 4-5-1-3.}
+Pass 2D {Bicolore, 4+ cartes. Ici 13H (14 HL), 2-5-5-1. | Two-suiter, 4+ cards. Here 13 HCP (14 HL), 2-5-5-1.} Pass 3C {4e couleur forcing. Ici 12H (12 HL), 4-5-1-3. | Fourth suit forcing. Here 12 HCP (12 HL), 4-5-1-3.}
+Pass 3D {Répétition de la 2e couleur : 5 cartes. Ici 13H (14 HL), 2-5-5-1. | Rebid of the second suit: 5 cards. Here 13 HCP (14 HL), 2-5-5-1.} Pass 3NT {Manche à SA. Ici 12H (12 HL), 4-5-1-3. | Game in NT. Here 12 HCP (12 HL), 4-5-1-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-5-5-1. | Final contract reached (default). Here 13 HCP (14 HL), 2-5-5-1.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:4.KQ832.KQJ9.763 QJT3.T976.72.A42 AK87.A5.65.KQJ85 9652.J4.AT843.T9"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 17H (18 HL), 4-2-2-5. | Longest minor (3-3: 1♣). Here 17 HCP (18 HL), 4-2-2-5.} Pass
+1H {4+ cœurs, 5+ H. Ici 11H (12 HL), 1-5-4-3. | 4+ hearts, 5+ HCP. Here 11 HCP (12 HL), 1-5-4-3.} Pass 1S {4+ piques. Ici 17H (18 HL), 4-2-2-5. | 4+ spades. Here 17 HCP (18 HL), 4-2-2-5.} Pass
+2D {4e couleur forcing. Ici 11H (12 HL), 1-5-4-3. | Fourth suit forcing. Here 11 HCP (12 HL), 1-5-4-3.} Pass 3C {Répétition de la couleur d'ouverture, sans autre enchère possible. Ici 17H (18 HL), 4-2-2-5. | Rebid of the opening suit, nothing else to bid. Here 17 HCP (18 HL), 4-2-2-5.} Pass
+3NT {Manche à SA. Ici 11H (12 HL), 1-5-4-3. | Game in NT. Here 11 HCP (12 HL), 1-5-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 17H (18 HL), 4-2-2-5. | Final contract reached (default). Here 17 HCP (18 HL), 4-2-2-5.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:A76.K843.8752.J9 QJ3.JT96.J.AQ854 T94.Q52.Q93.7632 K852.A7.AKT64.KT"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 17H (18 HL), 4-2-5-2. | Longest minor (4-4: 1♦). Here 17 HCP (18 HL), 4-2-5-2.}
+Pass 1H {4+ cœurs, 5+ H. Ici 11H (11 HL), 3-4-1-5. | 4+ hearts, 5+ HCP. Here 11 HCP (11 HL), 3-4-1-5.} Pass 1S {4+ piques. Ici 17H (18 HL), 4-2-5-2. | 4+ spades. Here 17 HCP (18 HL), 4-2-5-2.}
+Pass 2C {4e couleur forcing. Ici 11H (11 HL), 3-4-1-5. | Fourth suit forcing. Here 11 HCP (11 HL), 3-4-1-5.} Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 17H (18 HL), 4-2-5-2. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 17 HCP (18 HL), 4-2-5-2.}
+Pass 3NT {Manche à SA. Ici 11H (11 HL), 3-4-1-5. | Game in NT. Here 11 HCP (11 HL), 3-4-1-5.} Pass 4NT {18-19 : quantitatif. Ici 17H (18 HL), 4-2-5-2. | 18-19: quantitative. Here 17 HCP (18 HL), 4-2-5-2.}
+Pass Pass {Refuse. Ici 11H (11 HL), 3-4-1-5. | Declines. Here 11 HCP (11 HL), 3-4-1-5.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:A6.KJ652.J6.A874 Q94.QT87.T75.T92 J852.A9.KQ9432.K KT73.43.A8.QJ653"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 2-5-2-4. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 2-5-2-4.} Pass 1S {4+ piques, 5+ H. Ici 13H (14 HL), 4-2-6-1. | 4+ spades, 5+ HCP. Here 13 HCP (14 HL), 4-2-6-1.} Pass
+2C {Bicolore, 4+ cartes. Ici 13H (14 HL), 2-5-2-4. | Two-suiter, 4+ cards. Here 13 HCP (14 HL), 2-5-2-4.} Pass 2D {4e couleur forcing. Ici 13H (14 HL), 4-2-6-1. | Fourth suit forcing. Here 13 HCP (14 HL), 4-2-6-1.} Pass
+2H {Répétition de la couleur d'ouverture, sans autre enchère possible. Ici 13H (14 HL), 2-5-2-4. | Rebid of the opening suit, nothing else to bid. Here 13 HCP (14 HL), 2-5-2-4.} Pass 3NT {Manche à SA. Ici 13H (14 HL), 4-2-6-1. | Game in NT. Here 13 HCP (14 HL), 4-2-6-1.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-5-2-4. | Final contract reached (default). Here 13 HCP (14 HL), 2-5-2-4.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:87.Q973.A86.9743 KJ54.5.KT9742.A5 A9632.J64.53.QJ6 QT.AKT82.QJ.KT82"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 15H (15 HL), 2-5-2-4. | 5+ hearts, 12+ HCP. Here 15 HCP (15 HL), 2-5-2-4.}
+Pass 1S {4+ piques, 5+ H. Ici 11H (11 HL), 4-1-6-2. | 4+ spades, 5+ HCP. Here 11 HCP (11 HL), 4-1-6-2.} Pass 2C {Bicolore, 4+ cartes. Ici 15H (15 HL), 2-5-2-4. | Two-suiter, 4+ cards. Here 15 HCP (15 HL), 2-5-2-4.}
+Pass 2D {4e couleur forcing. Ici 11H (11 HL), 4-1-6-2. | Fourth suit forcing. Here 11 HCP (11 HL), 4-1-6-2.} Pass 2H {Répétition de la couleur d'ouverture, sans autre enchère possible. Ici 15H (15 HL), 2-5-2-4. | Rebid of the opening suit, nothing else to bid. Here 15 HCP (15 HL), 2-5-2-4.}
+Pass 3NT {Manche à SA. Ici 11H (11 HL), 4-1-6-2. | Game in NT. Here 11 HCP (11 HL), 4-1-6-2.} Pass Pass {Contrat final atteint (défaut). Ici 15H (15 HL), 2-5-2-4. | Final contract reached (default). Here 15 HCP (15 HL), 2-5-2-4.}
+Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:Q965.643.53.A987 A.JT872.KJ92.QJ3 8743.K9.8764.K64 KJT2.AQ5.AQT.T52"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass 1H {5+ cœurs, 12+ H. Ici 12H (11 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 12 HCP (11 HL), 1-5-4-3.} Pass 1S {4+ piques, 5+ H. Ici 16H (16 HL), 4-3-3-3. | 4+ spades, 5+ HCP. Here 16 HCP (16 HL), 4-3-3-3.}
+Pass 2D {Bicolore, 4+ cartes. Ici 12H (11 HL), 1-5-4-3. | Two-suiter, 4+ cards. Here 12 HCP (11 HL), 1-5-4-3.} Pass 3C {4e couleur forcing. Ici 16H (16 HL), 4-3-3-3. | Fourth suit forcing. Here 16 HCP (16 HL), 4-3-3-3.}
+Pass 3NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 12H (11 HL), 1-5-4-3. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 12 HCP (11 HL), 1-5-4-3.} Pass Pass {Fin. Ici 16H (16 HL), 4-3-3-3. | End. Here 16 HCP (16 HL), 4-3-3-3.}
+Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:A832.JT.AK984.K4 KJ95.43.JT76.JT7 6.KQ65.32.AQ9853 QT74.A9872.Q5.62"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 15H (16 HL), 4-2-5-2. | Longest minor (4-4: 1♦). Here 15 HCP (16 HL), 4-2-5-2.} Pass 1H {4+ cœurs, 5+ H. Ici 11H (13 HL), 1-4-2-6. | 4+ hearts, 5+ HCP. Here 11 HCP (13 HL), 1-4-2-6.} Pass
+1S {4+ piques. Ici 15H (16 HL), 4-2-5-2. | 4+ spades. Here 15 HCP (16 HL), 4-2-5-2.} Pass 2C {4e couleur forcing. Ici 11H (13 HL), 1-4-2-6. | Fourth suit forcing. Here 11 HCP (13 HL), 1-4-2-6.} Pass
+2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 15H (16 HL), 4-2-5-2. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 15 HCP (16 HL), 4-2-5-2.} Pass 3NT {Manche à SA. Ici 11H (13 HL), 1-4-2-6. | Game in NT. Here 11 HCP (13 HL), 1-4-2-6.} Pass
+Pass {Contrat final atteint (défaut). Ici 15H (16 HL), 4-2-5-2. | Final contract reached (default). Here 15 HCP (16 HL), 4-2-5-2.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:A9843.Q932.JT4.5 J.A75.AK932.KJ87 T5.K864.765.AT93 KQ762.JT.Q8.Q642"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 16H (16 HL), 1-3-5-4. | Longest minor (4-4: 1♦). Here 16 HCP (16 HL), 1-3-5-4.} Pass 1S {4+ piques, 5+ H. Ici 10H (11 HL), 5-2-2-4. | 4+ spades, 5+ HCP. Here 10 HCP (11 HL), 5-2-2-4.}
+Pass 2C {Bicolore ♦/♣. Ici 16H (16 HL), 1-3-5-4. | ♦/♣ two-suiter. Here 16 HCP (16 HL), 1-3-5-4.} Pass 2H {4e couleur forcing. Ici 10H (11 HL), 5-2-2-4. | Fourth suit forcing. Here 10 HCP (11 HL), 5-2-2-4.}
+Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 16H (16 HL), 1-3-5-4. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 16 HCP (16 HL), 1-3-5-4.} Pass 3NT {Manche à SA. Ici 10H (11 HL), 5-2-2-4. | Game in NT. Here 10 HCP (11 HL), 5-2-2-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 16H (16 HL), 1-3-5-4. | Final contract reached (default). Here 16 HCP (16 HL), 1-3-5-4.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:8.AKJ62.QJ9.QJ86 T752.87.KT8.T752 AQ93.94.653.AK93 KJ64.QT53.A742.4"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+1H {5+ cœurs, 12+ H. Ici 14H (15 HL), 1-5-3-4. | 5+ hearts, 12+ HCP. Here 14 HCP (15 HL), 1-5-3-4.} Pass 1S {4+ piques, 5+ H. Ici 13H (13 HL), 4-2-3-4. | 4+ spades, 5+ HCP. Here 13 HCP (13 HL), 4-2-3-4.} Pass
+2C {Bicolore, 4+ cartes. Ici 14H (15 HL), 1-5-3-4. | Two-suiter, 4+ cards. Here 14 HCP (15 HL), 1-5-3-4.} Pass 2D {4e couleur forcing. Ici 13H (13 HL), 4-2-3-4. | Fourth suit forcing. Here 13 HCP (13 HL), 4-2-3-4.} Pass
+2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 14H (15 HL), 1-5-3-4. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 14 HCP (15 HL), 1-5-3-4.} Pass 3NT {Manche à SA. Ici 13H (13 HL), 4-2-3-4. | Game in NT. Here 13 HCP (13 HL), 4-2-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 1-5-3-4. | Final contract reached (default). Here 14 HCP (15 HL), 1-5-3-4.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:J96.T854.A5.AT73 KQT8.73.KJT97.J2 A75.J6.Q6.Q98654 432.AKQ92.8432.K"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 12H (12 HL), 3-5-4-1. | 5+ hearts, 12+ HCP. Here 12 HCP (12 HL), 3-5-4-1.}
+Pass 1S {4+ piques, 5+ H. Ici 10H (11 HL), 4-2-5-2. | 4+ spades, 5+ HCP. Here 10 HCP (11 HL), 4-2-5-2.} Pass 2D {Bicolore, 4+ cartes. Ici 12H (12 HL), 3-5-4-1. | Two-suiter, 4+ cards. Here 12 HCP (12 HL), 3-5-4-1.}
+Pass 3C {4e couleur forcing. Ici 10H (11 HL), 4-2-5-2. | Fourth suit forcing. Here 10 HCP (11 HL), 4-2-5-2.} Pass 3S {3 cartes dans la majeure du répondant. Ici 12H (12 HL), 3-5-4-1. | 3 cards in responder's major. Here 12 HCP (12 HL), 3-5-4-1.}
+Pass 3NT {Manche à SA. Ici 10H (11 HL), 4-2-5-2. | Game in NT. Here 10 HCP (11 HL), 4-2-5-2.} Pass Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 3-5-4-1. | Final contract reached (default). Here 12 HCP (12 HL), 3-5-4-1.}
+Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:T843.K976.QT9.J4 AJ97.8.A43.KT873 652.AQT4.KJ86.65 KQ.J532.752.AQ92"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 4-1-3-5. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 4-1-3-5.} Pass 1H {4+ cœurs, 5+ H. Ici 12H (11 HL), 2-4-3-4. | 4+ hearts, 5+ HCP. Here 12 HCP (11 HL), 2-4-3-4.}
+Pass 1S {4+ piques. Ici 12H (12 HL), 4-1-3-5. | 4+ spades. Here 12 HCP (12 HL), 4-1-3-5.} Pass 2D {4e couleur forcing. Ici 12H (11 HL), 2-4-3-4. | Fourth suit forcing. Here 12 HCP (11 HL), 2-4-3-4.}
+Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 12H (12 HL), 4-1-3-5. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 12 HCP (12 HL), 4-1-3-5.} Pass 3NT {Manche à SA. Ici 12H (11 HL), 2-4-3-4. | Game in NT. Here 12 HCP (11 HL), 2-4-3-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 4-1-3-5. | Final contract reached (default). Here 12 HCP (12 HL), 4-1-3-5.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:Q542.8.J65.T9832 J.Q7642.AK972.K6 AT8.J953.T3.AQ74 K9763.AKT.Q84.J5"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 1H {5+ cœurs, 12+ H. Ici 13H (13 HL), 1-5-5-2. | 5+ hearts, 12+ HCP. Here 13 HCP (13 HL), 1-5-5-2.} Pass 1S {4+ piques, 5+ H. Ici 13H (13 HL), 5-3-3-2. | 4+ spades, 5+ HCP. Here 13 HCP (13 HL), 5-3-3-2.}
+Pass 2D {Bicolore, 4+ cartes. Ici 13H (13 HL), 1-5-5-2. | Two-suiter, 4+ cards. Here 13 HCP (13 HL), 1-5-5-2.} Pass 3C {4e couleur forcing. Ici 13H (13 HL), 5-3-3-2. | Fourth suit forcing. Here 13 HCP (13 HL), 5-3-3-2.}
+Pass 3NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 13H (13 HL), 1-5-5-2. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 13 HCP (13 HL), 1-5-5-2.} Pass Pass {Fin. Ici 13H (13 HL), 5-3-3-2. | End. Here 13 HCP (13 HL), 5-3-3-2.}
+Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:K64.AKJ75..T9872 A3.T642.Q76.QJ63 8752.9.AJT43.AK4 QJT9.Q83.K9852.5"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (13 HL), 4-1-5-3. | Longest minor (4-4: 1♦). Here 12 HCP (13 HL), 4-1-5-3.} Pass
+1H {4+ cœurs, 5+ H. Ici 11H (12 HL), 3-5-0-5. | 4+ hearts, 5+ HCP. Here 11 HCP (12 HL), 3-5-0-5.} Pass 1S {4+ piques. Ici 12H (13 HL), 4-1-5-3. | 4+ spades. Here 12 HCP (13 HL), 4-1-5-3.} Pass
+2C {4e couleur forcing. Ici 11H (12 HL), 3-5-0-5. | Fourth suit forcing. Here 11 HCP (12 HL), 3-5-0-5.} Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 12H (13 HL), 4-1-5-3. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 12 HCP (13 HL), 4-1-5-3.} Pass
+3NT {Manche à SA. Ici 11H (12 HL), 3-5-0-5. | Game in NT. Here 11 HCP (12 HL), 3-5-0-5.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 4-1-5-3. | Final contract reached (default). Here 12 HCP (13 HL), 4-1-5-3.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:9.KJ543.A654.AK4 A86532.9.98.T976 KQJ74.A8.KT73.J2 T.QT762.QJ2.Q853"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+1H {5+ cœurs, 12+ H. Ici 15H (16 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 15 HCP (16 HL), 1-5-4-3.} Pass 1S {4+ piques, 5+ H. Ici 14H (15 HL), 5-2-4-2. | 4+ spades, 5+ HCP. Here 14 HCP (15 HL), 5-2-4-2.} Pass
+2D {Bicolore, 4+ cartes. Ici 15H (16 HL), 1-5-4-3. | Two-suiter, 4+ cards. Here 15 HCP (16 HL), 1-5-4-3.} Pass 3C {4e couleur forcing. Ici 14H (15 HL), 5-2-4-2. | Fourth suit forcing. Here 14 HCP (15 HL), 5-2-4-2.} Pass
+3NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 15H (16 HL), 1-5-4-3. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 15 HCP (16 HL), 1-5-4-3.} Pass Pass {Fin. Ici 14H (15 HL), 5-2-4-2. | End. Here 14 HCP (15 HL), 5-2-4-2.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:T43.J873.984.J93 96.K5.AKJ52.KT42 J72.Q6.QT3.AQ765 AKQ85.AT942.76.8"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (15 HL), 2-2-5-4. | Longest minor (4-4: 1♦). Here 14 HCP (15 HL), 2-2-5-4.} Pass 1S {4+ piques, 5+ H. Ici 13H (14 HL), 5-5-2-1. | 4+ spades, 5+ HCP. Here 13 HCP (14 HL), 5-5-2-1.}
+Pass 2C {Bicolore ♦/♣. Ici 14H (15 HL), 2-2-5-4. | ♦/♣ two-suiter. Here 14 HCP (15 HL), 2-2-5-4.} Pass 2H {4e couleur forcing. Ici 13H (14 HL), 5-5-2-1. | Fourth suit forcing. Here 13 HCP (14 HL), 5-5-2-1.}
+Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 14H (15 HL), 2-2-5-4. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 14 HCP (15 HL), 2-2-5-4.} Pass 3NT {Manche à SA. Ici 13H (14 HL), 5-5-2-1. | Game in NT. Here 13 HCP (14 HL), 5-5-2-1.}
+Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 2-2-5-4. | Final contract reached (default). Here 14 HCP (15 HL), 2-2-5-4.} Pass
+
+[Event "Entrainement 4e couleur forcing - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:876.T73.JT4.AT96 J5.AK986.K8.Q542 AKT2..97653.J873 Q943.QJ542.AQ2.K"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 2-5-2-4. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 2-5-2-4.} Pass 1S {4+ piques, 5+ H. Ici 14H (14 HL), 4-5-3-1. | 4+ spades, 5+ HCP. Here 14 HCP (14 HL), 4-5-3-1.}
+Pass 2C {Bicolore, 4+ cartes. Ici 13H (14 HL), 2-5-2-4. | Two-suiter, 4+ cards. Here 13 HCP (14 HL), 2-5-2-4.} Pass 2D {4e couleur forcing. Ici 14H (14 HL), 4-5-3-1. | Fourth suit forcing. Here 14 HCP (14 HL), 4-5-3-1.}
+Pass 2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 13H (14 HL), 2-5-2-4. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 13 HCP (14 HL), 2-5-2-4.} Pass 3NT {Manche à SA. Ici 14H (14 HL), 4-5-3-1. | Game in NT. Here 14 HCP (14 HL), 4-5-3-1.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-5-2-4. | Final contract reached (default). Here 13 HCP (14 HL), 2-5-2-4.} Pass

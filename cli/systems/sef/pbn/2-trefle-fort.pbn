@@ -911,3 +911,396 @@ Pass Pass
 4D {6♠-5♥, bicolore de 3 perdantes. Ici 16H (18 HL), 6-5-1-1. | 6♠-5♥, two-suiter with 3 losers. Here 16 HCP (18 HL), 6-5-1-1.} Pass 4S {Preference ♠. Ici 7H (7 HL), 2-3-4-4. | Spade preference. Here 7 HCP (7 HL), 2-3-4-4.} Pass
 Pass Pass
 
+[Event "Entrainement 2 Trefle fort indetermine - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T532.T6.J764.872 KQJ76.A952.AK.A5 4.J843.Q952.KJT4 A98.KQ7.T83.Q963"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6S"]
+[Result ""]
+[Auction "S"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (21 HL), 5-4-2-2. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (21 HL), 5-4-2-2.} Pass 2D {Relais obligatoire. Ici 11H (11 HL), 3-3-3-4. | Compulsory relay. Here 11 HCP (11 HL), 3-3-3-4.}
+Pass 2S {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 21H (21 HL), 5-4-2-2. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 21 HCP (21 HL), 5-4-2-2.} Pass 3S {Soutien au palier de 3 : espoir de chelem. Ici 11H (11 HL), 3-3-3-4. | Raise to the three level: slam interest. Here 11 HCP (11 HL), 3-3-3-4.}
+Pass 4NT {Blackwood. Ici 21H (21 HL), 5-4-2-2. | Blackwood. Here 21 HCP (21 HL), 5-4-2-2.} Pass 5D {4 ou 1 clé. Ici 11H (11 HL), 3-3-3-4. | 4 or 1 keycard. Here 11 HCP (11 HL), 3-3-3-4.}
+Pass 5NT {Toutes les clés et la Dame : Blackwood aux Rois, proposition de grand chelem. Ici 21H (21 HL), 5-4-2-2. | All keycards and the queen: king-ask Blackwood, grand slam try. Here 21 HCP (21 HL), 5-4-2-2.} Pass 6H {Roi dans la couleur (ordre économique). Ici 11H (11 HL), 3-3-3-4. | King in the suit (economical order). Here 11 HCP (11 HL), 3-3-3-4.}
+Pass 6S {Petit chelem. Ici 21H (21 HL), 5-4-2-2. | Small slam. Here 21 HCP (21 HL), 5-4-2-2.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-3-3-4. | Final contract reached (default). Here 11 HCP (11 HL), 3-3-3-4.}
+Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:QT.Q65.JT98542.4 4.AK9742.6.AK765 KJ982.J3.KQ3.QT3 A7653.T8.A7.J982"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 14H (17 HL), 1-6-1-5. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 14 HCP (17 HL), 1-6-1-5.} Pass 2D {Relais obligatoire. Ici 9H (9 HL), 5-2-2-4. | Compulsory relay. Here 9 HCP (9 HL), 5-2-2-4.}
+Pass 2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 14H (17 HL), 1-6-1-5. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 14 HCP (17 HL), 1-6-1-5.} Pass 2NT {Forcing, 5+ H. Ici 9H (9 HL), 5-2-2-4. | Forcing, 5+ HCP. Here 9 HCP (9 HL), 5-2-2-4.}
+Pass 3H {6 cartes. Ici 14H (17 HL), 1-6-1-5. | 6 cards. Here 14 HCP (17 HL), 1-6-1-5.} Pass 4H {Fit. Ici 9H (9 HL), 5-2-2-4. | Fit. Here 9 HCP (9 HL), 5-2-2-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 14H (17 HL), 1-6-1-5. | Final contract reached (default). Here 14 HCP (17 HL), 1-6-1-5.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:J7432.AT4.86.T83 T.QJ972.74.AJ642 A65.653.T932.Q95 KQ98.K8.AKQJ5.K7"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (22 HL), 4-2-5-2. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (22 HL), 4-2-5-2.}
+Pass 2D {Relais obligatoire. Ici 8H (10 HL), 1-5-2-5. | Compulsory relay. Here 8 HCP (10 HL), 1-5-2-5.} Pass 2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 21H (22 HL), 4-2-5-2. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 21 HCP (22 HL), 4-2-5-2.}
+Pass 3D {Texas ♥ : l'ouvreur rectifie s'il est fitté, sinon 3SA. Ici 8H (10 HL), 1-5-2-5. | Texas ♥: opener corrects with a fit, otherwise 3NT. Here 8 HCP (10 HL), 1-5-2-5.} Pass 3NT {Sans fit : 3SA, le palier le plus bas. Ici 21H (22 HL), 4-2-5-2. | No fit: 3NT, the lowest level. Here 21 HCP (22 HL), 4-2-5-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (10 HL), 1-5-2-5. | Final contract reached (default). Here 8 HCP (10 HL), 1-5-2-5.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:9.84.KQT74.KJ872 A7643.J6.J963.54 J.T9753.A52.QT96 KQT852.AKQ2.8.A3"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 18H (20 HL), 6-4-1-2. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 18 HCP (20 HL), 6-4-1-2.}
+Pass 2D {Relais obligatoire. Ici 6H (6 HL), 5-2-4-2. | Compulsory relay. Here 6 HCP (6 HL), 5-2-4-2.} Pass 2S {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 18H (20 HL), 6-4-1-2. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 18 HCP (20 HL), 6-4-1-2.}
+Pass 4S {Fit, saut à la manche : conclusion. Ici 6H (6 HL), 5-2-4-2. | Fit, jump to game: sign-off. Here 6 HCP (6 HL), 5-2-4-2.} Pass Pass {Contrat final atteint (défaut). Ici 18H (20 HL), 6-4-1-2. | Final contract reached (default). Here 18 HCP (20 HL), 6-4-1-2.}
+Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:.AK542.AKQ76.K75 Q42.QT97.83.AT62 AKT3.8.JT9542.J4 J98765.J63..Q983"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 19H (21 HL), 0-5-5-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 19 HCP (21 HL), 0-5-5-3.} Pass 2D {Relais obligatoire. Ici 9H (9 HL), 4-1-6-2. | Compulsory relay. Here 9 HCP (9 HL), 4-1-6-2.} Pass
+2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 19H (21 HL), 0-5-5-3. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 19 HCP (21 HL), 0-5-5-3.} Pass 2NT {Forcing, 5+ H. Ici 9H (9 HL), 4-1-6-2. | Forcing, 5+ HCP. Here 9 HCP (9 HL), 4-1-6-2.} Pass
+3D {4+ cartes. Ici 19H (21 HL), 0-5-5-3. | 4+ cards. Here 19 HCP (21 HL), 0-5-5-3.} Pass 3NT {Manche à SA. Ici 9H (9 HL), 4-1-6-2. | Game in NT. Here 9 HCP (9 HL), 4-1-6-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 19H (21 HL), 0-5-5-3. | Final contract reached (default). Here 19 HCP (21 HL), 0-5-5-3.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:T63.73.Q963.J862 J754.62.84.AQ743 A982.J985.KJ52.T KQ.AKQT4.AT7.K95"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (21 HL), 2-5-3-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (21 HL), 2-5-3-3.}
+Pass 2D {Relais obligatoire. Ici 7H (8 HL), 4-2-2-5. | Compulsory relay. Here 7 HCP (8 HL), 4-2-2-5.} Pass 2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 21H (21 HL), 2-5-3-3. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 21 HCP (21 HL), 2-5-3-3.}
+Pass 3C {Nouvelle couleur : cinq cartes correctes, 7+ H. Ici 7H (8 HL), 4-2-2-5. | New suit: five decent cards, 7+ HCP. Here 7 HCP (8 HL), 4-2-2-5.} Pass 3NT {Pas de fit. Ici 21H (21 HL), 2-5-3-3. | No fit. Here 21 HCP (21 HL), 2-5-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 7H (8 HL), 4-2-2-5. | Final contract reached (default). Here 7 HCP (8 HL), 4-2-2-5.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:985.QJ8.KQJ76.52 QT3.T7542.T84.98 A6.AK.A93.AQT743 KJ742.963.52.KJ6"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (22 HL), 2-2-3-6. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (22 HL), 2-2-3-6.} Pass
+2D {Relais obligatoire. Ici 9H (10 HL), 3-3-5-2. | Compulsory relay. Here 9 HCP (10 HL), 3-3-5-2.} Pass 2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 21H (22 HL), 2-2-3-6. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 21 HCP (22 HL), 2-2-3-6.} Pass
+4NT {10 HL régulier : proposition de petit chelem. Ici 9H (10 HL), 3-3-5-2. | 10 HL balanced: small-slam invitation. Here 9 HCP (10 HL), 3-3-5-2.} Pass 6NT {Maximum : accepte. Ici 21H (22 HL), 2-2-3-6. | Maximum: accepts. Here 21 HCP (22 HL), 2-2-3-6.} Pass
+Pass {Contrat final atteint (défaut). Ici 9H (10 HL), 3-3-5-2. | Final contract reached (default). Here 9 HCP (10 HL), 3-3-5-2.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:AJ5.T842.Q832.65 Q764.J7.AJ9.Q942 T93.96.K765.T873 K82.AKQ53.T4.AKJ"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 20H (21 HL), 3-5-2-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 20 HCP (21 HL), 3-5-2-3.}
+Pass 2D {Relais obligatoire. Ici 10H (10 HL), 4-2-3-4. | Compulsory relay. Here 10 HCP (10 HL), 4-2-3-4.} Pass 2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 20H (21 HL), 3-5-2-3. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 20 HCP (21 HL), 3-5-2-3.}
+Pass 2NT {Forcing, 5+ H. Ici 10H (10 HL), 4-2-3-4. | Forcing, 5+ HCP. Here 10 HCP (10 HL), 4-2-3-4.} Pass 3NT {5 cartes, main régulière. Ici 20H (21 HL), 3-5-2-3. | 5 cards, balanced. Here 20 HCP (21 HL), 3-5-2-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 4-2-3-4. | Final contract reached (default). Here 10 HCP (10 HL), 4-2-3-4.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:82.AJ6.AT75.T982 AKQT63.K7..KQJ64 5.QT9852.Q9843.A J974.43.KJ62.753"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 18H (21 HL), 6-2-0-5. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 18 HCP (21 HL), 6-2-0-5.} Pass 2D {Relais obligatoire. Ici 5H (5 HL), 4-2-4-3. | Compulsory relay. Here 5 HCP (5 HL), 4-2-4-3.}
+Pass 2S {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 18H (21 HL), 6-2-0-5. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 18 HCP (21 HL), 6-2-0-5.} Pass 4S {Fit, saut à la manche : conclusion. Ici 5H (5 HL), 4-2-4-3. | Fit, jump to game: sign-off. Here 5 HCP (5 HL), 4-2-4-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 18H (21 HL), 6-2-0-5. | Final contract reached (default). Here 18 HCP (21 HL), 6-2-0-5.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:Q73.763.KQ762.98 T94.42.T54.KJT42 K2.KQJT85.AJ.AQ7 AJ865.A9.983.653"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 20H (21 HL), 2-6-2-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 20 HCP (21 HL), 2-6-2-3.} Pass
+2D {Relais obligatoire. Ici 7H (8 HL), 3-3-5-2. | Compulsory relay. Here 7 HCP (8 HL), 3-3-5-2.} Pass 2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 20H (21 HL), 2-6-2-3. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 20 HCP (21 HL), 2-6-2-3.} Pass
+4H {Fit, saut à la manche : conclusion. Ici 7H (8 HL), 3-3-5-2. | Fit, jump to game: sign-off. Here 7 HCP (8 HL), 3-3-5-2.} Pass Pass {Contrat final atteint (défaut). Ici 20H (21 HL), 2-6-2-3. | Final contract reached (default). Here 20 HCP (21 HL), 2-6-2-3.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:5.4.AJT943.QJ965 AK62.AKQ76.KQ65. QJ873.T985.72.AT T94.J32.8.K87432"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2H"]
+[Result ""]
+[Auction "N"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (22 HL), 4-5-4-0. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (22 HL), 4-5-4-0.} Pass 2D {Relais obligatoire. Ici 4H (4 HL), 3-3-1-6. | Compulsory relay. Here 4 HCP (4 HL), 3-3-1-6.}
+Pass 2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 21H (22 HL), 4-5-4-0. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 21 HCP (22 HL), 4-5-4-0.} Pass Pass {Moins de 5 H. Ici 4H (4 HL), 3-3-1-6. | Less than 5 HCP. Here 4 HCP (4 HL), 3-3-1-6.}
+Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:732.A83.AJ7632.J AKQ654.K7.KT5.AT T98.J6.8.KQ97532 J.QT9542.Q94.864"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 19H (21 HL), 6-2-3-2. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 19 HCP (21 HL), 6-2-3-2.} Pass 2D {Relais obligatoire. Ici 5H (4 HL), 1-6-3-3. | Compulsory relay. Here 5 HCP (4 HL), 1-6-3-3.}
+Pass 2S {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 19H (21 HL), 6-2-3-2. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 19 HCP (21 HL), 6-2-3-2.} Pass 2NT {Forcing, 5+ H. Ici 5H (4 HL), 1-6-3-3. | Forcing, 5+ HCP. Here 5 HCP (4 HL), 1-6-3-3.}
+Pass 3S {6 cartes. Ici 19H (21 HL), 6-2-3-2. | 6 cards. Here 19 HCP (21 HL), 6-2-3-2.} Pass 3NT {Manche à SA. Ici 5H (4 HL), 1-6-3-3. | Game in NT. Here 5 HCP (4 HL), 1-6-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 19H (21 HL), 6-2-3-2. | Final contract reached (default). Here 19 HCP (21 HL), 6-2-3-2.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:J87.A65.Q842.T95 6.T983.AT3.J7642 AKQT954.K7.J5.A8 32.QJ42.K976.KQ3"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 17H (20 HL), 7-2-2-2. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 17 HCP (20 HL), 7-2-2-2.} Pass
+2D {Relais obligatoire. Ici 7H (7 HL), 3-3-4-3. | Compulsory relay. Here 7 HCP (7 HL), 3-3-4-3.} Pass 3S {7 très belles cartes : 8-8½ levées de jeu en majeure, 8½-9½ en mineure. Ici 17H (20 HL), 7-2-2-2. | 7 very good cards: 8-8½ playing tricks in a major, 8½-9½ in a minor. Here 17 HCP (20 HL), 7-2-2-2.} Pass
+4S {Fit au palier de 4 : conclusion. Ici 7H (7 HL), 3-3-4-3. | Raise to the four level: sign-off. Here 7 HCP (7 HL), 3-3-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 17H (20 HL), 7-2-2-2. | Final contract reached (default). Here 17 HCP (20 HL), 7-2-2-2.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:J32.Q42.J54.QJ86 Q976.763.T63.AT9 A5.AK.AKQ82.K754 KT84.JT985.97.32"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 23H (23 HL), 2-2-5-4. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 23 HCP (23 HL), 2-2-5-4.} Pass
+2D {Relais obligatoire. Ici 7H (7 HL), 3-3-3-4. | Compulsory relay. Here 7 HCP (7 HL), 3-3-3-4.} Pass 2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 23H (23 HL), 2-2-5-4. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 23 HCP (23 HL), 2-2-5-4.} Pass
+3NT {Manche. Ici 7H (7 HL), 3-3-3-4. | Game. Here 7 HCP (7 HL), 3-3-3-4.} Pass Pass {Fin (sur 4SA/5SA quantitatifs, l'ouvreur répond plus bas : q.2NT.*). Ici 23H (23 HL), 2-2-5-4. | End (over quantitative 4NT/5NT, opener answers further down: q.2NT.*). Here 23 HCP (23 HL), 2-2-5-4.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:76.T5.AK7653.QT3 AKQT3.AQ974.T.A8 J8.KJ8632.Q984.K 9542..J2.J976542"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 19H (21 HL), 5-5-1-2. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 19 HCP (21 HL), 5-5-1-2.} Pass 2D {Relais obligatoire. Ici 2H (2 HL), 4-0-2-7. | Compulsory relay. Here 2 HCP (2 HL), 4-0-2-7.}
+Pass 3NT {5♠-5♥, bicolore de 3 perdantes. Ici 19H (21 HL), 5-5-1-2. | 5♠-5♥, two-suiter with 3 losers. Here 19 HCP (21 HL), 5-5-1-2.} Pass 4S {Préférence ♠ (sur le bicolore majeur). Ici 2H (2 HL), 4-0-2-7. | Spade preference (over the major two-suiter). Here 2 HCP (2 HL), 4-0-2-7.}
+Pass Pass {Contrat final atteint (défaut). Ici 19H (21 HL), 5-5-1-2. | Final contract reached (default). Here 19 HCP (21 HL), 5-5-1-2.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:T.763.T762.T9752 AK873.AKJ9.3.KQ3 Q6542.Q8.KQJ5.J8 J9.T542.A984.A64"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "E"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 20H (21 HL), 5-4-1-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 20 HCP (21 HL), 5-4-1-3.} Pass 2D {Relais obligatoire. Ici 9H (9 HL), 2-4-4-3. | Compulsory relay. Here 9 HCP (9 HL), 2-4-4-3.}
+Pass 2S {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 20H (21 HL), 5-4-1-3. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 20 HCP (21 HL), 5-4-1-3.} Pass 2NT {Forcing, 5+ H. Ici 9H (9 HL), 2-4-4-3. | Forcing, 5+ HCP. Here 9 HCP (9 HL), 2-4-4-3.}
+Pass 3H {4+ cartes. Ici 20H (21 HL), 5-4-1-3. | 4+ cards. Here 20 HCP (21 HL), 5-4-1-3.} Pass 4H {Fit dans la seconde majeure. Ici 9H (9 HL), 2-4-4-3. | Fit in the second major. Here 9 HCP (9 HL), 2-4-4-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 20H (21 HL), 5-4-1-3. | Final contract reached (default). Here 20 HCP (21 HL), 5-4-1-3.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:873.9652.T42.J72 A4..97653.KT9865 K62.AQJT84.A.AQ4 QJT95.K73.KQJ8.3"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 20H (21 HL), 3-6-1-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 20 HCP (21 HL), 3-6-1-3.} Pass
+2D {Relais obligatoire. Ici 1H (1 HL), 3-4-3-3. | Compulsory relay. Here 1 HCP (1 HL), 3-4-3-3.} Pass 2H {6 cartes et 8-8½ levées de jeu (2 levées de défense), ou 5 cartes et 21-23 HL (5-4 possible). Ici 20H (21 HL), 3-6-1-3. | 6 cards and 8-8½ playing tricks (2 defensive tricks), or 5 cards and 21-23 HL (5-4 possible). Here 20 HCP (21 HL), 3-6-1-3.} Pass
+Pass {Moins de 5 H. Ici 1H (1 HL), 3-4-3-3. | Less than 5 HCP. Here 1 HCP (1 HL), 3-4-3-3.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:A7.A6.K93.AKQJ86 QJ9643.JT2.52.72 K852.8543.A7.943 T.KQ97.QJT864.T5"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (23 HL), 2-2-3-6. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (23 HL), 2-2-3-6.} Pass 2D {Relais obligatoire. Ici 7H (7 HL), 4-4-2-3. | Compulsory relay. Here 7 HCP (7 HL), 4-4-2-3.} Pass
+2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 21H (23 HL), 2-2-3-6. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 21 HCP (23 HL), 2-2-3-6.} Pass 3C {Stayman 4 réponses. Ici 7H (7 HL), 4-4-2-3. | 4-response Stayman. Here 7 HCP (7 HL), 4-4-2-3.} Pass
+3D {Pas de majeure 4e. Ici 21H (23 HL), 2-2-3-6. | No 4-card major. Here 21 HCP (23 HL), 2-2-3-6.} Pass 3NT {Pas de fit. Ici 7H (7 HL), 4-4-2-3. | No fit. Here 7 HCP (7 HL), 4-4-2-3.} Pass
+Pass {Fin. Ici 21H (23 HL), 2-2-3-6. | End. Here 21 HCP (23 HL), 2-2-3-6.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:85.J742.Q5.KQJ82 J63.KQ8.J872.AT4 9.T9653.K9643.97 AKQT742.A.AT.653"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6S"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 17H (19 HL), 7-1-2-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 17 HCP (19 HL), 7-1-2-3.}
+Pass 2D {Relais obligatoire. Ici 11H (11 HL), 3-3-4-3. | Compulsory relay. Here 11 HCP (11 HL), 3-3-4-3.} Pass 3S {7 très belles cartes : 8-8½ levées de jeu en majeure, 8½-9½ en mineure. Ici 17H (19 HL), 7-1-2-3. | 7 very good cards: 8-8½ playing tricks in a major, 8½-9½ in a minor. Here 17 HCP (19 HL), 7-1-2-3.}
+Pass 4C {Contrôle, fit implicite : espoir de chelem. Ici 11H (11 HL), 3-3-4-3. | Control, implied fit: slam interest. Here 11 HCP (11 HL), 3-3-4-3.} Pass 4NT {Blackwood. Ici 17H (19 HL), 7-1-2-3. | Blackwood. Here 17 HCP (19 HL), 7-1-2-3.}
+Pass 5D {4 ou 1 clé. Ici 11H (11 HL), 3-3-4-3. | 4 or 1 keycard. Here 11 HCP (11 HL), 3-3-4-3.} Pass 5NT {Toutes les clés et la Dame : Blackwood aux Rois, proposition de grand chelem. Ici 17H (19 HL), 7-1-2-3. | All keycards and the queen: king-ask Blackwood, grand slam try. Here 17 HCP (19 HL), 7-1-2-3.}
+Pass 6H {Roi dans la couleur (ordre économique). Ici 11H (11 HL), 3-3-4-3. | King in the suit (economical order). Here 11 HCP (11 HL), 3-3-4-3.} Pass 6S {Petit chelem. Ici 17H (19 HL), 7-1-2-3. | Small slam. Here 17 HCP (19 HL), 7-1-2-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-3-4-3. | Final contract reached (default). Here 11 HCP (11 HL), 3-3-4-3.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:T75.J76.763.J932 J82.T94.AQ952.86 AQ4.AKQ2.KJT.K75 K963.853.84.AQT4"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "2NT"]
+[Result ""]
+[Auction "E"]
+Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 22H (22 HL), 3-4-3-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 22 HCP (22 HL), 3-4-3-3.} Pass
+2D {Relais obligatoire. Ici 2H (2 HL), 3-3-3-4. | Compulsory relay. Here 2 HCP (2 HL), 3-3-3-4.} Pass 2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 22H (22 HL), 3-4-3-3. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 22 HCP (22 HL), 3-4-3-3.} Pass
+Pass {Main nulle. Ici 2H (2 HL), 3-3-3-4. | Nothing. Here 2 HCP (2 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement 2 Trefle fort indetermine - Donne 71"]
+[Board "71"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:6542.KQ83.QT9.A8 AKT.AJ9.AJ64.KQ9 Q8.T762.K8752.32 J973.54.3.JT7654"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "2NT"]
+[Result ""]
+[Auction "S"]
+Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 22H (22 HL), 3-3-4-3. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 22 HCP (22 HL), 3-3-4-3.} Pass 2D {Relais obligatoire. Ici 2H (2 HL), 4-2-1-6. | Compulsory relay. Here 2 HCP (2 HL), 4-2-1-6.}
+Pass 2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 22H (22 HL), 3-3-4-3. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 22 HCP (22 HL), 3-3-4-3.} Pass Pass {Main nulle. Ici 2H (2 HL), 4-2-1-6. | Nothing. Here 2 HCP (2 HL), 4-2-1-6.}
+Pass

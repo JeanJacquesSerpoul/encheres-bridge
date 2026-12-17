@@ -345,7 +345,14 @@ python gen_theme_pbn.py '^drury\.[HS]\.(2C|2NT)$' ../../cli/systems/sef/pbn/drur
     --fr "Drury : réponse d'une main passée" --en "Drury: passed-hand response" -n 25
 ```
 
-**Les séries du SEF** portent leurs enchères et leurs commentaires : elles s'éditent à la main (ou se complètent avec un générateur à part) et ne se régénèrent plus automatiquement quand les règles changent. `gen_theme_pbn.py` ne produit que des séries sans enchères.
+**Les séries du SEF** portent leurs enchères et leurs commentaires : elles s'éditent à la main et ne se régénèrent plus automatiquement quand les règles changent. `gen_theme_pbn.py` ne produit que des séries sans enchères.
+
+**Compléter les séries d'entraînement.** Le harnais `TestThemeDealsGen` ([engine/theme_gen_test.go](engine/theme_gen_test.go)) ajoute des donnes à la fin des séries du SEF, sans toucher à celles qui y sont. Il les fait enchérir par le moteur avec les règles du moment, et chaque enchère porte le sens de sa règle et la main de son auteur, en français et en anglais. Chaque thème y est défini par les règles qu'emploie l'enchère. `THEME_GEN=freq` mesure la fréquence de chaque thème sur des donnes aléatoires et affiche la répartition prévue ; `THEME_GEN=write` écrit les donnes et met à jour les nombres de `pbn/index.json`. Le total visé, `THEME_GEN_TOTAL` (5 000), compte les donnes déjà présentes. Chaque thème reçoit au moins `THEME_GEN_MIN` donnes (20), et le reste suit la fréquence : le total d'un thème est proportionnel à la fréquence de ce thème à la table. Le tirage est reproductible (`THEME_GEN_SEED`, 2027).
+
+```bash
+THEME_GEN=freq go test -run TestThemeDealsGen -v ./engine                       # la répartition
+THEME_GEN=write go test -run TestThemeDealsGen -timeout 30m -v ./engine         # l'écrire (environ 4 min)
+```
 
 Pour un autre système, on passe ses règles et on écrit dans son dossier : `--rules ../../cli/systems/<id>/rules.yaml` et `../../cli/systems/<id>/pbn/<fichier>.pbn`.
 
@@ -374,7 +381,7 @@ Un commentaire peut porter **les deux langues, séparées par une barre vertical
 
 `[Auction "…"]` porte le donneur, et sa valeur doit être celle de `[Dealer]` : c'est la règle PBN, et la donne est écartée sinon. L'entraînement ne retient que les donnes dont l'enchère est **lisible, légale et finie**, et dont les quatre mains sont complètes ; `[Declarer]` et `[Contract]` sont alors déduits de la séquence, qui fait foi.
 
-[cli/systems/sef/pbn/2-faible.pbn](cli/systems/sef/pbn/2-faible.pbn) et ses 14 donnes en sont l'exemple ; les autres séries du SEF n'ont pas encore leur `[Auction]`, et l'entraînement ne peut donc pas encore les proposer.
+Toutes les séries du SEF sont à ce format, soit 5 000 donnes d'entraînement réparties sur 27 thèmes ; [cli/systems/sef/pbn/2-faible.pbn](cli/systems/sef/pbn/2-faible.pbn) en est un exemple.
 
 ### Voir les enchères
 

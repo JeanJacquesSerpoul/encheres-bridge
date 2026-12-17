@@ -878,3 +878,363 @@ Pass Pass
 [Auction "S"]
 1S {Ouverture de 1P : 5 cartes a Pique, 13H. | 1S opening: 5 spades, 13 HCP.} 1NT {Intervention adverse a 1SA (16-18). | Opponent overcalls 1NT (16-18).} 3C {Rencontre apres l'intervention a 1SA : 4 atouts a Pique et 6 cartes a Trefle (AJT853), 9H (14 HLD). | Fit-showing jump over the 1NT overcall: 4-card spade support and 6 clubs (AJT853), 9 HCP (14 HLD).} Pass
 4S {Manche : 13H. | Game: 13 HCP.} Pass Pass Pass
+
+[Event "Entrainement Rencontre - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:QJ754.76.J62.T52 962.K842.3.AK864 AK83.A5.98754.93 T.QJT93.AKQT.QJ7"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 15H (16 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 15 HCP (16 HL), 1-5-4-3.}
+Pass 3C {Rencontre : 4 atouts ♥ et belle couleur 5e à ♣, 11+ HLD, main passée. Ici 10H (11 HL), 3-4-1-5. | Fit-showing jump: four ♥ and a good five-card ♣ suit, 11+ HLD, passed hand. Here 10 HCP (11 HL), 3-4-1-5.} Pass 4H {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 15H (16 HL), 1-5-4-3. | Game: 13+ HCP or honours in the fit-showing suit. Here 15 HCP (16 HL), 1-5-4-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 10H (11 HL), 3-4-1-5. | Final contract reached (default). Here 10 HCP (11 HL), 3-4-1-5.} Pass
+
+[Event "Entrainement Rencontre - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:JT76.A543.KQ542. Q983.T.J83.AJ965 A4.QJ876.AT97.Q8 K52.K92.6.KT7432"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 2-5-4-2. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 2-5-4-2.} Pass
+3D {Rencontre : 4 atouts ♥ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 10H (11 HL), 4-4-5-0. | Fit-showing jump: four ♥ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 10 HCP (11 HL), 4-4-5-0.} Pass 4H {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 13H (14 HL), 2-5-4-2. | Game: 13+ HCP or honours in the fit-showing suit. Here 13 HCP (14 HL), 2-5-4-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 10H (11 HL), 4-4-5-0. | Final contract reached (default). Here 10 HCP (11 HL), 4-4-5-0.} Pass
+
+[Event "Entrainement Rencontre - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:KT65.763.94.Q962 A2.K854.K7632.T3 843..QJT85.KJ754 QJ97.AQJT92.A.A8"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 18H (19 HL), 4-6-1-2. | 5+ hearts, 12+ HCP. Here 18 HCP (19 HL), 4-6-1-2.}
+Pass 3D {Rencontre : 4 atouts ♥ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 10H (10 HL), 2-4-5-2. | Fit-showing jump: four ♥ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 10 HCP (10 HL), 2-4-5-2.} Pass 4H {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 18H (19 HL), 4-6-1-2. | Game: 13+ HCP or honours in the fit-showing suit. Here 18 HCP (19 HL), 4-6-1-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 2-4-5-2. | Final contract reached (default). Here 10 HCP (10 HL), 2-4-5-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:J7652.A.93.T9632 .QJ83.AT874.J875 QT943.T94.KQJ2.4 AK8.K7652.65.AKQ"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 19H (19 HL), 3-5-2-3. | 5+ hearts, 12+ HCP. Here 19 HCP (19 HL), 3-5-2-3.}
+Pass 3D {Rencontre : 4 atouts ♥ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 8H (8 HL), 0-4-5-4. | Fit-showing jump: four ♥ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 8 HCP (8 HL), 0-4-5-4.} Pass 4H {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 19H (19 HL), 3-5-2-3. | Game: 13+ HCP or honours in the fit-showing suit. Here 19 HCP (19 HL), 3-5-2-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 0-4-5-4. | Final contract reached (default). Here 8 HCP (8 HL), 0-4-5-4.} Pass
+
+[Event "Entrainement Rencontre - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:75.AKQJ2.9862.T9 QT93.96.T5.AK752 A8.87.AK743.QJ64 KJ642.T543.QJ.83"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3D"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (15 HL), 2-2-5-4. | Longest minor (4-4: 1♦). Here 14 HCP (15 HL), 2-2-5-4.} Pass
+2H {Rencontre : 4 atouts ♦ et belle couleur 5e à ♥ (4+ H), 12+ HLD, main passée. Ici 10H (11 HL), 2-5-4-2. | Fit-showing jump: four ♦ and a good five-card ♥ suit (4+ HCP), 12+ HLD, passed hand. Here 10 HCP (11 HL), 2-5-4-2.} Pass 3D {Pas de fit majeur : retour à la mineure fittée. Ici 14H (15 HL), 2-2-5-4. | No major fit: back to the minor fit. Here 14 HCP (15 HL), 2-2-5-4.} Pass
+Pass {Partielle. Ici 10H (11 HL), 2-5-4-2. | Part score. Here 10 HCP (11 HL), 2-5-4-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:76.Q3.AT762.J952 8.AJ764.Q98.QT73 KT9543.952.KJ4.A AQJ2.KT8.53.K864"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2H"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 4-3-2-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 4-3-2-4.}
+Pass 2H {Rencontre : 4 atouts ♣ et belle couleur 5e à ♥ (4+ H), 12+ HLD, main passée. Ici 9H (10 HL), 1-5-3-4. | Fit-showing jump: four ♣ and a good five-card ♥ suit (4+ HCP), 12+ HLD, passed hand. Here 9 HCP (10 HL), 1-5-3-4.} Pass Pass {Fit majeur 5-3 : on joue la partielle. Ici 13H (13 HL), 4-3-2-4. | 5-3 major fit: play the part score. Here 13 HCP (13 HL), 4-3-2-4.}
+Pass
+
+[Event "Entrainement Rencontre - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:986.AK542.QJ4.T9 JT53.T6.T6.AK842 2.87.AK987.QJ653 AKQ74.QJ93.532.7"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3S"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 12H (13 HL), 5-4-3-1. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 12 HCP (13 HL), 5-4-3-1.}
+Pass 3C {Rencontre : 4 atouts ♠ et belle couleur 5e à ♣, 11+ HLD, main passée. Ici 8H (9 HL), 4-2-2-5. | Fit-showing jump: four ♠ and a good five-card ♣ suit, 11+ HLD, passed hand. Here 8 HCP (9 HL), 4-2-2-5.} Pass 3S {Minimum, peu de valeurs dans la couleur de rencontre : retour à l'atout. Ici 12H (13 HL), 5-4-3-1. | Minimum, little in the fit-showing suit: back to the trump suit. Here 12 HCP (13 HL), 5-4-3-1.}
+Pass Pass {Partielle. Ici 8H (9 HL), 4-2-2-5. | Part score. Here 8 HCP (9 HL), 4-2-2-5.} Pass
+
+[Event "Entrainement Rencontre - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:KJT86.AK6.9876.2 AQ742.J953.T5.93 .T7.AKJ432.AJ875 953.Q842.Q.KQT64"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3D"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (16 HL), 0-2-6-5. | Longest minor (4-4: 1♦). Here 13 HCP (16 HL), 0-2-6-5.} Pass
+2S {Rencontre : 4 atouts ♦ et belle couleur 5e à ♠ (4+ H), 12+ HLD, main passée. Ici 11H (12 HL), 5-3-4-1. | Fit-showing jump: four ♦ and a good five-card ♠ suit (4+ HCP), 12+ HLD, passed hand. Here 11 HCP (12 HL), 5-3-4-1.} Pass 3D {Pas de fit majeur : retour à la mineure fittée. Ici 13H (16 HL), 0-2-6-5. | No major fit: back to the minor fit. Here 13 HCP (16 HL), 0-2-6-5.} Pass
+Pass {Partielle. Ici 11H (12 HL), 5-3-4-1. | Part score. Here 11 HCP (12 HL), 5-3-4-1.} Pass
+
+[Event "Entrainement Rencontre - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:KQ4.9732.6.AJT75 J52.5.AQJ.K86432 T963.AKQ84.K52.9 A87.JT6.T98743.Q"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1H {5+ cœurs, 12+ H. Ici 12H (13 HL), 4-5-3-1. | 5+ hearts, 12+ HCP. Here 12 HCP (13 HL), 4-5-3-1.} Pass
+3C {Rencontre : 4 atouts ♥ et belle couleur 5e à ♣, 11+ HLD, main passée. Ici 10H (11 HL), 3-4-1-5. | Fit-showing jump: four ♥ and a good five-card ♣ suit, 11+ HLD, passed hand. Here 10 HCP (11 HL), 3-4-1-5.} Pass 3H {Minimum, peu de valeurs dans la couleur de rencontre : retour à l'atout. Ici 12H (13 HL), 4-5-3-1. | Minimum, little in the fit-showing suit: back to the trump suit. Here 12 HCP (13 HL), 4-5-3-1.} Pass
+Pass {Partielle. Ici 10H (11 HL), 3-4-1-5. | Part score. Here 10 HCP (11 HL), 3-4-1-5.} Pass
+
+[Event "Entrainement Rencontre - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:Q952.43.AK542.87 AT84.QT972.QJ.62 KJ763.6.T93.AKQ3 .AKJ85.876.JT954"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (14 HL), 5-1-3-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (14 HL), 5-1-3-4.} Pass
+3D {Rencontre : 4 atouts ♠ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 9H (10 HL), 4-2-5-2. | Fit-showing jump: four ♠ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 9 HCP (10 HL), 4-2-5-2.} Pass 4S {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 13H (14 HL), 5-1-3-4. | Game: 13+ HCP or honours in the fit-showing suit. Here 13 HCP (14 HL), 5-1-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 9H (10 HL), 4-2-5-2. | Final contract reached (default). Here 9 HCP (10 HL), 4-2-5-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:762.KJ8.Q2.Q9854 .Q974.KJ7543.KJ7 KT9853.3.AT96.A6 AQJ4.AT652.8.T32"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3H"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1H {4e position, 10-11 H : règle des 15 (H + nombre de piques ≥ 15). Ici 11H (11 HL), 4-5-1-3. | Fourth seat, 10-11 HCP: rule of 15 (HCP + number of spades ≥ 15). Here 11 HCP (11 HL), 4-5-1-3.}
+Pass 3D {Rencontre : 4 atouts ♥ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 10H (12 HL), 0-4-6-3. | Fit-showing jump: four ♥ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 10 HCP (12 HL), 0-4-6-3.} Pass 3H {Minimum, peu de valeurs dans la couleur de rencontre : retour à l'atout. Ici 11H (11 HL), 4-5-1-3. | Minimum, little in the fit-showing suit: back to the trump suit. Here 11 HCP (11 HL), 4-5-1-3.}
+Pass Pass {Partielle. Ici 10H (12 HL), 0-4-6-3. | Part score. Here 10 HCP (12 HL), 0-4-6-3.} Pass
+
+[Event "Entrainement Rencontre - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:A732.A9.KT542.43 K6.KQ764.Q73.JT2 QJT85.J8.AJ6.A97 94.T532.98.KQ865"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (14 HL), 5-2-3-3. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (14 HL), 5-2-3-3.} Pass
+3D {Rencontre : 4 atouts ♠ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 11H (11 HL), 4-2-5-2. | Fit-showing jump: four ♠ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 11 HCP (11 HL), 4-2-5-2.} Pass 4S {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 13H (14 HL), 5-2-3-3. | Game: 13+ HCP or honours in the fit-showing suit. Here 13 HCP (14 HL), 5-2-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-2-5-2. | Final contract reached (default). Here 11 HCP (11 HL), 4-2-5-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:KQ875.JT3.7.AT53 J92.K82.QJ942.42 3.964.AK83.KQJ86 AT64.AQ75.T65.97"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3C"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (14 HL), 1-3-4-5. | Longest minor (3-3: 1♣). Here 13 HCP (14 HL), 1-3-4-5.} Pass
+2S {Rencontre : 4 atouts ♣ et belle couleur 5e à ♠ (4+ H), 12+ HLD, main passée. Ici 10H (11 HL), 5-3-1-4. | Fit-showing jump: four ♣ and a good five-card ♠ suit (4+ HCP), 12+ HLD, passed hand. Here 10 HCP (11 HL), 5-3-1-4.} Pass 3C {Pas de fit majeur : retour à la mineure fittée. Ici 13H (14 HL), 1-3-4-5. | No major fit: back to the minor fit. Here 13 HCP (14 HL), 1-3-4-5.} Pass
+Pass {Partielle. Ici 10H (11 HL), 5-3-1-4. | Part score. Here 10 HCP (11 HL), 5-3-1-4.} Pass
+
+[Event "Entrainement Rencontre - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:J4.KJT762.AJ2.73 AKT85.8.T97.Q542 62.943.KQ8543.A6 Q973.AQ5.6.KJT98"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2S"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (13 HL), 4-3-1-5. | Longest minor (3-3: 1♣). Here 12 HCP (13 HL), 4-3-1-5.}
+Pass 2S {Rencontre : 4 atouts ♣ et belle couleur 5e à ♠ (4+ H), 12+ HLD, main passée. Ici 9H (10 HL), 5-1-3-4. | Fit-showing jump: four ♣ and a good five-card ♠ suit (4+ HCP), 12+ HLD, passed hand. Here 9 HCP (10 HL), 5-1-3-4.} Pass Pass {Fit majeur 5-3 : on joue la partielle. Ici 12H (13 HL), 4-3-1-5. | 5-3 major fit: play the part score. Here 12 HCP (13 HL), 4-3-1-5.}
+Pass
+
+[Event "Entrainement Rencontre - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:Q97.Q87.Q43.JT73 A5432.62.KJ72.K2 JT6.A943.65.A854 K8.KJT5.AT98.Q96"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3D"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 2-4-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 2-4-4-3.}
+Pass 2S {Rencontre : 4 atouts ♦ et belle couleur 5e à ♠ (4+ H), 12+ HLD, main passée. Ici 11H (11 HL), 5-2-4-2. | Fit-showing jump: four ♦ and a good five-card ♠ suit (4+ HCP), 12+ HLD, passed hand. Here 11 HCP (11 HL), 5-2-4-2.} Pass 3D {Pas de fit majeur : retour à la mineure fittée. Ici 13H (13 HL), 2-4-4-3. | No major fit: back to the minor fit. Here 13 HCP (13 HL), 2-4-4-3.}
+Pass Pass {Partielle. Ici 11H (11 HL), 5-2-4-2. | Part score. Here 11 HCP (11 HL), 5-2-4-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:K9532.6.9.AQ8762 T4.8732.KQT865.5 AJ876.J.A32.KJ94 Q.AKQT954.J74.T3"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (14 HL), 5-1-3-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (14 HL), 5-1-3-4.} 2H {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 12H (14 HL), 1-7-3-2. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 12 HCP (14 HL), 1-7-3-2.}
+4C {Rencontre : 4 atouts ♠ et belle couleur 5e à ♣, 12+ HLD. Ici 9H (11 HL), 5-1-1-6. | Fit-showing jump: four ♠ and a good five-card ♣ suit, 12+ HLD. Here 9 HCP (11 HL), 5-1-1-6.} Pass 4S {La rencontre est forcing de manche : 4 dans la majeure. Ici 14H (14 HL), 5-1-3-4. | The fit-showing jump is game forcing: four of the major. Here 14 HCP (14 HL), 5-1-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 9H (11 HL), 5-1-1-6. | Final contract reached (default). Here 9 HCP (11 HL), 5-1-1-6.} Pass
+
+[Event "Entrainement Rencontre - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T42.AJ.87.T96542 86.K976.AT953.Q8 J953.43.Q6.AKJ73 AKQ7.QT852.KJ42."]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 15H (15 HL), 4-5-4-0. | 5+ hearts, 12+ HCP. Here 15 HCP (15 HL), 4-5-4-0.}
+Pass 3D {Rencontre : 4 atouts ♥ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 9H (9 HL), 2-4-5-2. | Fit-showing jump: four ♥ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 9 HCP (9 HL), 2-4-5-2.} Pass 4H {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 15H (15 HL), 4-5-4-0. | Game: 13+ HCP or honours in the fit-showing suit. Here 15 HCP (15 HL), 4-5-4-0.}
+Pass Pass {Contrat final atteint (défaut). Ici 9H (9 HL), 2-4-5-2. | Final contract reached (default). Here 9 HCP (9 HL), 2-4-5-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:Q764.82.KQJ86.QJ T52.J54.72.T9872 AKJ98.AT63.A3.63 3.KQ97.T954.AK54"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 16H (17 HL), 5-4-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 16 HCP (17 HL), 5-4-2-2.} Pass
+3D {Rencontre : 4 atouts ♠ et belle couleur 5e à ♦, 11+ HLD, main passée. Ici 11H (11 HL), 4-2-5-2. | Fit-showing jump: four ♠ and a good five-card ♦ suit, 11+ HLD, passed hand. Here 11 HCP (11 HL), 4-2-5-2.} Pass 4S {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 16H (17 HL), 5-4-2-2. | Game: 13+ HCP or honours in the fit-showing suit. Here 16 HCP (17 HL), 5-4-2-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-2-5-2. | Final contract reached (default). Here 11 HCP (11 HL), 4-2-5-2.} Pass
+
+[Event "Entrainement Rencontre - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:T864.A6.AQ76.T73 92.KT543.4.KQ864 J73.9.KJT92.A952 AKQ5.QJ872.853.J"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 13H (13 HL), 4-5-3-1. | 5+ hearts, 12+ HCP. Here 13 HCP (13 HL), 4-5-3-1.}
+Pass 3C {Rencontre : 4 atouts ♥ et belle couleur 5e à ♣, 11+ HLD, main passée. Ici 8H (9 HL), 2-5-1-5. | Fit-showing jump: four ♥ and a good five-card ♣ suit, 11+ HLD, passed hand. Here 8 HCP (9 HL), 2-5-1-5.} Pass 4H {Manche : 13+ H ou des honneurs dans la couleur de rencontre. Ici 13H (13 HL), 4-5-3-1. | Game: 13+ HCP or honours in the fit-showing suit. Here 13 HCP (13 HL), 4-5-3-1.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (9 HL), 2-5-1-5. | Final contract reached (default). Here 8 HCP (9 HL), 2-5-1-5.} Pass
+
+[Event "Entrainement Rencontre - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:JT.QT98653.A.A32 K732..KQ98.KT975 84.A2.JT432.QJ84 AQ965.KJ74.765.6"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3S"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1S {4e position, 10-11 H : règle des 15 (H + nombre de piques ≥ 15). Ici 10H (11 HL), 5-4-3-1. | Fourth seat, 10-11 HCP: rule of 15 (HCP + number of spades ≥ 15). Here 10 HCP (11 HL), 5-4-3-1.}
+Pass 3C {Rencontre : 4 atouts ♠ et belle couleur 5e à ♣, 11+ HLD, main passée. Ici 11H (11 HL), 4-0-4-5. | Fit-showing jump: four ♠ and a good five-card ♣ suit, 11+ HLD, passed hand. Here 11 HCP (11 HL), 4-0-4-5.} Pass 3S {Minimum, peu de valeurs dans la couleur de rencontre : retour à l'atout. Ici 10H (11 HL), 5-4-3-1. | Minimum, little in the fit-showing suit: back to the trump suit. Here 10 HCP (11 HL), 5-4-3-1.}
+Pass Pass {Partielle. Ici 11H (11 HL), 4-0-4-5. | Part score. Here 11 HCP (11 HL), 4-0-4-5.} Pass

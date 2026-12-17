@@ -878,3 +878,373 @@ Pass Pass
 2S {Naturel, 5+ cartes. Ici 24H (24 HL), 5-1-3-4. | Natural, 5+ cards. Here 24 HCP (24 HL), 5-1-3-4.} Pass 3S {Soutien sous la manche : espoir de chelem. Ici 3H (3 HL), 3-4-4-2. | Raise below game: slam interest. Here 3 HCP (3 HL), 3-4-4-2.} Pass
 4S {Conclusion. Ici 24H (24 HL), 5-1-3-4. | Sign-off. Here 24 HCP (24 HL), 5-1-3-4.} Pass Pass Pass
 
+[Event "Entrainement 2 Carreau forcing de manche - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T54.T3.8643.Q973 73.J962.AJT7.J85 AKQJ2.AK5..AT642 986.Q874.KQ952.K"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 21H (22 HL), 5-3-0-5. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 21 HCP (22 HL), 5-3-0-5.} Pass
+2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 2H (2 HL), 3-2-4-4. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 2 HCP (2 HL), 3-2-4-4.} Pass 2S {Naturel, 5+ cartes. Ici 21H (22 HL), 5-3-0-5. | Natural, 5+ cards. Here 21 HCP (22 HL), 5-3-0-5.} Pass
+2NT {Enchère par défaut. Ici 2H (2 HL), 3-2-4-4. | Default bid. Here 2 HCP (2 HL), 3-2-4-4.} Pass 3C {4+ cartes. Ici 21H (22 HL), 5-3-0-5. | 4+ cards. Here 21 HCP (22 HL), 5-3-0-5.} Pass
+3NT {Manche à SA. Ici 2H (2 HL), 3-2-4-4. | Game in NT. Here 2 HCP (2 HL), 3-2-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 21H (22 HL), 5-3-0-5. | Final contract reached (default). Here 21 HCP (22 HL), 5-3-0-5.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:J76.JT2.Q3.T7532 AKQ4.AK65.K52.AQ 98532.Q83.T9.984 T.974.AJ8764.KJ6"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "6NT"]
+[Result ""]
+[Auction "W"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 25H (24 HL), 4-4-3-2. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 25 HCP (24 HL), 4-4-3-2.} Pass 3D {As de ♦. Ici 9H (11 HL), 1-3-6-3. | ♦ ace. Here 9 HCP (11 HL), 1-3-6-3.}
+Pass 6NT {Régulier, un As au plus manque : 6SA. Ici 25H (24 HL), 4-4-3-2. | Balanced, at most one ace missing: 6NT. Here 25 HCP (24 HL), 4-4-3-2.} Pass Pass {Contrat final atteint (défaut). Ici 9H (11 HL), 1-3-6-3. | Final contract reached (default). Here 9 HCP (11 HL), 1-3-6-3.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:KQ.93.863.986432 A.AKQT84.7.AQJ75 T732.6.AKQ954.KT J98654.J752.JT2."]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6H"]
+[Result ""]
+[Auction "N"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 20H (22 HL), 1-6-1-5. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 20 HCP (22 HL), 1-6-1-5.} Pass 2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 3H (3 HL), 6-4-3-0. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 3 HCP (3 HL), 6-4-3-0.}
+Pass 6H {Un As au plus manque : petit chelem. Ici 20H (22 HL), 1-6-1-5. | At most one ace missing: small slam. Here 20 HCP (22 HL), 1-6-1-5.} Pass Pass {Contrat final atteint (défaut). Ici 3H (3 HL), 6-4-3-0. | Final contract reached (default). Here 3 HCP (3 HL), 6-4-3-0.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:2.Q97.KQJ3.QT943 Q7.AT543.87.8652 T95.KJ862.942.J7 AKJ8643..AT65.AK"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6S"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 19H (21 HL), 7-0-4-2. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 19 HCP (21 HL), 7-0-4-2.}
+Pass 2S {Un As majeur. Ici 6H (6 HL), 2-5-2-4. | One major ace. Here 6 HCP (6 HL), 2-5-2-4.} Pass 6S {Au plus un As manque et 12 levées comptées : petit chelem. Ici 19H (21 HL), 7-0-4-2. | At most one ace missing and 12 tricks counted: small slam. Here 19 HCP (21 HL), 7-0-4-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 6H (6 HL), 2-5-2-4. | Final contract reached (default). Here 6 HCP (6 HL), 2-5-2-4.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:AKQJ94.A5.KJ.AQ2 76532.KJ98.4.KJ3 T.Q42.QT87.98765 8.T763.A96532.T4"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 24H (25 HL), 6-2-2-3. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 24 HCP (25 HL), 6-2-2-3.} Pass 2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 4H (4 HL), 1-3-4-5. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 4 HCP (4 HL), 1-3-4-5.} Pass
+2S {Naturel, 5+ cartes. Ici 24H (25 HL), 6-2-2-3. | Natural, 5+ cards. Here 24 HCP (25 HL), 6-2-2-3.} Pass 2NT {Enchère par défaut. Ici 4H (4 HL), 1-3-4-5. | Default bid. Here 4 HCP (4 HL), 1-3-4-5.} Pass
+3S {6 cartes. Ici 24H (25 HL), 6-2-2-3. | 6 cards. Here 24 HCP (25 HL), 6-2-2-3.} Pass 3NT {Manche à SA. Ici 4H (4 HL), 1-3-4-5. | Game in NT. Here 4 HCP (4 HL), 1-3-4-5.} Pass
+Pass {Contrat final atteint (défaut). Ici 24H (25 HL), 6-2-2-3. | Final contract reached (default). Here 24 HCP (25 HL), 6-2-2-3.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:T985.T96.982.832 AKJ.AQ3.AKJT4.A6 642.842.7.KJT954 Q73.KJ75.Q653.Q7"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6NT"]
+[Result ""]
+[Auction "W"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 26H (27 HL), 3-3-5-2. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 26 HCP (27 HL), 3-3-5-2.} Pass 2NT {Pas d'As, 8+ H, au moins deux cartes par couleur. Ici 10H (10 HL), 3-4-4-2. | No aces, 8+ HCP, at least two cards in every suit. Here 10 HCP (10 HL), 3-4-4-2.}
+Pass 6NT {Régulier, un As au plus manque : 6SA. Ici 26H (27 HL), 3-3-5-2. | Balanced, at most one ace missing: 6NT. Here 26 HCP (27 HL), 3-3-5-2.} Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 3-4-4-2. | Final contract reached (default). Here 10 HCP (10 HL), 3-4-4-2.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:973.864.J87642.7 6.KQT2.KT5.J6543 AKQT42..AQ3.AK98 J85.AJ9753.9.QT2"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 22H (24 HL), 6-0-3-4. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 22 HCP (24 HL), 6-0-3-4.} Pass
+2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 1H (1 HL), 3-3-6-1. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 1 HCP (1 HL), 3-3-6-1.} Pass 6S {Un As au plus manque : petit chelem. Ici 22H (24 HL), 6-0-3-4. | At most one ace missing: small slam. Here 22 HCP (24 HL), 6-0-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 1H (1 HL), 3-3-6-1. | Final contract reached (default). Here 1 HCP (1 HL), 3-3-6-1.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:J865.K72.872.J92 3.AQJT6.K9654.64 AKQT94.95..AKQ85 72.843.AQJT3.T73"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "5S"]
+[Result ""]
+[Auction "E"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 18H (21 HL), 6-2-0-5. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 18 HCP (21 HL), 6-2-0-5.} Pass
+2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 5H (5 HL), 4-3-3-3. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 5 HCP (5 HL), 4-3-3-3.} Pass 2S {Naturel, 5+ cartes. Ici 18H (21 HL), 6-2-0-5. | Natural, 5+ cards. Here 18 HCP (21 HL), 6-2-0-5.} Pass
+3S {Soutien sous la manche : espoir de chelem. Ici 5H (5 HL), 4-3-3-3. | Raise below game: slam interest. Here 5 HCP (5 HL), 4-3-3-3.} Pass 4NT {Blackwood. Ici 18H (21 HL), 6-2-0-5. | Blackwood. Here 18 HCP (21 HL), 6-2-0-5.} Pass
+5C {3 ou 0 clé. Ici 5H (5 HL), 4-3-3-3. | 3 or 0 keycards. Here 5 HCP (5 HL), 4-3-3-3.} Pass 5S {Deux clés manquent : on s'arrête à 5. Ici 18H (21 HL), 6-2-0-5. | Two keycards missing: stop at 5. Here 18 HCP (21 HL), 6-2-0-5.} Pass
+Pass {Contrat final atteint (défaut). Ici 5H (5 HL), 4-3-3-3. | Final contract reached (default). Here 5 HCP (5 HL), 4-3-3-3.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:542.K85.8642.T62 AK8.A7.AJT97.AK9 QJT7.9432.KQ3.85 963.QJT6.5.QJ743"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 23H (24 HL), 3-2-5-3. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 23 HCP (24 HL), 3-2-5-3.} Pass 2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 6H (7 HL), 3-4-1-5. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 6 HCP (7 HL), 3-4-1-5.}
+Pass 2NT {Redemande par défaut, souvent régulière. Ici 23H (24 HL), 3-2-5-3. | Default rebid, often balanced. Here 23 HCP (24 HL), 3-2-5-3.} Pass 3C {Stayman, sans minimum de points. Ici 6H (7 HL), 3-4-1-5. | Stayman, no point minimum. Here 6 HCP (7 HL), 3-4-1-5.}
+Pass 3D {Pas de majeure 4e. Ici 23H (24 HL), 3-2-5-3. | No 4-card major. Here 23 HCP (24 HL), 3-2-5-3.} Pass 3NT {Pas de fit. Ici 6H (7 HL), 3-4-1-5. | No fit. Here 6 HCP (7 HL), 3-4-1-5.}
+Pass Pass {Fin. Ici 23H (24 HL), 3-2-5-3. | End. Here 23 HCP (24 HL), 3-2-5-3.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:9865.8.J932.AT93 T42.972.KQ.QJ765 J7.Q653.T8764.84 AKQ3.AKJT4.A5.K2"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 24H (25 HL), 4-5-2-2. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 24 HCP (25 HL), 4-5-2-2.}
+Pass 2NT {Pas d'As, 8+ H, au moins deux cartes par couleur. Ici 8H (8 HL), 3-3-2-5. | No aces, 8+ HCP, at least two cards in every suit. Here 8 HCP (8 HL), 3-3-2-5.} Pass 3H {Naturel : 6 cartes, ou 5 belles cartes et main irrégulière. Ici 24H (25 HL), 4-5-2-2. | Natural: 6 cards, or 5 good cards and an unbalanced hand. Here 24 HCP (25 HL), 4-5-2-2.}
+Pass 4H {Fit : manche. Ici 8H (8 HL), 3-3-2-5. | Fit: game. Here 8 HCP (8 HL), 3-3-2-5.} Pass Pass {Contrat final atteint (défaut). Ici 24H (25 HL), 4-5-2-2. | Final contract reached (default). Here 24 HCP (25 HL), 4-5-2-2.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:T54.J86.K8.J9764 QJ8.T43.975.T532 AK.AKQ5.AQJT4.K8 97632.972.632.AQ"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 26H (26 HL), 2-4-5-2. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 26 HCP (26 HL), 2-4-5-2.} Pass
+2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 5H (5 HL), 3-3-2-5. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 5 HCP (5 HL), 3-3-2-5.} Pass 3D {Naturel : 6 cartes, ou 5 belles cartes et main irrégulière. Ici 26H (26 HL), 2-4-5-2. | Natural: 6 cards, or 5 good cards and an unbalanced hand. Here 26 HCP (26 HL), 2-4-5-2.} Pass
+3NT {Pas de fit : 3SA. Ici 5H (5 HL), 3-3-2-5. | No fit: 3NT. Here 5 HCP (5 HL), 3-3-2-5.} Pass Pass {Contrat final atteint (défaut). Ici 26H (26 HL), 2-4-5-2. | Final contract reached (default). Here 26 HCP (26 HL), 2-4-5-2.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:T6.A532.732.KJ83 AKQ9843.Q6.AKQ6. .KT84.J95.QT9764 J752.J97.T84.A52"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6S"]
+[Result ""]
+[Auction "E"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 20H (23 HL), 7-2-4-0. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 20 HCP (23 HL), 7-2-4-0.} Pass 3C {As de ♣. Ici 6H (6 HL), 4-3-3-3. | ♣ ace. Here 6 HCP (6 HL), 4-3-3-3.}
+Pass 6S {Un As au plus manque : petit chelem. Ici 20H (23 HL), 7-2-4-0. | At most one ace missing: small slam. Here 20 HCP (23 HL), 7-2-4-0.} Pass Pass {Contrat final atteint (défaut). Ici 6H (6 HL), 4-3-3-3. | Final contract reached (default). Here 6 HCP (6 HL), 4-3-3-3.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:98.QJ9653.76.J54 AK3.AT.AQJT432.A QJ7654.K7.9.T732 T2.842.K85.KQ986"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "5D"]
+[Result ""]
+[Auction "S"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 22H (24 HL), 3-2-7-1. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 22 HCP (24 HL), 3-2-7-1.} Pass 2NT {Pas d'As, 8+ H, au moins deux cartes par couleur. Ici 8H (9 HL), 2-3-3-5. | No aces, 8+ HCP, at least two cards in every suit. Here 8 HCP (9 HL), 2-3-3-5.}
+Pass 3D {Naturel : 6 cartes, ou 5 belles cartes et main irrégulière. Ici 22H (24 HL), 3-2-7-1. | Natural: 6 cards, or 5 good cards and an unbalanced hand. Here 22 HCP (24 HL), 3-2-7-1.} Pass 4D {Soutien sous la manche : espoir de chelem. Ici 8H (9 HL), 2-3-3-5. | Raise below game: slam interest. Here 8 HCP (9 HL), 2-3-3-5.}
+Pass 5D {Conclusion. Ici 22H (24 HL), 3-2-7-1. | Sign-off. Here 22 HCP (24 HL), 3-2-7-1.} Pass Pass {Contrat final atteint (défaut). Ici 8H (9 HL), 2-3-3-5. | Final contract reached (default). Here 8 HCP (9 HL), 2-3-3-5.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:T975.54.7.T97654 Q82.KQ2.JT965.J8 AK.AT876.AKQ83.Q J643.J93.42.AK32"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 22H (21 HL), 2-5-5-1. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 22 HCP (21 HL), 2-5-5-1.} Pass
+2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 0H (0 HL), 4-2-1-6. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 0 HCP (0 HL), 4-2-1-6.} Pass 3D {Naturel : 6 cartes, ou 5 belles cartes et main irrégulière. Ici 22H (21 HL), 2-5-5-1. | Natural: 6 cards, or 5 good cards and an unbalanced hand. Here 22 HCP (21 HL), 2-5-5-1.} Pass
+3NT {Pas de fit : 3SA. Ici 0H (0 HL), 4-2-1-6. | No fit: 3NT. Here 0 HCP (0 HL), 4-2-1-6.} Pass Pass {Contrat final atteint (défaut). Ici 22H (21 HL), 2-5-5-1. | Final contract reached (default). Here 22 HCP (21 HL), 2-5-5-1.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:J8.KJ53.762.KQT4 92.A9742.A8.9765 T4.QT86.JT3.AJ32 AKQ7653..KQ954.8"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6S"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 14H (18 HL), 7-0-5-1. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 14 HCP (18 HL), 7-0-5-1.}
+Pass 3H {2 As de même couleur. Ici 8H (8 HL), 2-5-2-4. | 2 aces of the same color. Here 8 HCP (8 HL), 2-5-2-4.} Pass 6S {Au plus un As manque et 12 levées comptées : petit chelem. Ici 14H (18 HL), 7-0-5-1. | At most one ace missing and 12 tricks counted: small slam. Here 14 HCP (18 HL), 7-0-5-1.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 2-5-2-4. | Final contract reached (default). Here 8 HCP (8 HL), 2-5-2-4.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:KQ9.J53.KQT42.86 AJ874.2.865.K942 T.AKQ9864.A.AQ73 6532.T7.J973.JT5"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6H"]
+[Result ""]
+[Auction "E"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 19H (21 HL), 1-7-1-4. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 19 HCP (21 HL), 1-7-1-4.} Pass
+2NT {Pas d'As, 8+ H, au moins deux cartes par couleur. Ici 11H (12 HL), 3-3-5-2. | No aces, 8+ HCP, at least two cards in every suit. Here 11 HCP (12 HL), 3-3-5-2.} Pass 6H {Un As au plus manque : petit chelem. Ici 19H (21 HL), 1-7-1-4. | At most one ace missing: small slam. Here 19 HCP (21 HL), 1-7-1-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 3-3-5-2. | Final contract reached (default). Here 11 HCP (12 HL), 3-3-5-2.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:KT53.JT543.J53.7 A9.A7.AKQ6.AQJ85 J764.K2.982.KT42 Q82.Q986.T74.963"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "5C"]
+[Result ""]
+[Auction "S"]
+Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 24H (25 HL), 2-2-4-5. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 24 HCP (25 HL), 2-2-4-5.} Pass 2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 4H (4 HL), 3-4-3-3. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 4 HCP (4 HL), 3-4-3-3.}
+Pass 3C {Naturel : 6 cartes, ou 5 belles cartes et main irrégulière. Ici 24H (25 HL), 2-2-4-5. | Natural: 6 cards, or 5 good cards and an unbalanced hand. Here 24 HCP (25 HL), 2-2-4-5.} Pass 4C {Soutien sous la manche : espoir de chelem. Ici 4H (4 HL), 3-4-3-3. | Raise below game: slam interest. Here 4 HCP (4 HL), 3-4-3-3.}
+Pass 5C {Conclusion. Ici 24H (25 HL), 2-2-4-5. | Sign-off. Here 24 HCP (25 HL), 2-2-4-5.} Pass Pass {Contrat final atteint (défaut). Ici 4H (4 HL), 3-4-3-3. | Final contract reached (default). Here 4 HCP (4 HL), 3-4-3-3.}
+Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:J53.KJT3.J86.J72 62.A852.KT5.9854 87.Q9764.Q942.T6 AKQT94..A73.AKQ3"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "6S"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 22H (24 HL), 6-0-3-4. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 22 HCP (24 HL), 6-0-3-4.}
+Pass 2S {Un As majeur. Ici 7H (7 HL), 2-4-3-4. | One major ace. Here 7 HCP (7 HL), 2-4-3-4.} Pass 6S {Un As au plus manque : petit chelem. Ici 22H (24 HL), 6-0-3-4. | At most one ace missing: small slam. Here 22 HCP (24 HL), 6-0-3-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 7H (7 HL), 2-4-3-4. | Final contract reached (default). Here 7 HCP (7 HL), 2-4-3-4.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:Q9874.KQ62.T7.54 653.954.Q865.J93 AKT.AJ8.K42.AKQ6 J2.T73.AJ93.T872"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 24H (24 HL), 3-3-3-4. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 24 HCP (24 HL), 3-3-3-4.} Pass
+2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 7H (7 HL), 5-4-2-2. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 7 HCP (7 HL), 5-4-2-2.} Pass 2NT {Redemande par défaut, souvent régulière. Ici 24H (24 HL), 3-3-3-4. | Default rebid, often balanced. Here 24 HCP (24 HL), 3-3-3-4.} Pass
+3H {Texas ♠, sans minimum de points. Ici 7H (7 HL), 5-4-2-2. | Texas ♠, no point minimum. Here 7 HCP (7 HL), 5-4-2-2.} Pass 3S {Rectification : fit par 3 cartes ou plus. Ici 24H (24 HL), 3-3-3-4. | Correction: a fit of three cards or more. Here 24 HCP (24 HL), 3-3-3-4.} Pass
+4S {Manche. Ici 7H (7 HL), 5-4-2-2. | Game. Here 7 HCP (7 HL), 5-4-2-2.} Pass Pass {Fin. Ici 24H (24 HL), 3-3-3-4. | End. Here 24 HCP (24 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement 2 Carreau forcing de manche - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:Q7.A52.QT943.843 6.JT974.K86.QT62 T8532.6.J52.J975 AKJ94.KQ83.A7.AK"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 24H (24 HL), 5-4-2-2. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 24 HCP (24 HL), 5-4-2-2.}
+Pass 2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 6H (6 HL), 1-5-3-4. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 6 HCP (6 HL), 1-5-3-4.} Pass 2S {Naturel, 5+ cartes. Ici 24H (24 HL), 5-4-2-2. | Natural, 5+ cards. Here 24 HCP (24 HL), 5-4-2-2.}
+Pass 2NT {Enchère par défaut. Ici 6H (6 HL), 1-5-3-4. | Default bid. Here 6 HCP (6 HL), 1-5-3-4.} Pass 3H {4+ cartes. Ici 24H (24 HL), 5-4-2-2. | 4+ cards. Here 24 HCP (24 HL), 5-4-2-2.}
+Pass 4H {Fit ♥. Ici 6H (6 HL), 1-5-3-4. | Heart fit. Here 6 HCP (6 HL), 1-5-3-4.} Pass Pass {Contrat final atteint (défaut). Ici 24H (24 HL), 5-4-2-2. | Final contract reached (default). Here 24 HCP (24 HL), 5-4-2-2.}
+Pass

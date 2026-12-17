@@ -878,3 +878,355 @@ Pass Pass
 [Auction "S"]
 1C {Ouverture de 1T : 4 cartes a Trefle, 13H. | 1C opening: 4 clubs, 13 HCP.} 1D {Intervention adverse a 1K. | Opponent overcalls 1D.} X {Spoutnik : ni 4 Coeurs ni 4 Piques, 10H. | Negative double: neither 4 hearts nor 4 spades, 10 HCP.} Pass
 1NT {Arret a Carreau (K73) et minimum (13 HL) : 1SA. | Diamond stopper (K73) and a minimum (13 HL): 1NT.} Pass Pass {10H, pas de manche : passe. | 10 HCP, no game: pass.} Pass
+
+[Event "Entrainement Spoutnik - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:K9.6.KQ42.KJT962 AQT753.42.J6.A53 2.QJT93.AT5.Q874 J864.AK875.9873."]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (14 HL), 2-1-4-6. | Longest minor (3-3: 1♣). Here 12 HCP (14 HL), 2-1-4-6.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 11H (13 HL), 6-2-2-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 11 HCP (13 HL), 6-2-2-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 9H (10 HL), 1-5-3-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 9 HCP (10 HL), 1-5-3-4.} 4S {Fit et la manche. Ici 8H (9 HL), 4-5-4-0. | Fit and game values. Here 8 HCP (9 HL), 4-5-4-0.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (13 HL), 6-2-2-3. | Final contract reached (default). Here 11 HCP (13 HL), 6-2-2-3.} Pass
+
+[Event "Entrainement Spoutnik - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:JT876.Q83.AQT75. A5.4.K963.KQT842 KQ432.A972.8.J73 9.KJT65.J42.A965"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (14 HL), 2-1-4-6. | Longest minor (3-3: 1♣). Here 12 HCP (14 HL), 2-1-4-6.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 10H (11 HL), 5-4-1-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 10 HCP (11 HL), 5-4-1-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 9H (10 HL), 1-5-3-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 9 HCP (10 HL), 1-5-3-4.}
+4S {Fit et la manche. Ici 9H (10 HL), 5-3-5-0. | Fit and game values. Here 9 HCP (10 HL), 5-3-5-0.} Pass Pass {Contrat final atteint (défaut). Ici 10H (11 HL), 5-4-1-3. | Final contract reached (default). Here 10 HCP (11 HL), 5-4-1-3.} Pass
+
+[Event "Entrainement Spoutnik - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:Q4.Q764.8.AT8742 T2.A2.T9743.QJ53 A75.KT95.K52.K96 KJ9863.J83.AQJ6."]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2H"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 3-4-3-3.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 12H (14 HL), 6-3-4-0. | Overcall: 5 cards and opening values. Here 12 HCP (14 HL), 6-3-4-0.}
+X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 2-4-1-6. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 2-4-1-6.} Pass 2H {Majeure 4e promise par le contre. Ici 13H (13 HL), 3-4-3-3. | The 4-card major the double showed. Here 13 HCP (13 HL), 3-4-3-3.} Pass
+Pass {Minimum : passe. Ici 8H (8 HL), 2-4-1-6. | Minimum: pass. Here 8 HCP (8 HL), 2-4-1-6.} Pass
+
+[Event "Entrainement Spoutnik - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:9742.832.K8.AKQ4 KQT6.J74.AQJT3.J AJ8.K.642.986532 53.AQT965.975.T7"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "1NT"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 4-3-2-4. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 4-3-2-4.} 1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 14H (14 HL), 4-3-5-1. | Overcall: 5+ cards, good suit, 10-17 HL. Here 14 HCP (14 HL), 4-3-5-1.} X {Spoutnik : ni 4♥ ni 4♠, 8+ H. Ici 8H (7 HL), 3-1-3-6. | Sputnik: neither 4♥ nor 4♠, 8+ HCP. Here 8 HCP (7 HL), 3-1-3-6.} Pass
+1NT {SA avec l'arrêt, minimum. Ici 12H (12 HL), 4-3-2-4. | Notrump with the stopper, minimum. Here 12 HCP (12 HL), 4-3-2-4.} Pass Pass {Minimum : passe. Ici 8H (7 HL), 3-1-3-6. | Minimum: pass. Here 8 HCP (7 HL), 3-1-3-6.} Pass
+
+[Event "Entrainement Spoutnik - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:T6.KT96.QJ985.T6 AJ8.AJ3.K74.9742 97432.8.A63.AKQ8 KQ5.Q7542.T2.J53"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2H"]
+[Result ""]
+[Auction "S"]
+Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 3-3-3-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 3-3-3-4.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (13 HL), 5-1-3-4. | Overcall: 5 cards and opening values. Here 13 HCP (13 HL), 5-1-3-4.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-5-2-3. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-5-2-3.}
+Pass 1NT {SA avec l'arrêt, minimum. Ici 13H (13 HL), 3-3-3-4. | Notrump with the stopper, minimum. Here 13 HCP (13 HL), 3-3-3-4.} Pass 2H {Répète les cœurs : 5-6 cartes, 10 H max. Ici 8H (8 HL), 3-5-2-3. | Rebids the hearts: 5-6 cards, 10 HCP max. Here 8 HCP (8 HL), 3-5-2-3.}
+Pass Pass {Passe : 2♥ est une conclusion. Ici 13H (13 HL), 3-3-3-4. | Pass: 2♥ is a signoff. Here 13 HCP (13 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement Spoutnik - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:987.A.Q97632.KJ8 J2.K873.AKJ4.973 AKT6543.QJ6.T8.4 Q.T9542.5.AQT652"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 2-4-4-3. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 2-4-4-3.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 10H (13 HL), 7-3-2-1. | Overcall: 5+ cards, good suit, 10-17 HL. Here 10 HCP (13 HL), 7-3-2-1.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (9 HL), 1-5-1-6. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (9 HL), 1-5-1-6.}
+3S {Soutien proposant la manche. Ici 10H (9 HL), 3-1-6-3. | Raise inviting game. Here 10 HCP (9 HL), 3-1-6-3.} Pass 4S {Accepte l'invitation. Ici 10H (13 HL), 7-3-2-1. | Accepts the invitation. Here 10 HCP (13 HL), 7-3-2-1.} Pass
+Pass {Contrat final atteint (défaut). Ici 10H (9 HL), 3-1-6-3. | Final contract reached (default). Here 10 HCP (9 HL), 3-1-6-3.} Pass
+
+[Event "Entrainement Spoutnik - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:AT5.9832.53.KJT4 3.T5.AT874.Q9732 Q6.AJ64.KQJ62.85 KJ98742.KQ7.9.A6"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2H"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (14 HL), 2-4-5-2. | Longest minor (4-4: 1♦). Here 13 HCP (14 HL), 2-4-5-2.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (16 HL), 7-3-1-2. | Overcall: 5 cards and opening values. Here 13 HCP (16 HL), 7-3-1-2.}
+X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-4-2-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-2-4.} Pass 2H {Majeure 4e promise par le contre. Ici 13H (14 HL), 2-4-5-2. | The 4-card major the double showed. Here 13 HCP (14 HL), 2-4-5-2.} Pass
+Pass {Minimum : passe. Ici 8H (8 HL), 3-4-2-4. | Minimum: pass. Here 8 HCP (8 HL), 3-4-2-4.} Pass
+
+[Event "Entrainement Spoutnik - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:J63.JT4.AK865.JT A82.A75.T7432.93 KQ975.Q63.9.K852 T4.K982.QJ.AQ764"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2C"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 2-4-2-5. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 2-4-2-5.}
+1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 10H (11 HL), 3-3-5-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 10 HCP (11 HL), 3-3-5-2.} X {Spoutnik : ni 4♥ ni 4♠, 8+ H. Ici 8H (8 HL), 3-3-5-2. | Sputnik: neither 4♥ nor 4♠, 8+ HCP. Here 8 HCP (8 HL), 3-3-5-2.} Pass 2C {Répète sa couleur. Ici 12H (12 HL), 2-4-2-5. | Rebids his suit. Here 12 HCP (12 HL), 2-4-2-5.}
+Pass Pass {Minimum : passe. Ici 8H (8 HL), 3-3-5-2. | Minimum: pass. Here 8 HCP (8 HL), 3-3-5-2.} Pass
+
+[Event "Entrainement Spoutnik - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:KQT7632.8.93.AQ9 A5.K762.JT2.T863 .QT943.AQ8754.75 J984.AJ5.K6.KJ42"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "1NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 4-3-2-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 4-3-2-4.}
+1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 11H (14 HL), 7-1-2-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 11 HCP (14 HL), 7-1-2-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 2-4-3-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 2-4-3-4.} Pass 1NT {SA avec l'arrêt, minimum. Ici 13H (13 HL), 4-3-2-4. | Notrump with the stopper, minimum. Here 13 HCP (13 HL), 4-3-2-4.}
+Pass Pass {Minimum : passe. Ici 8H (8 HL), 2-4-3-4. | Minimum: pass. Here 8 HCP (8 HL), 2-4-3-4.} Pass
+
+[Event "Entrainement Spoutnik - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:A.AT64.JT85.Q873 J9852.83.K763.T4 4.KQ92.Q942.AJ96 KQT763.J75.A.K52"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 1-4-4-4. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 1-4-4-4.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 13H (14 HL), 6-3-1-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 13 HCP (14 HL), 6-3-1-3.}
+X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 11H (10 HL), 1-4-4-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 11 HCP (10 HL), 1-4-4-4.} 4S {Loi des levées totales : 5 atouts (10 atouts, palier de 4). Ici 4H (4 HL), 5-2-4-2. | Law of total tricks: five trumps (10 trumps, four level). Here 4 HCP (4 HL), 5-2-4-2.} Pass Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 6-3-1-3. | Final contract reached (default). Here 13 HCP (14 HL), 6-3-1-3.}
+Pass
+
+[Event "Entrainement Spoutnik - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:A4.A5.KQ975.JT52 JT865.KQ84.AT8.K K97.J732.6.A9643 Q32.T96.J432.Q87"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2D"]
+[Result ""]
+[Auction "N"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (15 HL), 2-2-5-4. | Longest minor (4-4: 1♦). Here 14 HCP (15 HL), 2-2-5-4.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (12 HL), 5-4-3-1. | Overcall: 5 cards and opening values. Here 13 HCP (12 HL), 5-4-3-1.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-4-1-5. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-1-5.} Pass
+2D {Répète sa couleur. Ici 14H (15 HL), 2-2-5-4. | Rebids his suit. Here 14 HCP (15 HL), 2-2-5-4.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 3-4-1-5. | Minimum: pass. Here 8 HCP (8 HL), 3-4-1-5.} Pass
+
+[Event "Entrainement Spoutnik - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:K86.KJ.AK9762.98 AJT43.8.QJ84.JT4 952.A952.5.AK632 Q7.QT7643.T3.Q75"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2D"]
+[Result ""]
+[Auction "E"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (15 HL), 3-2-6-2. | Longest minor (4-4: 1♦). Here 14 HCP (15 HL), 3-2-6-2.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 5-1-4-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 5-1-4-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 11H (12 HL), 3-4-1-5. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 11 HCP (12 HL), 3-4-1-5.} Pass
+2D {Répète sa couleur. Ici 14H (15 HL), 3-2-6-2. | Rebids his suit. Here 14 HCP (15 HL), 3-2-6-2.} Pass Pass {Minimum : passe. Ici 11H (12 HL), 3-4-1-5. | Minimum: pass. Here 11 HCP (12 HL), 3-4-1-5.} Pass
+
+[Event "Entrainement Spoutnik - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:A.KJ97.KT73.AKJ6 KQJT92.6.A96.Q82 73.AQ43.QJ2.T953 8654.T852.854.74"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 19H (18 HL), 1-4-4-4. | Longest minor (4-4: 1♦). Here 19 HCP (18 HL), 1-4-4-4.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (14 HL), 6-1-3-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (14 HL), 6-1-3-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 9H (9 HL), 2-4-3-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 9 HCP (9 HL), 2-4-3-4.} 3S {Loi des levées totales : 4 atouts (9 atouts, palier de 3). Ici 0H (0 HL), 4-4-3-2. | Law of total tricks: four trumps (9 trumps, three level). Here 0 HCP (0 HL), 4-4-3-2.}
+Pass 4S {Accepte l'invitation. Ici 12H (14 HL), 6-1-3-3. | Accepts the invitation. Here 12 HCP (14 HL), 6-1-3-3.} Pass Pass {Contrat final atteint (défaut). Ici 0H (0 HL), 4-4-3-2. | Final contract reached (default). Here 0 HCP (0 HL), 4-4-3-2.}
+Pass
+
+[Event "Entrainement Spoutnik - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:.KJ7532.2.K96432 KJ43.6.KT963.AJ5 AQT97.A4.QJ54.T8 8652.QT98.A87.Q7"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "1NT"]
+[Result ""]
+[Auction "W"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 4-1-5-3. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 4-1-5-3.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 13H (14 HL), 5-2-4-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 13 HCP (14 HL), 5-2-4-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 4-4-3-2. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 4-4-3-2.}
+Pass 1NT {SA avec l'arrêt, minimum. Ici 12H (12 HL), 4-1-5-3. | Notrump with the stopper, minimum. Here 12 HCP (12 HL), 4-1-5-3.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 4-4-3-2. | Minimum: pass. Here 8 HCP (8 HL), 4-4-3-2.}
+Pass
+
+[Event "Entrainement Spoutnik - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:954.AK63.AK5.KJ4 AQJ83.Q2.4.87632 62.JT9874.J762.A KT7.5.QT983.QT95"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3S"]
+[Result ""]
+[Auction "N"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 18H (18 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 18 HCP (18 HL), 3-4-3-3.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 5-2-1-5. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 5-2-1-5.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 6H (5 HL), 2-6-4-1. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 6 HCP (5 HL), 2-6-4-1.} 3S {Soutien proposant la manche. Ici 7H (7 HL), 3-1-5-4. | Raise inviting game. Here 7 HCP (7 HL), 3-1-5-4.}
+Pass Pass {Minimum : passe. Ici 9H (10 HL), 5-2-1-5. | Minimum: pass. Here 9 HCP (10 HL), 5-2-1-5.} Pass
+
+[Event "Entrainement Spoutnik - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:Q74.AQ73.76542.9 K86.2.Q3.AKQJT73 AJT95.KJT6.T8.85 32.9854.AKJ9.642"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3S"]
+[Result ""]
+[Auction "E"]
+Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 15H (18 HL), 3-1-2-7. | Longest minor (3-3: 1♣). Here 15 HCP (18 HL), 3-1-2-7.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 5-4-2-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 5-4-2-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 2-4-4-3. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 2-4-4-3.}
+3S {Soutien proposant la manche. Ici 8H (8 HL), 3-4-5-1. | Raise inviting game. Here 8 HCP (8 HL), 3-4-5-1.} Pass Pass {Minimum : passe. Ici 9H (10 HL), 5-4-2-2. | Minimum: pass. Here 9 HCP (10 HL), 5-4-2-2.} Pass
+
+[Event "Entrainement Spoutnik - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T92.Q.Q82.AKQJ82 AKQ73.K87.T74.75 J64.AT54.K93.T96 85.J9632.AJ65.43"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2C"]
+[Result ""]
+[Auction "S"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 3-1-3-6. | Longest minor (3-3: 1♣). Here 14 HCP (15 HL), 3-1-3-6.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (13 HL), 5-3-3-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (13 HL), 5-3-3-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-4-3-3. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-3-3.} Pass
+2C {Répète sa couleur. Ici 14H (15 HL), 3-1-3-6. | Rebids his suit. Here 14 HCP (15 HL), 3-1-3-6.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 3-4-3-3. | Minimum: pass. Here 8 HCP (8 HL), 3-4-3-3.} Pass
+
+[Event "Entrainement Spoutnik - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:9862.A873.A2.K73 QT.J962.T9543.J2 K5.T54.KQJ.A9854 AJ743.KQ.876.QT6"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "1NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 2-3-3-5. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 2-3-3-5.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (12 HL), 5-2-3-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (12 HL), 5-2-3-3.}
+X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 11H (11 HL), 4-4-2-3. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 11 HCP (11 HL), 4-4-2-3.} Pass 1NT {SA avec l'arrêt, minimum. Ici 13H (13 HL), 2-3-3-5. | Notrump with the stopper, minimum. Here 13 HCP (13 HL), 2-3-3-5.} Pass
+Pass {Minimum : passe. Ici 11H (11 HL), 4-4-2-3. | Minimum: pass. Here 11 HCP (11 HL), 4-4-2-3.} Pass
+
+[Event "Entrainement Spoutnik - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:53.8543.A97632.5 K6.2.KQJ54.QJT62 AQJT97.AJ97.8.A9 842.KQT6.T.K8743"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2D"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (14 HL), 2-1-5-5. | Longest minor (4-4: 1♦). Here 12 HCP (14 HL), 2-1-5-5.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 16H (18 HL), 6-4-1-2. | Overcall: 5 cards and opening values. Here 16 HCP (18 HL), 6-4-1-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-4-1-5. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-1-5.}
+Pass 2D {Répète sa couleur. Ici 12H (14 HL), 2-1-5-5. | Rebids his suit. Here 12 HCP (14 HL), 2-1-5-5.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 3-4-1-5. | Minimum: pass. Here 8 HCP (8 HL), 3-4-1-5.}
+Pass
+
+[Event "Entrainement Spoutnik - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:K5.Q84.QJ62.AJT9 JT862.AJ.A8.K864 74.K7532.K973.Q3 AQ93.T96.T54.752"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 2-3-4-4.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (12 HL), 5-2-2-4. | Overcall: 5 cards and opening values. Here 13 HCP (12 HL), 5-2-2-4.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 2-5-4-2. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 2-5-4-2.} 3S {Loi des levées totales : 4 atouts (9 atouts, palier de 3). Ici 6H (6 HL), 4-3-3-3. | Law of total tricks: four trumps (9 trumps, three level). Here 6 HCP (6 HL), 4-3-3-3.}
+Pass 4S {Accepte l'invitation. Ici 13H (12 HL), 5-2-2-4. | Accepts the invitation. Here 13 HCP (12 HL), 5-2-2-4.} Pass Pass {Contrat final atteint (défaut). Ici 6H (6 HL), 4-3-3-3. | Final contract reached (default). Here 6 HCP (6 HL), 4-3-3-3.}
+Pass

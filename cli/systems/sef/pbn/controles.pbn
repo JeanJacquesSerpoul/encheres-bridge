@@ -984,3 +984,387 @@ Pass Pass
 5NT {2 cles (ou 4) et une chicane. Ici 18H (20 HL), 3-5-5-0. | 2 keycards (or 4) and a void. Here 18 HCP (20 HL), 3-5-5-0.} Pass 6H {Petit chelem (ou pas de palier de 5 disponible). Ici 11H (11 HL), 3-5-1-4. | Small slam (or no 5-level available). Here 11 HCP (11 HL), 3-5-1-4.} Pass
 Pass Pass
 
+[Event "Entrainement Controles - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:9.AK832.A2.AJ864 K7654.J4.KJ6.K92 AQJ8.QT975.Q93.T T32.6.T8754.Q753"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+1H {5+ cœurs, 12+ H. Ici 16H (18 HL), 1-5-2-5. | 5+ hearts, 12+ HCP. Here 16 HCP (18 HL), 1-5-2-5.} Pass 2D {Repli : 2♦ (3+ cartes), main forte. Ici 11H (11 HL), 4-5-3-1. | Fallback: 2♦ (3+ cards), strong hand. Here 11 HCP (11 HL), 4-5-3-1.} Pass
+2H {Répétition de la couleur d'ouverture. Ici 16H (18 HL), 1-5-2-5. | Rebid of the opening suit. Here 16 HCP (18 HL), 1-5-2-5.} Pass 3H {Fit, 11-12. Ici 11H (11 HL), 4-5-3-1. | Fit, 11-12. Here 11 HCP (11 HL), 4-5-3-1.} Pass
+4C {Maximum : contrôle ♣ (le plus économique). Ici 16H (18 HL), 1-5-2-5. | Maximum: ♣ control (cheapest). Here 16 HCP (18 HL), 1-5-2-5.} Pass 4H {Conclusion. Ici 11H (11 HL), 4-5-3-1. | Sign-off. Here 11 HCP (11 HL), 4-5-3-1.} Pass
+Pass {Contrat final atteint (défaut). Ici 16H (18 HL), 1-5-2-5. | Final contract reached (default). Here 16 HCP (18 HL), 1-5-2-5.} Pass
+
+[Event "Entrainement Controles - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:AKT954.KJT43.Q7. 3.Q82.J542.A9853 8762.A6.KT63.K74 QJ.975.A98.QJT62"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "5S"]
+[Result ""]
+[Auction "W"]
+1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (16 HL), 6-5-2-0. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (16 HL), 6-5-2-0.} Pass 3S {4 atouts, 11-12 DH. Ici 10H (10 HL), 4-2-4-3. | 4-card support, 11-12 DH. Here 10 HCP (10 HL), 4-2-4-3.} Pass
+4C {Contrôle ♣, demande le contrôle ♦. Ici 13H (16 HL), 6-5-2-0. | ♣ control, asks for a ♦ control. Here 13 HCP (16 HL), 6-5-2-0.} Pass 4D {Contrôle ♦ (contrôle le plus économique). Ici 10H (10 HL), 4-2-4-3. | ♦ control (cheapest control). Here 10 HCP (10 HL), 4-2-4-3.} Pass
+4NT {Contrôle trouvé : Blackwood 5 clés. Ici 13H (16 HL), 6-5-2-0. | Control found: 5-keycard Blackwood. Here 13 HCP (16 HL), 6-5-2-0.} Pass 5D {4 ou 1 clé. Ici 10H (10 HL), 4-2-4-3. | 4 or 1 keycard. Here 10 HCP (10 HL), 4-2-4-3.} Pass
+5S {Deux clés manquent : on s'arrête à 5. Ici 13H (16 HL), 6-5-2-0. | Two keycards missing: stop at 5. Here 13 HCP (16 HL), 6-5-2-0.} Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 4-2-4-3. | Final contract reached (default). Here 10 HCP (10 HL), 4-2-4-3.} Pass
+
+[Event "Entrainement Controles - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:AKQ52.AQJ8.JT5.7 9.KT532.K9763.85 JT87.4.Q84.AQJ96 643.976.A2.KT432"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 17H (18 HL), 5-4-3-1. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 17 HCP (18 HL), 5-4-3-1.} Pass 3S {4 atouts, 11-12 DH. Ici 10H (11 HL), 4-1-3-5. | 4-card support, 11-12 DH. Here 10 HCP (11 HL), 4-1-3-5.} Pass
+4C {Contrôle ♣, demande le contrôle ♦. Ici 17H (18 HL), 5-4-3-1. | ♣ control, asks for a ♦ control. Here 17 HCP (18 HL), 5-4-3-1.} Pass 4H {Contrôle ♥ (contrôle le plus économique). Ici 10H (11 HL), 4-1-3-5. | ♥ control (cheapest control). Here 10 HCP (11 HL), 4-1-3-5.} Pass
+4S {Pas de contrôle ♦ : manche. Ici 17H (18 HL), 5-4-3-1. | No ♦ control: game. Here 17 HCP (18 HL), 5-4-3-1.} Pass Pass {Contrat final atteint (défaut). Ici 10H (11 HL), 4-1-3-5. | Final contract reached (default). Here 10 HCP (11 HL), 4-1-3-5.} Pass
+
+[Event "Entrainement Controles - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:AJ8.AQ74.A82.Q52 QT973.863.T43.T6 K64.KT92.K65.AK4 52.J5.QJ97.J9873"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "6H"]
+[Result ""]
+[Auction "E"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 17H (17 HL), 3-4-3-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 17 HCP (17 HL), 3-4-3-3.} Pass 2C {Stayman 4 réponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 16H (16 HL), 3-4-3-3. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 16 HCP (16 HL), 3-4-3-3.} Pass
+2H {Stayman : 4 cœurs. Ici 17H (17 HL), 3-4-3-3. | Stayman: 4 hearts. Here 17 HCP (17 HL), 3-4-3-3.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 16H (16 HL), 3-4-3-3. | Fit in opener's major, slam interest. Here 16 HCP (16 HL), 3-4-3-3.} Pass
+4D {Maximum : contrôle dans la couleur (As, Roi, singleton ou chicane), le plus économique. Ici 17H (17 HL), 3-4-3-3. | Maximum: control in the suit (ace, king, singleton or void), the cheapest. Here 17 HCP (17 HL), 3-4-3-3.} Pass 4NT {Après un contrôle : Blackwood. Ici 16H (16 HL), 3-4-3-3. | After a control: Blackwood. Here 16 HCP (16 HL), 3-4-3-3.} Pass
+5C {3 ou 0 clé. Ici 17H (17 HL), 3-4-3-3. | 3 or 0 keycards. Here 17 HCP (17 HL), 3-4-3-3.} Pass 6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 16H (16 HL), 3-4-3-3. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 16 HCP (16 HL), 3-4-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 17H (17 HL), 3-4-3-3. | Final contract reached (default). Here 17 HCP (17 HL), 3-4-3-3.} Pass
+
+[Event "Entrainement Controles - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:T3.AKQJ862.AT9.4 Q92.T4.J8742.KQ9 K754.9753.K.AT75 AJ86..Q653.J8632"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6H"]
+[Result ""]
+[Auction "S"]
+1H {5+ cœurs, 12+ H. Ici 14H (17 HL), 2-7-3-1. | 5+ hearts, 12+ HCP. Here 14 HCP (17 HL), 2-7-3-1.} Pass 3H {4 atouts, 11-12 DH. Ici 10H (9 HL), 4-4-1-4. | 4-card support, 11-12 DH. Here 10 HCP (9 HL), 4-4-1-4.} Pass
+3S {Demande de contrôle ♠ (3SA = oui). Ici 14H (17 HL), 2-7-3-1. | Asks for a ♠ control (3NT = yes). Here 14 HCP (17 HL), 2-7-3-1.} Pass 3NT {Contrôle ♠ (contrôle le plus économique). Ici 10H (9 HL), 4-4-1-4. | ♠ control (cheapest control). Here 10 HCP (9 HL), 4-4-1-4.} Pass
+4NT {Contrôle trouvé : Blackwood 5 clés. Ici 14H (17 HL), 2-7-3-1. | Control found: 5-keycard Blackwood. Here 14 HCP (17 HL), 2-7-3-1.} Pass 5D {4 ou 1 clé. Ici 10H (9 HL), 4-4-1-4. | 4 or 1 keycard. Here 10 HCP (9 HL), 4-4-1-4.} Pass
+6H {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 14H (17 HL), 2-7-3-1. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 14 HCP (17 HL), 2-7-3-1.} Pass Pass {Contrat final atteint (défaut). Ici 10H (9 HL), 4-4-1-4. | Final contract reached (default). Here 10 HCP (9 HL), 4-4-1-4.} Pass
+
+[Event "Entrainement Controles - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:KT32.KQ6432.K94. QJ864..QJ83.KT54 A975.AJT8.5.A972 .975.AT762.QJ863"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6H"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 4-4-1-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 4-4-1-4.} Pass
+1H {4+ cœurs, 5+ H. Ici 11H (13 HL), 4-6-3-0. | 4+ hearts, 5+ HCP. Here 11 HCP (13 HL), 4-6-3-0.} Pass 3H {Fit 4e, 15-17 HLD. Ici 13H (13 HL), 4-4-1-4. | 4-card fit, 15-17 HLD. Here 13 HCP (13 HL), 4-4-1-4.} Pass
+4NT {Tous les contrôles : Blackwood 5 clés. Ici 11H (13 HL), 4-6-3-0. | All controls: 5-keycard Blackwood. Here 11 HCP (13 HL), 4-6-3-0.} Pass 5C {3 ou 0 clé. Ici 13H (13 HL), 4-4-1-4. | 3 or 0 keycards. Here 13 HCP (13 HL), 4-4-1-4.} Pass
+6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 11H (13 HL), 4-6-3-0. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 11 HCP (13 HL), 4-6-3-0.} Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 4-4-1-4. | Final contract reached (default). Here 13 HCP (13 HL), 4-4-1-4.} Pass
+
+[Event "Entrainement Controles - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:862.Q762.T72.873 A4.K853.AJ54.K92 QJ953.T.963.JT64 KT7.AJ94.KQ8.AQ5"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "6H"]
+[Result ""]
+[Auction "N"]
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 2-4-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 2-4-4-3.} Pass 2C {Stayman 4 réponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 19H (19 HL), 3-4-3-3. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 19 HCP (19 HL), 3-4-3-3.}
+Pass 2H {Stayman : 4 cœurs. Ici 15H (15 HL), 2-4-4-3. | Stayman: 4 hearts. Here 15 HCP (15 HL), 2-4-4-3.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 19H (19 HL), 3-4-3-3. | Fit in opener's major, slam interest. Here 19 HCP (19 HL), 3-4-3-3.}
+Pass 4C {Maximum : contrôle dans la couleur (As, Roi, singleton ou chicane), le plus économique. Ici 15H (15 HL), 2-4-4-3. | Maximum: control in the suit (ace, king, singleton or void), the cheapest. Here 15 HCP (15 HL), 2-4-4-3.} Pass 4NT {Après un contrôle : Blackwood. Ici 19H (19 HL), 3-4-3-3. | After a control: Blackwood. Here 19 HCP (19 HL), 3-4-3-3.}
+Pass 5C {3 ou 0 clé. Ici 15H (15 HL), 2-4-4-3. | 3 or 0 keycards. Here 15 HCP (15 HL), 2-4-4-3.} Pass 6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 19H (19 HL), 3-4-3-3. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 19 HCP (19 HL), 3-4-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 15H (15 HL), 2-4-4-3. | Final contract reached (default). Here 15 HCP (15 HL), 2-4-4-3.} Pass
+
+[Event "Entrainement Controles - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:K3.A987.AJ63.A92 T9642.4.942.KT76 AQJ.KJ53.KQ7.QJ8 875.QT62.T85.543"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "6H"]
+[Result ""]
+[Auction "E"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (16 HL), 2-4-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (16 HL), 2-4-4-3.} Pass 2C {Stayman 4 réponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 19H (19 HL), 3-4-3-3. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 19 HCP (19 HL), 3-4-3-3.} Pass
+2H {Stayman : 4 cœurs. Ici 16H (16 HL), 2-4-4-3. | Stayman: 4 hearts. Here 16 HCP (16 HL), 2-4-4-3.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 19H (19 HL), 3-4-3-3. | Fit in opener's major, slam interest. Here 19 HCP (19 HL), 3-4-3-3.} Pass
+4C {Maximum : contrôle dans la couleur (As, Roi, singleton ou chicane), le plus économique. Ici 16H (16 HL), 2-4-4-3. | Maximum: control in the suit (ace, king, singleton or void), the cheapest. Here 16 HCP (16 HL), 2-4-4-3.} Pass 4NT {Après un contrôle : Blackwood. Ici 19H (19 HL), 3-4-3-3. | After a control: Blackwood. Here 19 HCP (19 HL), 3-4-3-3.} Pass
+5C {3 ou 0 clé. Ici 16H (16 HL), 2-4-4-3. | 3 or 0 keycards. Here 16 HCP (16 HL), 2-4-4-3.} Pass 6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 19H (19 HL), 3-4-3-3. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 19 HCP (19 HL), 3-4-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 16H (16 HL), 2-4-4-3. | Final contract reached (default). Here 16 HCP (16 HL), 2-4-4-3.} Pass
+
+[Event "Entrainement Controles - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:AKQJ2..AJ95.Q842 86.J92.K863.KJ75 T743.KQT74.72.A9 95.A8653.QT4.T63"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6S"]
+[Result ""]
+[Auction "S"]
+1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 17H (18 HL), 5-0-4-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 17 HCP (18 HL), 5-0-4-4.} Pass 3S {4 atouts, 11-12 DH. Ici 9H (10 HL), 4-5-2-2. | 4-card support, 11-12 DH. Here 9 HCP (10 HL), 4-5-2-2.} Pass
+3NT {Relais-contrôle : demande le contrôle ♣. Ici 17H (18 HL), 5-0-4-4. | Control relay: asks for a ♣ control. Here 17 HCP (18 HL), 5-0-4-4.} Pass 4C {Contrôle ♣ (contrôle le plus économique). Ici 9H (10 HL), 4-5-2-2. | ♣ control (cheapest control). Here 9 HCP (10 HL), 4-5-2-2.} Pass
+4NT {Contrôle trouvé : Blackwood 5 clés. Ici 17H (18 HL), 5-0-4-4. | Control found: 5-keycard Blackwood. Here 17 HCP (18 HL), 5-0-4-4.} Pass 5D {4 ou 1 clé. Ici 9H (10 HL), 4-5-2-2. | 4 or 1 keycard. Here 9 HCP (10 HL), 4-5-2-2.} Pass
+6S {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 17H (18 HL), 5-0-4-4. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 17 HCP (18 HL), 5-0-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 9H (10 HL), 4-5-2-2. | Final contract reached (default). Here 9 HCP (10 HL), 4-5-2-2.} Pass
+
+[Event "Entrainement Controles - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:K83.AK963.KJ6.Q3 J97.QJT.QT93.954 AQ52.8752.A5.AK8 T64.4.8742.JT762"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6H"]
+[Result ""]
+[Auction "W"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (17 HL), 3-5-3-2. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (17 HL), 3-5-3-2.} Pass 2C {Stayman 4 réponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 17H (17 HL), 4-4-2-3. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 17 HCP (17 HL), 4-4-2-3.} Pass
+2H {Stayman : 4 cœurs. Ici 16H (17 HL), 3-5-3-2. | Stayman: 4 hearts. Here 16 HCP (17 HL), 3-5-3-2.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 17H (17 HL), 4-4-2-3. | Fit in opener's major, slam interest. Here 17 HCP (17 HL), 4-4-2-3.} Pass
+4D {Maximum : contrôle dans la couleur (As, Roi, singleton ou chicane), le plus économique. Ici 16H (17 HL), 3-5-3-2. | Maximum: control in the suit (ace, king, singleton or void), the cheapest. Here 16 HCP (17 HL), 3-5-3-2.} Pass 4NT {Après un contrôle : Blackwood. Ici 17H (17 HL), 4-4-2-3. | After a control: Blackwood. Here 17 HCP (17 HL), 4-4-2-3.} Pass
+5H {2 clés sans la Dame d'atout. Ici 16H (17 HL), 3-5-3-2. | 2 keycards without the trump queen. Here 16 HCP (17 HL), 3-5-3-2.} Pass 6H {Réponse 2 clés sans la Dame : au plus une clé manque, petit chelem. Ici 17H (17 HL), 4-4-2-3. | Answer 2 keycards without the queen: at most one keycard missing, small slam. Here 17 HCP (17 HL), 4-4-2-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 16H (17 HL), 3-5-3-2. | Final contract reached (default). Here 16 HCP (17 HL), 3-5-3-2.} Pass
+
+[Event "Entrainement Controles - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:KJT3.K9652.4.KQ2 42.T84.KQT5.AJ53 865.AQJ7.A9873.9 AQ97.3.J62.T8764"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+1H {5+ cœurs, 12+ H. Ici 12H (12 HL), 4-5-1-3. | 5+ hearts, 12+ HCP. Here 12 HCP (12 HL), 4-5-1-3.} Pass 2D {4+ cartes, 11+ HL. Ici 11H (11 HL), 3-4-5-1. | 4+ cards, 11+ HL. Here 11 HCP (11 HL), 3-4-5-1.} Pass
+2H {Répétition de la couleur d'ouverture. Ici 12H (12 HL), 4-5-1-3. | Rebid of the opening suit. Here 12 HCP (12 HL), 4-5-1-3.} Pass 3H {Fit, 11-12. Ici 11H (11 HL), 3-4-5-1. | Fit, 11-12. Here 11 HCP (11 HL), 3-4-5-1.} Pass
+4H {Minimum : manche. Ici 12H (12 HL), 4-5-1-3. | Minimum: game. Here 12 HCP (12 HL), 4-5-1-3.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-4-5-1. | Final contract reached (default). Here 11 HCP (11 HL), 3-4-5-1.} Pass
+
+[Event "Entrainement Controles - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:AQ.KQ62.543.AK43 T7643.8754.87.T5 K85.AJT9.AKJ.Q92 J92.3.QT962.J876"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "6H"]
+[Result ""]
+[Auction "E"]
+1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 18H (17 HL), 2-4-3-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 18 HCP (17 HL), 2-4-3-4.} Pass 2C {Stayman 4 réponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 18H (18 HL), 3-4-3-3. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 18 HCP (18 HL), 3-4-3-3.} Pass
+2H {Stayman : 4 cœurs. Ici 18H (17 HL), 2-4-3-4. | Stayman: 4 hearts. Here 18 HCP (17 HL), 2-4-3-4.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 18H (18 HL), 3-4-3-3. | Fit in opener's major, slam interest. Here 18 HCP (18 HL), 3-4-3-3.} Pass
+4C {Maximum : contrôle dans la couleur (As, Roi, singleton ou chicane), le plus économique. Ici 18H (17 HL), 2-4-3-4. | Maximum: control in the suit (ace, king, singleton or void), the cheapest. Here 18 HCP (17 HL), 2-4-3-4.} Pass 4NT {Après un contrôle : Blackwood. Ici 18H (18 HL), 3-4-3-3. | After a control: Blackwood. Here 18 HCP (18 HL), 3-4-3-3.} Pass
+5C {3 ou 0 clé. Ici 18H (17 HL), 2-4-3-4. | 3 or 0 keycards. Here 18 HCP (17 HL), 2-4-3-4.} Pass 6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 18H (18 HL), 3-4-3-3. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 18 HCP (18 HL), 3-4-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 18H (17 HL), 2-4-3-4. | Final contract reached (default). Here 18 HCP (17 HL), 2-4-3-4.} Pass
+
+[Event "Entrainement Controles - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:63.QJ3.Q87642.T9 KQT94.T6.T5.AKQ7 J.K98742.AJ3.432 A8752.A5.K9.J865"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (15 HL), 5-2-2-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (15 HL), 5-2-2-4.} Pass 2C {4+ cartes, 11+ HL. Ici 12H (12 HL), 5-2-2-4. | 4+ cards, 11+ HL. Here 12 HCP (12 HL), 5-2-2-4.}
+Pass 3C {Fit 4e. Ici 14H (15 HL), 5-2-2-4. | 4-card fit. Here 14 HCP (15 HL), 5-2-2-4.} Pass 3S {Fit, 11-12. Ici 12H (12 HL), 5-2-2-4. | Fit, 11-12. Here 12 HCP (12 HL), 5-2-2-4.}
+Pass 3NT {Chelem possible, avec un défaut. Ici 14H (15 HL), 5-2-2-4. | Slam possible, with a flaw. Here 14 HCP (15 HL), 5-2-2-4.} Pass 4S {Conclusion. Ici 12H (12 HL), 5-2-2-4. | Sign-off. Here 12 HCP (12 HL), 5-2-2-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 5-2-2-4. | Final contract reached (default). Here 14 HCP (15 HL), 5-2-2-4.} Pass
+
+[Event "Entrainement Controles - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:AJ52.T9.K9763.84 K6.AKJ53.T.KJT53 QT973.84.A842.96 84.Q762.QJ5.AQ72"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "5H"]
+[Result ""]
+[Auction "W"]
+Pass 1H {5+ cœurs, 12+ H. Ici 15H (17 HL), 2-5-1-5. | 5+ hearts, 12+ HCP. Here 15 HCP (17 HL), 2-5-1-5.} Pass 3H {4 atouts, 11-12 DH. Ici 11H (11 HL), 2-4-3-4. | 4-card support, 11-12 DH. Here 11 HCP (11 HL), 2-4-3-4.}
+Pass 4NT {Tous les contrôles : Blackwood 5 clés. Ici 15H (17 HL), 2-5-1-5. | All controls: 5-keycard Blackwood. Here 15 HCP (17 HL), 2-5-1-5.} Pass 5D {4 ou 1 clé. Ici 11H (11 HL), 2-4-3-4. | 4 or 1 keycard. Here 11 HCP (11 HL), 2-4-3-4.}
+Pass 5H {Deux clés manquent : on s'arrête à 5. Ici 15H (17 HL), 2-5-1-5. | Two keycards missing: stop at 5. Here 15 HCP (17 HL), 2-5-1-5.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 2-4-3-4. | Final contract reached (default). Here 11 HCP (11 HL), 2-4-3-4.}
+Pass
+
+[Event "Entrainement Controles - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:983.J5.952.AJT83 KT62.KQ74.AJ43.7 J.A832.T87.Q9652 AQ754.T96.KQ6.K4"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "5S"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 4-4-4-1. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 4-4-4-1.} Pass 1S {4+ piques, 5+ H. Ici 14H (15 HL), 5-3-3-2. | 4+ spades, 5+ HCP. Here 14 HCP (15 HL), 5-3-3-2.}
+Pass 3S {Fit 4e, 15-17 HLD. Ici 13H (13 HL), 4-4-4-1. | 4-card fit, 15-17 HLD. Here 13 HCP (13 HL), 4-4-4-1.} Pass 4D {Contrôle ♦, demande le contrôle ♥. Ici 14H (15 HL), 5-3-3-2. | ♦ control, asks for a ♥ control. Here 14 HCP (15 HL), 5-3-3-2.}
+Pass 4H {Contrôle ♥ (contrôle le plus économique). Ici 13H (13 HL), 4-4-4-1. | ♥ control (cheapest control). Here 13 HCP (13 HL), 4-4-4-1.} Pass 4NT {Contrôle trouvé : Blackwood 5 clés. Ici 14H (15 HL), 5-3-3-2. | Control found: 5-keycard Blackwood. Here 14 HCP (15 HL), 5-3-3-2.}
+Pass 5H {2 clés sans la Dame d'atout. Ici 13H (13 HL), 4-4-4-1. | 2 keycards without the trump queen. Here 13 HCP (13 HL), 4-4-4-1.} Pass 5S {Deux clés manquent : on s'arrête à 5. Ici 14H (15 HL), 5-3-3-2. | Two keycards missing: stop at 5. Here 14 HCP (15 HL), 5-3-3-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 4-4-4-1. | Final contract reached (default). Here 13 HCP (13 HL), 4-4-4-1.} Pass
+
+[Event "Entrainement Controles - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:KJT9.KT964.J5.A8 86532.A.KQ93.T63 A7.Q752.T2.KQ742 Q4.J83.A8764.J95"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "E"]
+1H {5+ cœurs, 12+ H. Ici 12H (12 HL), 4-5-2-2. | 5+ hearts, 12+ HCP. Here 12 HCP (12 HL), 4-5-2-2.} Pass 2C {4+ cartes, 11+ HL. Ici 11H (12 HL), 2-4-2-5. | 4+ cards, 11+ HL. Here 11 HCP (12 HL), 2-4-2-5.} Pass
+2H {Répétition de la couleur d'ouverture. Ici 12H (12 HL), 4-5-2-2. | Rebid of the opening suit. Here 12 HCP (12 HL), 4-5-2-2.} Pass 3H {Fit, 11-12. Ici 11H (12 HL), 2-4-2-5. | Fit, 11-12. Here 11 HCP (12 HL), 2-4-2-5.} Pass
+4H {Minimum : manche. Ici 12H (12 HL), 4-5-2-2. | Minimum: game. Here 12 HCP (12 HL), 4-5-2-2.} Pass Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 2-4-2-5. | Final contract reached (default). Here 11 HCP (12 HL), 2-4-2-5.} Pass
+
+[Event "Entrainement Controles - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:K3.AQ985.K9842.Q Q754.32.QJT6.943 2.KT74.A75.KJT75 AJT986.J6.3.A862"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+1H {5+ cœurs, 12+ H. Ici 14H (14 HL), 2-5-5-1. | 5+ hearts, 12+ HCP. Here 14 HCP (14 HL), 2-5-5-1.} Pass 2C {4+ cartes, 11+ HL. Ici 11H (12 HL), 1-4-3-5. | 4+ cards, 11+ HL. Here 11 HCP (12 HL), 1-4-3-5.} Pass
+2H {Répétition de la couleur d'ouverture. Ici 14H (14 HL), 2-5-5-1. | Rebid of the opening suit. Here 14 HCP (14 HL), 2-5-5-1.} Pass 3H {Fit, 11-12. Ici 11H (12 HL), 1-4-3-5. | Fit, 11-12. Here 11 HCP (12 HL), 1-4-3-5.} Pass
+3NT {Chelem possible, avec un défaut. Ici 14H (14 HL), 2-5-5-1. | Slam possible, with a flaw. Here 14 HCP (14 HL), 2-5-5-1.} Pass 4H {Conclusion. Ici 11H (12 HL), 1-4-3-5. | Sign-off. Here 11 HCP (12 HL), 1-4-3-5.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 2-5-5-1. | Final contract reached (default). Here 14 HCP (14 HL), 2-5-5-1.} Pass
+
+[Event "Entrainement Controles - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:75.Q98732.JT98.3 KJ96.54.62.AKQT2 A3.J6.A543.98654 QT842.AKT.KQ7.J7"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "5S"]
+[Result ""]
+[Auction "W"]
+Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (14 HL), 4-2-2-5. | Longest minor (3-3: 1♣). Here 13 HCP (14 HL), 4-2-2-5.} Pass 1S {4+ piques, 5+ H. Ici 15H (15 HL), 5-3-3-2. | 4+ spades, 5+ HCP. Here 15 HCP (15 HL), 5-3-3-2.}
+Pass 3S {Fit 4e, 15-17 HLD. Ici 13H (14 HL), 4-2-2-5. | 4-card fit, 15-17 HLD. Here 13 HCP (14 HL), 4-2-2-5.} Pass 3NT {Relais-contrôle : demande le contrôle ♣. Ici 15H (15 HL), 5-3-3-2. | Control relay: asks for a ♣ control. Here 15 HCP (15 HL), 5-3-3-2.}
+Pass 4C {Contrôle ♣ (contrôle le plus économique). Ici 13H (14 HL), 4-2-2-5. | ♣ control (cheapest control). Here 13 HCP (14 HL), 4-2-2-5.} Pass 4NT {Contrôle trouvé : Blackwood 5 clés. Ici 15H (15 HL), 5-3-3-2. | Control found: 5-keycard Blackwood. Here 15 HCP (15 HL), 5-3-3-2.}
+Pass 5H {2 clés sans la Dame d'atout. Ici 13H (14 HL), 4-2-2-5. | 2 keycards without the trump queen. Here 13 HCP (14 HL), 4-2-2-5.} Pass 5S {Deux clés manquent : on s'arrête à 5. Ici 15H (15 HL), 5-3-3-2. | Two keycards missing: stop at 5. Here 15 HCP (15 HL), 5-3-3-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 4-2-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 4-2-2-5.} Pass
+
+[Event "Entrainement Controles - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:743.K73.K98.JT96 AQ52.654.AJ762.K 86.QT82.Q53.8543 KJT9.AJ9.T4.AQ72"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "6S"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 4-3-5-1. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 4-3-5-1.} Pass 1S {4+ piques, 5+ H. Ici 15H (15 HL), 4-3-2-4. | 4+ spades, 5+ HCP. Here 15 HCP (15 HL), 4-3-2-4.}
+Pass 3S {Fit 4e, 15-17 HLD. Ici 14H (14 HL), 4-3-5-1. | 4-card fit, 15-17 HLD. Here 14 HCP (14 HL), 4-3-5-1.} Pass 4C {Contrôle ♣, demande le contrôle ♦. Ici 15H (15 HL), 4-3-2-4. | ♣ control, asks for a ♦ control. Here 15 HCP (15 HL), 4-3-2-4.}
+Pass 4D {Contrôle ♦ (contrôle le plus économique). Ici 14H (14 HL), 4-3-5-1. | ♦ control (cheapest control). Here 14 HCP (14 HL), 4-3-5-1.} Pass 4NT {Contrôle trouvé : Blackwood 5 clés. Ici 15H (15 HL), 4-3-2-4. | Control found: 5-keycard Blackwood. Here 15 HCP (15 HL), 4-3-2-4.}
+Pass 5S {2 clés avec la Dame d'atout. Ici 14H (14 HL), 4-3-5-1. | 2 keycards with the trump queen. Here 14 HCP (14 HL), 4-3-5-1.} Pass 6S {Réponse 2 clés avec la Dame : au plus une clé manque, petit chelem. Ici 15H (15 HL), 4-3-2-4. | Answer 2 keycards with the queen: at most one keycard missing, small slam. Here 15 HCP (15 HL), 4-3-2-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 4-3-5-1. | Final contract reached (default). Here 14 HCP (14 HL), 4-3-5-1.} Pass
+
+[Event "Entrainement Controles - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:3.7.J97432.J7532 T852.AKQ4.Q86.K4 KQ64.J932.KT5.98 AJ97.T865.A.AQT6"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "6H"]
+[Result ""]
+[Auction "E"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 4-4-3-2. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 4-4-3-2.} Pass 1H {4+ cœurs, 5+ H. Ici 15H (14 HL), 4-4-1-4. | 4+ hearts, 5+ HCP. Here 15 HCP (14 HL), 4-4-1-4.}
+Pass 3H {Fit 4e, 15-17 HLD. Ici 14H (14 HL), 4-4-3-2. | 4-card fit, 15-17 HLD. Here 14 HCP (14 HL), 4-4-3-2.} Pass 4NT {Tous les contrôles : Blackwood 5 clés. Ici 15H (14 HL), 4-4-1-4. | All controls: 5-keycard Blackwood. Here 15 HCP (14 HL), 4-4-1-4.}
+Pass 5S {2 clés avec la Dame d'atout. Ici 14H (14 HL), 4-4-3-2. | 2 keycards with the trump queen. Here 14 HCP (14 HL), 4-4-3-2.} Pass 6H {Réponse 2 clés avec la Dame : au plus une clé manque, petit chelem. Ici 15H (14 HL), 4-4-1-4. | Answer 2 keycards with the queen: at most one keycard missing, small slam. Here 15 HCP (14 HL), 4-4-1-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 4-4-3-2. | Final contract reached (default). Here 14 HCP (14 HL), 4-4-3-2.} Pass

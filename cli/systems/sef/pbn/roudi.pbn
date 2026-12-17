@@ -946,3 +946,387 @@ Pass Pass
 1NT {12-14 H regulier, 2 cartes a Pique (ici 12H). | 12-14 HCP balanced, 2 spades (12 HCP here).} Pass 2C {Roudi : 5 cartes a Pique et 11 HL, demande le soutien et la force. | Roudi: 5 spades and 11 HL, asks for support and strength.} Pass
 2D {Pas fitte : 2 cartes a Pique (minimum ou maximum). | No support: 2 spades (minimum or maximum).} Pass 2NT {Pas de fit, 11 HL : invitation a 3SA. | No fit, 11 HL: invites 3NT.} Pass
 Pass {Minimum (12 HL) : refuse. | Minimum (12 HL): declines.} Pass
+
+[Event "Entrainement Roudi - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:AKJ52.J7.T876.64 Q83.9432.J9.KT93 T76.K85.A52.AQ75 94.AQT6.KQ43.J82"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 3-3-3-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 3-3-3-4.} Pass
+1S {4+ piques, 5+ H. Ici 9H (10 HL), 5-2-4-2. | 4+ spades, 5+ HCP. Here 9 HCP (10 HL), 5-2-4-2.} Pass 1NT {Régulier 12-14 HL. Ici 13H (13 HL), 3-3-3-4. | Balanced 12-14 HL. Here 13 HCP (13 HL), 3-3-3-4.} Pass
+2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 9H (10 HL), 5-2-4-2. | Roudi: 10+ HL, five-card major, asks for support. Here 9 HCP (10 HL), 5-2-4-2.} Pass 2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 13H (13 HL), 3-3-3-4. | Fit, maximum: three spades, 13-14 HCP. Here 13 HCP (13 HL), 3-3-3-4.} Pass
+4S {Fit et maximum en face : manche. Ici 9H (10 HL), 5-2-4-2. | Fit and a maximum opposite: game. Here 9 HCP (10 HL), 5-2-4-2.} Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 3-3-3-4. | Final contract reached (default). Here 13 HCP (13 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement Roudi - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:J5.QJ432.Q7.K954 T9643.A8.A98.QJ6 K872.976.JT63.A7 AQ.KT5.K542.T832"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (11 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 12 HCP (11 HL), 2-3-4-4.}
+Pass 1S {4+ piques, 5+ H. Ici 11H (11 HL), 5-2-3-3. | 4+ spades, 5+ HCP. Here 11 HCP (11 HL), 5-2-3-3.} Pass 1NT {Régulier 12-14 HL. Ici 12H (11 HL), 2-3-4-4. | Balanced 12-14 HL. Here 12 HCP (11 HL), 2-3-4-4.}
+Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (11 HL), 5-2-3-3. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (11 HL), 5-2-3-3.} Pass 2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 12H (11 HL), 2-3-4-4. | No fit: two cards in the major, minimum or maximum. Here 12 HCP (11 HL), 2-3-4-4.}
+Pass 2NT {Naturel, 11-12 H : l'ouvreur conclut selon sa force. Ici 11H (11 HL), 5-2-3-3. | Natural, 11-12 HCP: opener decides on strength. Here 11 HCP (11 HL), 5-2-3-3.} Pass Pass {Minimum : refuse. Ici 12H (11 HL), 2-3-4-4. | Minimum: declines. Here 12 HCP (11 HL), 2-3-4-4.}
+Pass
+
+[Event "Entrainement Roudi - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:A97543.AJT.Q87.9 Q8.8764.AJ953.75 J62.KQ2.T6.AQ862 KT.953.K42.KJT43"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (13 HL), 3-3-2-5. | Longest minor (3-3: 1♣). Here 12 HCP (13 HL), 3-3-2-5.} Pass
+1S {4+ piques, 5+ H. Ici 11H (11 HL), 6-3-3-1. | 4+ spades, 5+ HCP. Here 11 HCP (11 HL), 6-3-3-1.} Pass 1NT {Régulier 12-14 HL. Ici 12H (13 HL), 3-3-2-5. | Balanced 12-14 HL. Here 12 HCP (13 HL), 3-3-2-5.} Pass
+2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (11 HL), 6-3-3-1. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (11 HL), 6-3-3-1.} Pass 2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 12H (13 HL), 3-3-2-5. | Fit, maximum: three spades, 13-14 HCP. Here 12 HCP (13 HL), 3-3-2-5.} Pass
+4S {Fit et maximum en face : manche. Ici 11H (11 HL), 6-3-3-1. | Fit and a maximum opposite: game. Here 11 HCP (11 HL), 6-3-3-1.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 3-3-2-5. | Final contract reached (default). Here 12 HCP (13 HL), 3-3-2-5.} Pass
+
+[Event "Entrainement Roudi - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:A52.Q62.J8.AQT63 T3.JT75.AT654.84 KQJ874.4.K2.K972 96.AK983.Q973.J5"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (14 HL), 3-3-2-5. | Longest minor (3-3: 1♣). Here 13 HCP (14 HL), 3-3-2-5.} Pass 1S {4+ piques, 5+ H. Ici 12H (14 HL), 6-1-2-4. | 4+ spades, 5+ HCP. Here 12 HCP (14 HL), 6-1-2-4.} Pass
+1NT {Régulier 12-14 HL. Ici 13H (14 HL), 3-3-2-5. | Balanced 12-14 HL. Here 13 HCP (14 HL), 3-3-2-5.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 12H (14 HL), 6-1-2-4. | Roudi: 10+ HL, five-card major, asks for support. Here 12 HCP (14 HL), 6-1-2-4.} Pass
+2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 13H (14 HL), 3-3-2-5. | Fit, maximum: three spades, 13-14 HCP. Here 13 HCP (14 HL), 3-3-2-5.} Pass 4S {Fit et maximum en face : manche. Ici 12H (14 HL), 6-1-2-4. | Fit and a maximum opposite: game. Here 12 HCP (14 HL), 6-1-2-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 3-3-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 3-3-2-5.} Pass
+
+[Event "Entrainement Roudi - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:AQ.83.J9865.A943 KJ2.Q76.AQ74.752 T97643.T54..KQT6 85.AKJ92.KT32.J8"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 3-3-4-3. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 3-3-4-3.} Pass 1H {4+ cœurs, 5+ H. Ici 12H (13 HL), 2-5-4-2. | 4+ hearts, 5+ HCP. Here 12 HCP (13 HL), 2-5-4-2.}
+Pass 1NT {Régulier 12-14 HL. Ici 12H (12 HL), 3-3-4-3. | Balanced 12-14 HL. Here 12 HCP (12 HL), 3-3-4-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 12H (13 HL), 2-5-4-2. | Roudi: 10+ HL, five-card major, asks for support. Here 12 HCP (13 HL), 2-5-4-2.}
+Pass 2H {Fitté minimum : 3 cartes à ♥, 12-13 H. Ici 12H (12 HL), 3-3-4-3. | Fit, minimum: three hearts, 12-13 HCP. Here 12 HCP (12 HL), 3-3-4-3.} Pass 4H {Fit : manche. Ici 12H (13 HL), 2-5-4-2. | Fit: game. Here 12 HCP (13 HL), 2-5-4-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 3-3-4-3. | Final contract reached (default). Here 12 HCP (12 HL), 3-3-4-3.} Pass
+
+[Event "Entrainement Roudi - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:K.KQ63.7652.T872 98.AJ98.J943.AQ9 Q532.T42.AQT.J65 AJT764.75.K8.K43"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 2-4-4-3. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 2-4-4-3.} Pass 1S {4+ piques, 5+ H. Ici 11H (13 HL), 6-2-2-3. | 4+ spades, 5+ HCP. Here 11 HCP (13 HL), 6-2-2-3.}
+Pass 1NT {Régulier 12-14 HL. Ici 12H (12 HL), 2-4-4-3. | Balanced 12-14 HL. Here 12 HCP (12 HL), 2-4-4-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (13 HL), 6-2-2-3. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (13 HL), 6-2-2-3.}
+Pass 2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 12H (12 HL), 2-4-4-3. | No fit: two cards in the major, minimum or maximum. Here 12 HCP (12 HL), 2-4-4-3.} Pass 4S {6 cartes, manche. Ici 11H (13 HL), 6-2-2-3. | Six cards, game. Here 11 HCP (13 HL), 6-2-2-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 2-4-4-3. | Final contract reached (default). Here 12 HCP (12 HL), 2-4-4-3.} Pass
+
+[Event "Entrainement Roudi - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:K4.Q65.AJ9.KT843 7652.A2.Q8.QJ952 AQJ3.KJT83.K7.A7 T98.974.T65432.6"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 2-3-3-5. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 2-3-3-5.} Pass 1H {4+ cœurs, 5+ H. Ici 18H (19 HL), 4-5-2-2. | 4+ hearts, 5+ HCP. Here 18 HCP (19 HL), 4-5-2-2.} Pass
+1NT {Régulier 12-14 HL. Ici 13H (13 HL), 2-3-3-5. | Balanced 12-14 HL. Here 13 HCP (13 HL), 2-3-3-5.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 18H (19 HL), 4-5-2-2. | Roudi: 10+ HL, five-card major, asks for support. Here 18 HCP (19 HL), 4-5-2-2.} Pass
+2S {Fitté maximum : 3 cartes à ♥, 13+ HLD. Ici 13H (13 HL), 2-3-3-5. | Fit, maximum: three hearts, 13+ HLD. Here 13 HCP (13 HL), 2-3-3-5.} Pass 4H {Fit et maximum en face : manche. Ici 18H (19 HL), 4-5-2-2. | Fit and a maximum opposite: game. Here 18 HCP (19 HL), 4-5-2-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 2-3-3-5. | Final contract reached (default). Here 13 HCP (13 HL), 2-3-3-5.} Pass
+
+[Event "Entrainement Roudi - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:432.AT4.8632.A85 QJ5.97.KT75.KQJT KT987.KJ8.Q94.73 A6.Q6532.AJ.9642"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2NT"]
+[Result ""]
+[Auction "E"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 3-2-4-4. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 3-2-4-4.} Pass 1H {4+ cœurs, 5+ H. Ici 11H (10 HL), 2-5-2-4. | 4+ hearts, 5+ HCP. Here 11 HCP (10 HL), 2-5-2-4.}
+Pass 1NT {Régulier 12-14 HL. Ici 12H (12 HL), 3-2-4-4. | Balanced 12-14 HL. Here 12 HCP (12 HL), 3-2-4-4.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (10 HL), 2-5-2-4. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (10 HL), 2-5-2-4.}
+Pass 2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 12H (12 HL), 3-2-4-4. | No fit: two cards in the major, minimum or maximum. Here 12 HCP (12 HL), 3-2-4-4.} Pass 2NT {Naturel, 11-12 H : l'ouvreur conclut selon sa force. Ici 11H (10 HL), 2-5-2-4. | Natural, 11-12 HCP: opener decides on strength. Here 11 HCP (10 HL), 2-5-2-4.}
+Pass Pass {Minimum : refuse. Ici 12H (12 HL), 3-2-4-4. | Minimum: declines. Here 12 HCP (12 HL), 3-2-4-4.} Pass
+
+[Event "Entrainement Roudi - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:K83.QT3.K63.AT82 Q.98765.Q52.J973 JT742.A4.AJT8.KQ A965.KJ2.974.654"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 3-3-3-4. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 3-3-3-4.} Pass 1S {4+ piques, 5+ H. Ici 15H (14 HL), 5-2-4-2. | 4+ spades, 5+ HCP. Here 15 HCP (14 HL), 5-2-4-2.} Pass
+1NT {Régulier 12-14 HL. Ici 12H (12 HL), 3-3-3-4. | Balanced 12-14 HL. Here 12 HCP (12 HL), 3-3-3-4.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 15H (14 HL), 5-2-4-2. | Roudi: 10+ HL, five-card major, asks for support. Here 15 HCP (14 HL), 5-2-4-2.} Pass
+2H {Fitté minimum : 3 cartes à ♠, 12-13 H. Ici 12H (12 HL), 3-3-3-4. | Fit, minimum: three spades, 12-13 HCP. Here 12 HCP (12 HL), 3-3-3-4.} Pass 4S {Fit : manche. Ici 15H (14 HL), 5-2-4-2. | Fit: game. Here 15 HCP (14 HL), 5-2-4-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 3-3-3-4. | Final contract reached (default). Here 12 HCP (12 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement Roudi - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:A62.AJ53.KQT.642 7.KT982.A543.T93 KQJ95.Q64.J87.KQ T843.7.962.AJ875"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (14 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 14 HCP (14 HL), 3-4-3-3.} Pass 1S {4+ piques, 5+ H. Ici 14H (14 HL), 5-3-3-2. | 4+ spades, 5+ HCP. Here 14 HCP (14 HL), 5-3-3-2.} Pass
+1NT {Régulier 12-14 HL. Ici 14H (14 HL), 3-4-3-3. | Balanced 12-14 HL. Here 14 HCP (14 HL), 3-4-3-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 14H (14 HL), 5-3-3-2. | Roudi: 10+ HL, five-card major, asks for support. Here 14 HCP (14 HL), 5-3-3-2.} Pass
+2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 14H (14 HL), 3-4-3-3. | Fit, maximum: three spades, 13-14 HCP. Here 14 HCP (14 HL), 3-4-3-3.} Pass 4S {Fit et maximum en face : manche. Ici 14H (14 HL), 5-3-3-2. | Fit and a maximum opposite: game. Here 14 HCP (14 HL), 5-3-3-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 3-4-3-3. | Final contract reached (default). Here 14 HCP (14 HL), 3-4-3-3.} Pass
+
+[Event "Entrainement Roudi - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:K53.AK94.T97.T83 Q74.QT863.AK6.72 JT98.2.Q8543.KJ4 A62.J75.J2.AQ965"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (13 HL), 3-3-2-5. | Longest minor (3-3: 1♣). Here 12 HCP (13 HL), 3-3-2-5.}
+Pass 1H {4+ cœurs, 5+ H. Ici 11H (11 HL), 3-5-3-2. | 4+ hearts, 5+ HCP. Here 11 HCP (11 HL), 3-5-3-2.} Pass 1NT {Régulier 12-14 HL. Ici 12H (13 HL), 3-3-2-5. | Balanced 12-14 HL. Here 12 HCP (13 HL), 3-3-2-5.}
+Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (11 HL), 3-5-3-2. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (11 HL), 3-5-3-2.} Pass 2S {Fitté maximum : 3 cartes à ♥, 13+ HLD. Ici 12H (13 HL), 3-3-2-5. | Fit, maximum: three hearts, 13+ HLD. Here 12 HCP (13 HL), 3-3-2-5.}
+Pass 4H {Fit et maximum en face : manche. Ici 11H (11 HL), 3-5-3-2. | Fit and a maximum opposite: game. Here 11 HCP (11 HL), 3-5-3-2.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 3-3-2-5. | Final contract reached (default). Here 12 HCP (13 HL), 3-3-2-5.}
+Pass
+
+[Event "Entrainement Roudi - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:743.AJT.J32.AK85 86.87543.KQT.QT7 KQJT9.KQ962.9.64 A52..A87654.J932"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 3-3-3-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 3-3-3-4.} Pass 1S {4+ piques, 5+ H. Ici 11H (13 HL), 5-5-1-2. | 4+ spades, 5+ HCP. Here 11 HCP (13 HL), 5-5-1-2.} Pass
+1NT {Régulier 12-14 HL. Ici 13H (13 HL), 3-3-3-4. | Balanced 12-14 HL. Here 13 HCP (13 HL), 3-3-3-4.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (13 HL), 5-5-1-2. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (13 HL), 5-5-1-2.} Pass
+2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 13H (13 HL), 3-3-3-4. | Fit, maximum: three spades, 13-14 HCP. Here 13 HCP (13 HL), 3-3-3-4.} Pass 4S {Fit et maximum en face : manche. Ici 11H (13 HL), 5-5-1-2. | Fit and a maximum opposite: game. Here 11 HCP (13 HL), 5-5-1-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 3-3-3-4. | Final contract reached (default). Here 13 HCP (13 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement Roudi - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:K4.Q943.KJ75.K76 976.52.A92.AT942 AJT52.AT86.64.53 Q83.KJ7.QT83.QJ8"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2NT"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (12 HL), 2-4-4-3. | Longest minor (4-4: 1♦). Here 12 HCP (12 HL), 2-4-4-3.} Pass 1S {4+ piques, 5+ H. Ici 9H (10 HL), 5-4-2-2. | 4+ spades, 5+ HCP. Here 9 HCP (10 HL), 5-4-2-2.} Pass
+1NT {Régulier 12-14 HL. Ici 12H (12 HL), 2-4-4-3. | Balanced 12-14 HL. Here 12 HCP (12 HL), 2-4-4-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 9H (10 HL), 5-4-2-2. | Roudi: 10+ HL, five-card major, asks for support. Here 9 HCP (10 HL), 5-4-2-2.} Pass
+2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 12H (12 HL), 2-4-4-3. | No fit: two cards in the major, minimum or maximum. Here 12 HCP (12 HL), 2-4-4-3.} Pass 2NT {Naturel, 11-12 H : l'ouvreur conclut selon sa force. Ici 9H (10 HL), 5-4-2-2. | Natural, 11-12 HCP: opener decides on strength. Here 9 HCP (10 HL), 5-4-2-2.} Pass
+Pass {Minimum : refuse. Ici 12H (12 HL), 2-4-4-3. | Minimum: declines. Here 12 HCP (12 HL), 2-4-4-3.} Pass
+
+[Event "Entrainement Roudi - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:J63.AK83.543.KJT 42.QJ765.T72.A95 KQ985.94.AQ.8743 AT7.T2.KJ986.Q62"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 3-4-3-3.} Pass 1S {4+ piques, 5+ H. Ici 11H (11 HL), 5-2-2-4. | 4+ spades, 5+ HCP. Here 11 HCP (11 HL), 5-2-2-4.} Pass
+1NT {Régulier 12-14 HL. Ici 12H (12 HL), 3-4-3-3. | Balanced 12-14 HL. Here 12 HCP (12 HL), 3-4-3-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (11 HL), 5-2-2-4. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (11 HL), 5-2-2-4.} Pass
+2H {Fitté minimum : 3 cartes à ♠, 12-13 H. Ici 12H (12 HL), 3-4-3-3. | Fit, minimum: three spades, 12-13 HCP. Here 12 HCP (12 HL), 3-4-3-3.} Pass 4S {Fit : manche. Ici 11H (11 HL), 5-2-2-4. | Fit: game. Here 11 HCP (11 HL), 5-2-2-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 3-4-3-3. | Final contract reached (default). Here 12 HCP (12 HL), 3-4-3-3.} Pass
+
+[Event "Entrainement Roudi - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:32.4.T643.AJT965 JT4.KT5.AQ95.K72 KQ765.Q876.2.843 A98.AJ932.KJ87.Q"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 3-3-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 3-3-4-3.} Pass 1H {4+ cœurs, 5+ H. Ici 15H (15 HL), 3-5-4-1. | 4+ hearts, 5+ HCP. Here 15 HCP (15 HL), 3-5-4-1.}
+Pass 1NT {Régulier 12-14 HL. Ici 13H (13 HL), 3-3-4-3. | Balanced 12-14 HL. Here 13 HCP (13 HL), 3-3-4-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 15H (15 HL), 3-5-4-1. | Roudi: 10+ HL, five-card major, asks for support. Here 15 HCP (15 HL), 3-5-4-1.}
+Pass 2S {Fitté maximum : 3 cartes à ♥, 13+ HLD. Ici 13H (13 HL), 3-3-4-3. | Fit, maximum: three hearts, 13+ HLD. Here 13 HCP (13 HL), 3-3-4-3.} Pass 4H {Fit et maximum en face : manche. Ici 15H (15 HL), 3-5-4-1. | Fit and a maximum opposite: game. Here 15 HCP (15 HL), 3-5-4-1.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 3-3-4-3. | Final contract reached (default). Here 13 HCP (13 HL), 3-3-4-3.} Pass
+
+[Event "Entrainement Roudi - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:84.AJT65.KQJ.Q98 J6.Q32.654.KJT32 AQT32.K9.T73.754 K975.874.A982.A6"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 2-5-3-3. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 2-5-3-3.} Pass 1S {4+ piques, 5+ H. Ici 9H (10 HL), 5-2-3-3. | 4+ spades, 5+ HCP. Here 9 HCP (10 HL), 5-2-3-3.} Pass
+1NT {Régulier 12-14 HL. Ici 13H (14 HL), 2-5-3-3. | Balanced 12-14 HL. Here 13 HCP (14 HL), 2-5-3-3.} Pass 2C {Roudi : 10+ HL, 5 piques, demande le soutien. Ici 9H (10 HL), 5-2-3-3. | Roudi: 10+ HL, five spades, asks for support. Here 9 HCP (10 HL), 5-2-3-3.} Pass
+2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 13H (14 HL), 2-5-3-3. | No fit: two cards in the major, minimum or maximum. Here 13 HCP (14 HL), 2-5-3-3.} Pass 2NT {Naturel, 11-12 H : l'ouvreur conclut selon sa force. Ici 9H (10 HL), 5-2-3-3. | Natural, 11-12 HCP: opener decides on strength. Here 9 HCP (10 HL), 5-2-3-3.} Pass
+3NT {Maximum : accepte l'invitation. Ici 13H (14 HL), 2-5-3-3. | Maximum: accepts the invitation. Here 13 HCP (14 HL), 2-5-3-3.} Pass Pass {Contrat final atteint (défaut). Ici 9H (10 HL), 5-2-3-3. | Final contract reached (default). Here 9 HCP (10 HL), 5-2-3-3.} Pass
+
+[Event "Entrainement Roudi - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:QJ974..KJT92.A87 A62.QT864.83.Q65 KT3.KJ73.AQ54.T3 85.A952.76.KJ942"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 3-4-4-2. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 3-4-4-2.} Pass
+1S {4+ piques, 5+ H. Ici 11H (13 HL), 5-0-5-3. | 4+ spades, 5+ HCP. Here 11 HCP (13 HL), 5-0-5-3.} Pass 1NT {Régulier 12-14 HL. Ici 13H (13 HL), 3-4-4-2. | Balanced 12-14 HL. Here 13 HCP (13 HL), 3-4-4-2.} Pass
+2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (13 HL), 5-0-5-3. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (13 HL), 5-0-5-3.} Pass 2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 13H (13 HL), 3-4-4-2. | Fit, maximum: three spades, 13-14 HCP. Here 13 HCP (13 HL), 3-4-4-2.} Pass
+4S {Fit et maximum en face : manche. Ici 11H (13 HL), 5-0-5-3. | Fit and a maximum opposite: game. Here 11 HCP (13 HL), 5-0-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 3-4-4-2. | Final contract reached (default). Here 13 HCP (13 HL), 3-4-4-2.} Pass
+
+[Event "Entrainement Roudi - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:A5.T9764.JT2.Q65 K97.KQJ.8764.A43 J43.532.953.JT87 QT862.A8.AKQ.K92"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 3-3-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 3-3-4-3.} Pass 1S {4+ piques, 5+ H. Ici 18H (18 HL), 5-2-3-3. | 4+ spades, 5+ HCP. Here 18 HCP (18 HL), 5-2-3-3.}
+Pass 1NT {Régulier 12-14 HL. Ici 13H (13 HL), 3-3-4-3. | Balanced 12-14 HL. Here 13 HCP (13 HL), 3-3-4-3.} Pass 2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 18H (18 HL), 5-2-3-3. | Roudi: 10+ HL, five-card major, asks for support. Here 18 HCP (18 HL), 5-2-3-3.}
+Pass 2S {Fitté maximum : 3 cartes à ♠, 13-14 H. Ici 13H (13 HL), 3-3-4-3. | Fit, maximum: three spades, 13-14 HCP. Here 13 HCP (13 HL), 3-3-4-3.} Pass 4S {Fit et maximum en face : manche. Ici 18H (18 HL), 5-2-3-3. | Fit and a maximum opposite: game. Here 18 HCP (18 HL), 5-2-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 3-3-4-3. | Final contract reached (default). Here 13 HCP (13 HL), 3-3-4-3.} Pass
+
+[Event "Entrainement Roudi - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:KT952.AKT.9653.9 A643.62.Q.Q87652 J8.QJ93.K87.AKT4 Q7.8754.AJT42.J3"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (14 HL), 2-4-3-4. | Longest minor (3-3: 1♣). Here 14 HCP (14 HL), 2-4-3-4.} Pass
+1S {4+ piques, 5+ H. Ici 10H (10 HL), 5-3-4-1. | 4+ spades, 5+ HCP. Here 10 HCP (10 HL), 5-3-4-1.} Pass 1NT {Régulier 12-14 HL. Ici 14H (14 HL), 2-4-3-4. | Balanced 12-14 HL. Here 14 HCP (14 HL), 2-4-3-4.} Pass
+2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 10H (10 HL), 5-3-4-1. | Roudi: 10+ HL, five-card major, asks for support. Here 10 HCP (10 HL), 5-3-4-1.} Pass 2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 14H (14 HL), 2-4-3-4. | No fit: two cards in the major, minimum or maximum. Here 14 HCP (14 HL), 2-4-3-4.} Pass
+2NT {Naturel, 11-12 H : l'ouvreur conclut selon sa force. Ici 10H (10 HL), 5-3-4-1. | Natural, 11-12 HCP: opener decides on strength. Here 10 HCP (10 HL), 5-3-4-1.} Pass 3NT {Maximum : accepte l'invitation. Ici 14H (14 HL), 2-4-3-4. | Maximum: accepts the invitation. Here 14 HCP (14 HL), 2-4-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 5-3-4-1. | Final contract reached (default). Here 10 HCP (10 HL), 5-3-4-1.} Pass
+
+[Event "Entrainement Roudi - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:J9753.95.K7.AK84 Q4.7432.T953.Q75 K8.AKT.Q842.J932 AT62.QJ86.AJ6.T6"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 2-3-4-4.} Pass
+1S {4+ piques, 5+ H. Ici 11H (11 HL), 5-2-2-4. | 4+ spades, 5+ HCP. Here 11 HCP (11 HL), 5-2-2-4.} Pass 1NT {Régulier 12-14 HL. Ici 13H (13 HL), 2-3-4-4. | Balanced 12-14 HL. Here 13 HCP (13 HL), 2-3-4-4.} Pass
+2C {Roudi : 10+ HL, majeure 5e, demande le soutien. Ici 11H (11 HL), 5-2-2-4. | Roudi: 10+ HL, five-card major, asks for support. Here 11 HCP (11 HL), 5-2-2-4.} Pass 2D {Pas fitté : 2 cartes dans la majeure, minimum ou maximum. Ici 13H (13 HL), 2-3-4-4. | No fit: two cards in the major, minimum or maximum. Here 13 HCP (13 HL), 2-3-4-4.} Pass
+2NT {Naturel, 11-12 H : l'ouvreur conclut selon sa force. Ici 11H (11 HL), 5-2-2-4. | Natural, 11-12 HCP: opener decides on strength. Here 11 HCP (11 HL), 5-2-2-4.} Pass 3NT {Maximum : accepte l'invitation. Ici 13H (13 HL), 2-3-4-4. | Maximum: accepts the invitation. Here 13 HCP (13 HL), 2-3-4-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 5-2-2-4. | Final contract reached (default). Here 11 HCP (11 HL), 5-2-2-4.} Pass

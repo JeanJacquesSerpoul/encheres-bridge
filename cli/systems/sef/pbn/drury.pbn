@@ -913,3 +913,375 @@ Pass {Main passee : 8H, pas d'ouverture. | Passed hand: 8 HCP, no opening.} Pass
 3H {Singleton a Trefle. | Club singleton.} Pass 4NT {Rien de perdu a Trefle (762) et 19 HL : Blackwood. | Nothing wasted in clubs (762) and 19 HL: Blackwood.} Pass
 5D {1 ou 4 cles : ici 1, l'As de Carreau. | 1 or 4 key cards: here 1, the ace of diamonds.} Pass 6H {4 cles sur 5 et la Dame d'atout : petit chelem. | 4 key cards out of 5 and the trump queen: small slam.} Pass
 Pass Pass
+
+[Event "Entrainement Drury - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:842.K7.KQJ97.J32 Q53.QJ9542.2.A96 AT.A63.T863.QT84 KJ976.T8.A54.K75"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2S"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1S {4e position, 10-11 H : règle des 15 (H + nombre de piques ≥ 15). Ici 11H (12 HL), 5-2-3-3. | Fourth seat, 10-11 HCP: rule of 15 (HCP + number of spades ≥ 15). Here 11 HCP (12 HL), 5-2-3-3.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 9H (11 HL), 3-6-1-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 9 HCP (11 HL), 3-6-1-3.} Pass 2S {Ouverture légère : pour s'arrêter. Ici 11H (12 HL), 5-2-3-3. | Light opening: to stop. Here 11 HCP (12 HL), 5-2-3-3.}
+Pass Pass {Partielle. Ici 9H (11 HL), 3-6-1-3. | Partscore. Here 9 HCP (11 HL), 3-6-1-3.} Pass
+
+[Event "Entrainement Drury - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:QT63.94.K863.J32 AJ975.632.AJ5.97 K42.Q87.T7.KQT85 8.AKJT5.Q942.A64"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 14H (15 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 14 HCP (15 HL), 1-5-4-3.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 10H (11 HL), 5-3-3-2. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 10 HCP (11 HL), 5-3-3-2.} Pass 3C {16+ HLD. Ici 14H (15 HL), 1-5-4-3. | 16+ HLD. Here 14 HCP (15 HL), 1-5-4-3.}
+Pass 4H {Vraie ouverture en face : manche. Ici 10H (11 HL), 5-3-3-2. | Real opening opposite: game. Here 10 HCP (11 HL), 5-3-3-2.} Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 1-5-4-3. | Final contract reached (default). Here 14 HCP (15 HL), 1-5-4-3.}
+Pass
+
+[Event "Entrainement Drury - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:QJ95.K986.8.AT92 843.J543.T542.75 AK762.A.AJ93.K43 T.QT72.KQ76.QJ86"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 19H (19 HL), 5-1-4-3. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 19 HCP (19 HL), 5-1-4-3.} Pass
+2NT {Super Drury : 4 atouts, un singleton ou une chicane, 11 HLD. Ici 10H (10 HL), 4-4-1-4. | Super Drury: 4-card support, a singleton or void, 11 HLD. Here 10 HCP (10 HL), 4-4-1-4.} Pass 3C {Interrogatif au singleton. Ici 19H (19 HL), 5-1-4-3. | Singleton ask. Here 19 HCP (19 HL), 5-1-4-3.} Pass
+3D {Singleton (ou chicane) dans la couleur. Ici 10H (10 HL), 4-4-1-4. | Singleton (or void) in the suit. Here 10 HCP (10 HL), 4-4-1-4.} Pass 4S {Manche. Ici 19H (19 HL), 5-1-4-3. | Game. Here 19 HCP (19 HL), 5-1-4-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 4-4-1-4. | Final contract reached (default). Here 10 HCP (10 HL), 4-4-1-4.} Pass
+
+[Event "Entrainement Drury - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:A86.QJ82.QJT96.9 .A974.K542.J8543 KQJ973.KT53.7.AT T542.6.A83.KQ762"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (15 HL), 6-4-1-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (15 HL), 6-4-1-2.} Pass
+2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 10H (11 HL), 3-4-5-1. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 10 HCP (11 HL), 3-4-5-1.} Pass 3C {16+ HLD. Ici 13H (15 HL), 6-4-1-2. | 16+ HLD. Here 13 HCP (15 HL), 6-4-1-2.} Pass
+4S {Vraie ouverture en face : manche. Ici 10H (11 HL), 3-4-5-1. | Real opening opposite: game. Here 10 HCP (11 HL), 3-4-5-1.} Pass Pass {Contrat final atteint (défaut). Ici 13H (15 HL), 6-4-1-2. | Final contract reached (default). Here 13 HCP (15 HL), 6-4-1-2.} Pass
+
+[Event "Entrainement Drury - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:9.T72.KT754.KT98 T86..Q9862.AQJ62 A542.A9854.J3.73 KQJ73.KQJ63.A.54"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 16H (17 HL), 5-5-1-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 16 HCP (17 HL), 5-5-1-2.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 9H (10 HL), 3-0-5-5. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 9 HCP (10 HL), 3-0-5-5.} Pass 3H {Bicolore 5-5, 16+ HL. Ici 16H (17 HL), 5-5-1-2. | 5-5 two-suiter, 16+ HL. Here 16 HCP (17 HL), 5-5-1-2.}
+Pass 4S {Vraie ouverture en face : manche. Ici 9H (10 HL), 3-0-5-5. | Real opening opposite: game. Here 9 HCP (10 HL), 3-0-5-5.} Pass Pass {Contrat final atteint (défaut). Ici 16H (17 HL), 5-5-1-2. | Final contract reached (default). Here 16 HCP (17 HL), 5-5-1-2.}
+Pass
+
+[Event "Entrainement Drury - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:K753.AT3.Q4.Q872 JT2.K95.KT9753.6 A9864.Q42.AJ62.K Q.J876.8.AJT9543"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (13 HL), 5-3-4-1. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (13 HL), 5-3-4-1.} Pass
+2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-3-2-4. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-3-2-4.} Pass 2D {Ambigu : espoir de manche. Ici 14H (13 HL), 5-3-4-1. | Ambiguous: game interest. Here 14 HCP (13 HL), 5-3-4-1.} Pass
+4S {Maximum : manche. Ici 11H (11 HL), 4-3-2-4. | Maximum: game. Here 11 HCP (11 HL), 4-3-2-4.} Pass Pass {Contrat final atteint (défaut). Ici 14H (13 HL), 5-3-4-1. | Final contract reached (default). Here 14 HCP (13 HL), 5-3-4-1.} Pass
+
+[Event "Entrainement Drury - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:6.AK53.J976.T652 872.4.AK2.K98743 AQ43.T972.Q83.QJ KJT95.QJ86.T54.A"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "2S"]
+[Result ""]
+[Auction "N"]
+Pass Pass Pass 1S {4e position, 10-11 H : règle des 15 (H + nombre de piques ≥ 15). Ici 11H (11 HL), 5-4-3-1. | Fourth seat, 10-11 HCP: rule of 15 (HCP + number of spades ≥ 15). Here 11 HCP (11 HL), 5-4-3-1.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 10H (10 HL), 3-1-3-6. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 10 HCP (10 HL), 3-1-3-6.} Pass 2S {Ouverture légère : pour s'arrêter. Ici 11H (11 HL), 5-4-3-1. | Light opening: to stop. Here 11 HCP (11 HL), 5-4-3-1.}
+Pass Pass {Partielle. Ici 10H (10 HL), 3-1-3-6. | Partscore. Here 10 HCP (10 HL), 3-1-3-6.} Pass
+
+[Event "Entrainement Drury - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:983.Q7.AQ953.843 T76.K85.K42.AJT2 QJ4.T.JT7.KQ9765 AK52.AJ96432.86."]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 12H (15 HL), 4-7-2-0. | 5+ hearts, 12+ HCP. Here 12 HCP (15 HL), 4-7-2-0.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 3-3-3-4. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 3-3-3-4.} Pass 3C {16+ HLD. Ici 12H (15 HL), 4-7-2-0. | 16+ HLD. Here 12 HCP (15 HL), 4-7-2-0.}
+Pass 4H {Vraie ouverture en face : manche. Ici 11H (11 HL), 3-3-3-4. | Real opening opposite: game. Here 11 HCP (11 HL), 3-3-3-4.} Pass Pass {Contrat final atteint (défaut). Ici 12H (15 HL), 4-7-2-0. | Final contract reached (default). Here 12 HCP (15 HL), 4-7-2-0.}
+Pass
+
+[Event "Entrainement Drury - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:965.K976.KQT3.K9 JT742..J87.Q6543 AQ3.QT432.92.AT2 K8.AJ85.A654.J87"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1H {5+ cœurs, 12+ H. Ici 12H (12 HL), 3-5-2-3. | 5+ hearts, 12+ HCP. Here 12 HCP (12 HL), 3-5-2-3.} Pass
+2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 3-4-4-2. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 3-4-4-2.} Pass 2H {Ouverture légère : pour s'arrêter. Ici 12H (12 HL), 3-5-2-3. | Light opening: to stop. Here 12 HCP (12 HL), 3-5-2-3.} Pass
+Pass {Partielle. Ici 11H (11 HL), 3-4-4-2. | Partscore. Here 11 HCP (11 HL), 3-4-4-2.} Pass
+
+[Event "Entrainement Drury - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:J976.AK74.J3.Q64 K532.962.764.JT9 A8.QJ853.AK82.A5 QT4.T.QT95.K8732"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "6H"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1H {5+ cœurs, 12+ H. Ici 18H (19 HL), 2-5-4-2. | 5+ hearts, 12+ HCP. Here 18 HCP (19 HL), 2-5-4-2.} Pass
+2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-4-2-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-4-2-3.} Pass 3C {16+ HLD. Ici 18H (19 HL), 2-5-4-2. | 16+ HLD. Here 18 HCP (19 HL), 2-5-4-2.} Pass
+4H {Vraie ouverture en face : manche. Ici 11H (11 HL), 4-4-2-3. | Real opening opposite: game. Here 11 HCP (11 HL), 4-4-2-3.} Pass 4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 18H (19 HL), 2-5-4-2. | Extras opposite the fast arrival: Blackwood. Here 18 HCP (19 HL), 2-5-4-2.} Pass
+5H {2 clés sans la Dame d'atout. Ici 11H (11 HL), 4-4-2-3. | 2 keycards without the trump queen. Here 11 HCP (11 HL), 4-4-2-3.} Pass 6H {Réponse 2 clés sans la Dame : au plus une clé manque, petit chelem. Ici 18H (19 HL), 2-5-4-2. | Answer 2 keycards without the queen: at most one keycard missing, small slam. Here 18 HCP (19 HL), 2-5-4-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-4-2-3. | Final contract reached (default). Here 11 HCP (11 HL), 4-4-2-3.} Pass
+
+[Event "Entrainement Drury - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:A986.A9743..9754 J3.QJ86.T965.KQ3 QT754.2.AK8.AJT2 K2.KT5.QJ7432.86"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (14 HL), 5-1-3-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (14 HL), 5-1-3-4.} Pass
+2NT {Super Drury : 4 atouts, un singleton ou une chicane, 11 HLD. Ici 8H (8 HL), 4-5-0-4. | Super Drury: 4-card support, a singleton or void, 11 HLD. Here 8 HCP (8 HL), 4-5-0-4.} Pass 3C {Interrogatif au singleton. Ici 14H (14 HL), 5-1-3-4. | Singleton ask. Here 14 HCP (14 HL), 5-1-3-4.} Pass
+3D {Singleton (ou chicane) dans la couleur. Ici 8H (8 HL), 4-5-0-4. | Singleton (or void) in the suit. Here 8 HCP (8 HL), 4-5-0-4.} Pass 4S {Manche. Ici 14H (14 HL), 5-1-3-4. | Game. Here 14 HCP (14 HL), 5-1-3-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 4-5-0-4. | Final contract reached (default). Here 8 HCP (8 HL), 4-5-0-4.} Pass
+
+[Event "Entrainement Drury - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:942.KT53.52.KJT2 K763.A64.A964.54 AJ85.2.QJT83.763 QT.QJ987.K7.AQ98"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 14H (15 HL), 2-5-2-4. | 5+ hearts, 12+ HCP. Here 14 HCP (15 HL), 2-5-2-4.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-3-4-2. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-3-4-2.} Pass 3C {16+ HLD. Ici 14H (15 HL), 2-5-2-4. | 16+ HLD. Here 14 HCP (15 HL), 2-5-2-4.}
+Pass 4H {Vraie ouverture en face : manche. Ici 11H (11 HL), 4-3-4-2. | Real opening opposite: game. Here 11 HCP (11 HL), 4-3-4-2.} Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 2-5-2-4. | Final contract reached (default). Here 14 HCP (15 HL), 2-5-2-4.}
+Pass
+
+[Event "Entrainement Drury - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:JT7.J9842.3.KQ97 AQ42.53.A954.J43 9.KT76.KJT86.AT5 K8653.AQ.Q72.862"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2S"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1S {4e position, 10-11 H : règle des 15 (H + nombre de piques ≥ 15). Ici 11H (10 HL), 5-2-3-3. | Fourth seat, 10-11 HCP: rule of 15 (HCP + number of spades ≥ 15). Here 11 HCP (10 HL), 5-2-3-3.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-2-4-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-2-4-3.} Pass 2S {Ouverture légère : pour s'arrêter. Ici 11H (10 HL), 5-2-3-3. | Light opening: to stop. Here 11 HCP (10 HL), 5-2-3-3.}
+Pass Pass {Partielle. Ici 11H (11 HL), 4-2-4-3. | Partscore. Here 11 HCP (11 HL), 4-2-4-3.} Pass
+
+[Event "Entrainement Drury - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:43.T42.K72.A9854 QJT5.Q65.AT53.Q3 98.J983.QJ964.T2 AK762.AK7.8.KJ76"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "6S"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 18H (19 HL), 5-3-1-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 18 HCP (19 HL), 5-3-1-4.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-3-4-2. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-3-4-2.} Pass 3C {16+ HLD. Ici 18H (19 HL), 5-3-1-4. | 16+ HLD. Here 18 HCP (19 HL), 5-3-1-4.}
+Pass 4S {Vraie ouverture en face : manche. Ici 11H (11 HL), 4-3-4-2. | Real opening opposite: game. Here 11 HCP (11 HL), 4-3-4-2.} Pass 4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 18H (19 HL), 5-3-1-4. | Extras opposite the fast arrival: Blackwood. Here 18 HCP (19 HL), 5-3-1-4.}
+Pass 5D {4 ou 1 clé. Ici 11H (11 HL), 4-3-4-2. | 4 or 1 keycard. Here 11 HCP (11 HL), 4-3-4-2.} Pass 6S {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 18H (19 HL), 5-3-1-4. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 18 HCP (19 HL), 5-3-1-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-3-4-2. | Final contract reached (default). Here 11 HCP (11 HL), 4-3-4-2.} Pass
+
+[Event "Entrainement Drury - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:J8543.AKT4.J9.75 T.Q532.A43.A9842 AKQ72.J6.QT.QT63 96.987.K87652.KJ"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (15 HL), 5-2-2-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (15 HL), 5-2-2-4.} Pass
+2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 9H (9 HL), 5-4-2-2. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 9 HCP (9 HL), 5-4-2-2.} Pass 3C {16+ HLD. Ici 14H (15 HL), 5-2-2-4. | 16+ HLD. Here 14 HCP (15 HL), 5-2-2-4.} Pass
+4S {Vraie ouverture en face : manche. Ici 9H (9 HL), 5-4-2-2. | Real opening opposite: game. Here 9 HCP (9 HL), 5-4-2-2.} Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 5-2-2-4. | Final contract reached (default). Here 14 HCP (15 HL), 5-2-2-4.} Pass
+
+[Event "Entrainement Drury - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:A9765.3.K82.Q954 T842.A82.Q96.AJ2 QJ3.KJ76.JT75.73 K.QT954.A43.KT86"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2H"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 12H (11 HL), 1-5-3-4. | 5+ hearts, 12+ HCP. Here 12 HCP (11 HL), 1-5-3-4.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-3-3-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-3-3-3.} Pass 2H {Ouverture légère : pour s'arrêter. Ici 12H (11 HL), 1-5-3-4. | Light opening: to stop. Here 12 HCP (11 HL), 1-5-3-4.}
+Pass Pass {Partielle. Ici 11H (11 HL), 4-3-3-3. | Partscore. Here 11 HCP (11 HL), 4-3-3-3.} Pass
+
+[Event "Entrainement Drury - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:9532.84.A653.J53 8764.A962.K8.A97 KJT.KT.QJT9.T642 AQ.QJ753.742.KQ8"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 14H (14 HL), 2-5-3-3. | 5+ hearts, 12+ HCP. Here 14 HCP (14 HL), 2-5-3-3.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 4-4-2-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 4-4-2-3.} Pass 2D {Ambigu : espoir de manche. Ici 14H (14 HL), 2-5-3-3. | Ambiguous: game interest. Here 14 HCP (14 HL), 2-5-3-3.}
+Pass 4H {Maximum : manche. Ici 11H (11 HL), 4-4-2-3. | Maximum: game. Here 11 HCP (11 HL), 4-4-2-3.} Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 2-5-3-3. | Final contract reached (default). Here 14 HCP (14 HL), 2-5-3-3.}
+Pass
+
+[Event "Entrainement Drury - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:7543.A5.Q6.QJ965 J82.KT862.A75.K3 9.973.KJT83.AT87 AKQT6.QJ4.942.42"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 12H (13 HL), 5-3-3-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 12 HCP (13 HL), 5-3-3-2.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 3-5-3-2. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 3-5-3-2.} Pass 2D {Ambigu : espoir de manche. Ici 12H (13 HL), 5-3-3-2. | Ambiguous: game interest. Here 12 HCP (13 HL), 5-3-3-2.}
+Pass 4S {Maximum : manche. Ici 11H (11 HL), 3-5-3-2. | Maximum: game. Here 11 HCP (11 HL), 3-5-3-2.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 5-3-3-2. | Final contract reached (default). Here 12 HCP (13 HL), 5-3-3-2.}
+Pass
+
+[Event "Entrainement Drury - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:J7652.KJ4.3.AQ84 T98.3.QJT97.K963 3.AT652.AK542.J7 AKQ4.Q987.86.T52"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4H"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1H {5+ cœurs, 12+ H. Ici 12H (13 HL), 1-5-5-2. | 5+ hearts, 12+ HCP. Here 12 HCP (13 HL), 1-5-5-2.} Pass
+2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 5-3-1-4. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 5-3-1-4.} Pass 3C {16+ HLD. Ici 12H (13 HL), 1-5-5-2. | 16+ HLD. Here 12 HCP (13 HL), 1-5-5-2.} Pass
+4H {Vraie ouverture en face : manche. Ici 11H (11 HL), 5-3-1-4. | Real opening opposite: game. Here 11 HCP (11 HL), 5-3-1-4.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 1-5-5-2. | Final contract reached (default). Here 12 HCP (13 HL), 1-5-5-2.} Pass
+
+[Event "Entrainement Drury - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:J5.KQJ5.74.J7543 Q94.987.Q2.AK986 A63.T642.AJ853.Q KT872.A3.KT96.T2"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2S"]
+[Result ""]
+[Auction "E"]
+Pass Pass Pass 1S {4e position, 10-11 H : règle des 15 (H + nombre de piques ≥ 15). Ici 10H (10 HL), 5-2-4-2. | Fourth seat, 10-11 HCP: rule of 15 (HCP + number of spades ≥ 15). Here 10 HCP (10 HL), 5-2-4-2.}
+Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (12 HL), 3-3-2-5. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (12 HL), 3-3-2-5.} Pass 2S {Ouverture légère : pour s'arrêter. Ici 10H (10 HL), 5-2-4-2. | Light opening: to stop. Here 10 HCP (10 HL), 5-2-4-2.}
+Pass Pass {Partielle. Ici 11H (12 HL), 3-3-2-5. | Partscore. Here 11 HCP (12 HL), 3-3-2-5.} Pass

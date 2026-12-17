@@ -876,3 +876,773 @@ Pass Pass {4H : rien a ajouter. | 4 HCP: nothing to add.} Pass
 [Auction "W"]
 1H {5+ coeurs, 12+ H. Ici 18H (17 HL), 2-5-4-2. | 5+ hearts, 12+ HCP. Here 18 HCP (17 HL), 2-5-4-2.} Pass Pass Pass
 
+[Event "Entrainement Reveils - Donne 51"]
+[Board "51"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:K7642.6.952.T532 A95.K52.T83.A876 3.AJ987.AQJ6.J94 QJT8.QT43.K74.KQ"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "2NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 1-5-4-3.} Pass
+Pass {Main nulle. Ici 3H (3 HL), 5-1-3-4. | Nothing. Here 3 HCP (3 HL), 5-1-3-4.} 1NT {Réveil à 1SA : 9-13 HL, arrêt ou trois cartes. Ici 11H (11 HL), 3-3-3-4. | Balancing 1NT: 9-13 HL, stopper or three cards. Here 11 HCP (11 HL), 3-3-3-4.} Pass 2NT {Proposition de manche. Ici 13H (12 HL), 4-4-3-2. | Game invitation. Here 13 HCP (12 HL), 4-4-3-2.}
+Pass Pass {Minimum : passe. Ici 11H (11 HL), 3-3-3-4. | Minimum: pass. Here 11 HCP (11 HL), 3-3-3-4.} Pass
+
+[Event "Entrainement Reveils - Donne 52"]
+[Board "52"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:KT92.QJ98.3.AQJT QJ653.AK3.J7.862 84.6542.A9642.94 A7.T7.KQT85.K753"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "1D"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 4-4-1-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 4-4-1-4.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 2-4-5-2. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 2-4-5-2.} 1D {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 12H (13 HL), 2-2-5-4. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 12 HCP (13 HL), 2-2-5-4.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 53"]
+[Board "53"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:K864.9862.2.J963 9752.AKT4.Q95.Q2 AT3.J75.A876.AT7 QJ.Q3.KJT43.K854"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 3-3-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 3-3-4-3.} Pass
+Pass {Moins de 5-6 H. Ici 4H (4 HL), 4-4-1-4. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 4-4-1-4.} 1NT {Réveil à 1SA : 9-13 HL, arrêt ou trois cartes. Ici 11H (11 HL), 4-4-3-2. | Balancing 1NT: 9-13 HL, stopper or three cards. Here 11 HCP (11 HL), 4-4-3-2.} Pass 2NT {Proposition de manche. Ici 12H (12 HL), 2-2-5-4. | Game invitation. Here 12 HCP (12 HL), 2-2-5-4.}
+Pass Pass {Minimum : passe. Ici 11H (11 HL), 4-4-3-2. | Minimum: pass. Here 11 HCP (11 HL), 4-4-3-2.} Pass
+
+[Event "Entrainement Reveils - Donne 54"]
+[Board "54"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:54.Q76.AKQT8.Q73 973.J94.7532.865 T6.KT532.96.JT92 AKQJ82.A8.J4.AK4"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "1H"]
+[Result ""]
+[Auction "E"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (14 HL), 2-3-5-3. | Longest minor (4-4: 1♦). Here 13 HCP (14 HL), 2-3-5-3.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 2-5-2-4. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 2-5-2-4.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 22H (24 HL), 6-2-2-3. | Balancing double: opening values (14+ HL). Here 22 HCP (24 HL), 6-2-2-3.}
+Pass 1H {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 1H (1 HL), 3-3-4-3. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 1 HCP (1 HL), 3-3-4-3.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 55"]
+[Board "55"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:T8732.J83.9875.5 965.KQ652.J.AJ93 A.A74.KQT62.Q764 KQJ4.T9.A43.KT82"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "1H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 15H (15 HL), 1-3-5-4. | Longest minor (4-4: 1♦). Here 15 HCP (15 HL), 1-3-5-4.} Pass
+Pass {Moins de 5-6 H. Ici 1H (1 HL), 5-3-4-1. | Fewer than 5-6 HCP. Here 1 HCP (1 HL), 5-3-4-1.} 1H {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 11H (11 HL), 3-5-1-4. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 11 HCP (11 HL), 3-5-1-4.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 56"]
+[Board "56"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:KJ.KJT3.JT.KJT95 Q984.Q874.K9.432 AT763.65.752.876 52.A92.AQ8643.AQ"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "1S"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 2-4-2-5. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 2-4-2-5.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 5-2-3-3. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 5-2-3-3.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 16H (17 HL), 2-3-6-2. | Balancing double: opening values (14+ HL). Here 16 HCP (17 HL), 2-3-6-2.}
+Pass 1S {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 7H (7 HL), 4-4-2-3. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 7 HCP (7 HL), 4-4-2-3.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 57"]
+[Board "57"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:K87653.54.AK7.JT .K82.QJT932.AQ96 AT2.AQT.8.K75432 QJ94.J9763.654.8"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (14 HL), 0-3-6-4. | Longest minor (4-4: 1♦). Here 12 HCP (14 HL), 0-3-6-4.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 4-5-3-1. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 4-5-3-1.}
+1S {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 11H (11 HL), 6-2-3-2. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 11 HCP (11 HL), 6-2-3-2.} Pass 4S {Fit : manche. Ici 13H (13 HL), 3-3-1-6. | Fit: game. Here 13 HCP (13 HL), 3-3-1-6.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 6-2-3-2. | Final contract reached (default). Here 11 HCP (11 HL), 6-2-3-2.} Pass
+
+[Event "Entrainement Reveils - Donne 58"]
+[Board "58"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:KJ4.KJ84.K7.J984 QT7.QT932.AQJ8.3 9832.5.T642.T765 A65.A76.953.AKQ2"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2NT"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 3-4-2-4. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 3-4-2-4.} Pass Pass {Moins de 5-6 H. Ici 0H (0 HL), 4-1-4-4. | Fewer than 5-6 HCP. Here 0 HCP (0 HL), 4-1-4-4.} 2NT {Réveil à 2SA : 17-19 HL, régulier, arrêt. Ici 17H (17 HL), 3-3-3-4. | Balancing 2NT: 17-19 HL, balanced, stopper. Here 17 HCP (17 HL), 3-3-3-4.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 59"]
+[Board "59"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:J42.A72.KQT72.Q2 KQ96.865.AJ84.K3 T75.J94.65.AT765 A83.KQT3.93.J984"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (13 HL), 3-3-5-2. | Longest minor (4-4: 1♦). Here 12 HCP (13 HL), 3-3-5-2.} Pass Pass {Moins de 5-6 H. Ici 5H (5 HL), 3-3-2-5. | Fewer than 5-6 HCP. Here 5 HCP (5 HL), 3-3-2-5.} X {Contre de réveil : 8+ H, court dans leur couleur. Ici 10H (10 HL), 3-4-2-4. | Balancing double: 8+ HCP, short in their suit. Here 10 HCP (10 HL), 3-4-2-4.}
+Pass 2D {Cue-bid : 11+ H, forcing (majeure seulement 4e, pas d'arrêt, ou espoir de chelem). Ici 13H (13 HL), 4-3-4-2. | Cue-bid: 11+ HCP, forcing (only a four-card major, no stopper, or slam hopes). Here 13 HCP (13 HL), 4-3-4-2.} Pass 2H {Majeure 4e (la moins chère). Ici 10H (10 HL), 3-4-2-4. | 4-card major (cheapest first). Here 10 HCP (10 HL), 3-4-2-4.}
+Pass 3NT {Manche à SA. Ici 13H (13 HL), 4-3-4-2. | Game in notrump. Here 13 HCP (13 HL), 4-3-4-2.} Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 3-4-2-4. | Final contract reached (default). Here 10 HCP (10 HL), 3-4-2-4.}
+Pass
+
+[Event "Entrainement Reveils - Donne 60"]
+[Board "60"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:8.KQ2.KT82.AQ852 9765.J73.A7.KJT4 QJT42.T54.643.76 AK3.A986.QJ95.93"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2S"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 1-3-4-5. | Longest minor (3-3: 1♣). Here 14 HCP (15 HL), 1-3-4-5.} Pass Pass {Moins de 5-6 H. Ici 3H (4 HL), 5-3-3-2. | Fewer than 5-6 HCP. Here 3 HCP (4 HL), 5-3-3-2.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 14H (14 HL), 3-4-4-2. | Balancing double: opening values (14+ HL). Here 14 HCP (14 HL), 3-4-4-2.}
+Pass 2S {Réponse à saut : majeure 4e (5e sur 1♠), 8-10 H. Ici 9H (9 HL), 4-3-2-4. | Jump answer: four-card major (five-card over 1♠), 8-10 HCP. Here 9 HCP (9 HL), 4-3-2-4.} Pass Pass {Minimum : passe. Ici 14H (14 HL), 3-4-4-2. | Minimum: pass. Here 14 HCP (14 HL), 3-4-4-2.}
+Pass
+
+[Event "Entrainement Reveils - Donne 61"]
+[Board "61"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:J96.92.6542.JT62 AQ53.KQ76.9873.5 8.A543.KQJ.AKQ97 KT742.JT8.AT.843"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3S"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 19H (20 HL), 1-4-3-5. | Longest minor (3-3: 1♣). Here 19 HCP (20 HL), 1-4-3-5.} Pass
+Pass {Moins de 5-6 H. Ici 2H (2 HL), 3-2-4-4. | Fewer than 5-6 HCP. Here 2 HCP (2 HL), 3-2-4-4.} X {Contre de réveil : 8+ H, court dans leur couleur. Ici 11H (11 HL), 4-4-4-1. | Balancing double: 8+ HCP, short in their suit. Here 11 HCP (11 HL), 4-4-4-1.} Pass 3S {Réponse à double saut : majeure 5e, 8-10 H. Ici 8H (8 HL), 5-3-2-3. | Double-jump answer: five-card major, 8-10 HCP. Here 8 HCP (8 HL), 5-3-2-3.}
+Pass Pass {Minimum : passe. Ici 11H (11 HL), 4-4-4-1. | Minimum: pass. Here 11 HCP (11 HL), 4-4-4-1.} Pass
+
+[Event "Entrainement Reveils - Donne 62"]
+[Board "62"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:J54.KQJT.852.AK6 A863.872.Q3.QT98 Q2.9643.T97.7542 KT97.A5.AKJ64.J3"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (14 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 14 HCP (14 HL), 3-4-3-3.} Pass Pass {Moins de 5-6 H. Ici 2H (2 HL), 2-4-3-4. | Fewer than 5-6 HCP. Here 2 HCP (2 HL), 2-4-3-4.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 16H (17 HL), 4-2-5-2. | Balancing double: opening values (14+ HL). Here 16 HCP (17 HL), 4-2-5-2.}
+Pass 2S {Réponse à saut : majeure 4e (5e sur 1♠), 8-10 H. Ici 8H (8 HL), 4-3-2-4. | Jump answer: four-card major (five-card over 1♠), 8-10 HCP. Here 8 HCP (8 HL), 4-3-2-4.} Pass 4S {Manche : fitté, 15+ H. Ici 16H (17 HL), 4-2-5-2. | Game: fit, 15+ HCP. Here 16 HCP (17 HL), 4-2-5-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 4-3-2-4. | Final contract reached (default). Here 8 HCP (8 HL), 4-3-2-4.} Pass
+
+[Event "Entrainement Reveils - Donne 63"]
+[Board "63"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:QJ.Q96.A982.QJT3 A875.KJ72.Q53.92 KT9432.T8.74.654 6.A543.KJT6.AK87"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (11 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 12 HCP (11 HL), 2-3-4-4.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 6-2-2-3. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 6-2-2-3.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 15H (15 HL), 1-4-4-4. | Balancing double: opening values (14+ HL). Here 15 HCP (15 HL), 1-4-4-4.}
+Pass 2D {Cue-bid : 8-10 H et les deux majeures 4e. Ici 10H (10 HL), 4-4-3-2. | Cue-bid: 8-10 HCP and both four-card majors. Here 10 HCP (10 HL), 4-4-3-2.} Pass 2H {Majeure 4e (la moins chère). Ici 15H (15 HL), 1-4-4-4. | 4-card major (cheapest first). Here 15 HCP (15 HL), 1-4-4-4.}
+Pass 3H {Fit 4-4 avec 8-10 H : invitation. Ici 10H (10 HL), 4-4-3-2. | 4-4 fit with 8-10 HCP: invitation. Here 10 HCP (10 HL), 4-4-3-2.} Pass 4H {Accepte l'invitation. Ici 15H (15 HL), 1-4-4-4. | Accepts the invitation. Here 15 HCP (15 HL), 1-4-4-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 4-4-3-2. | Final contract reached (default). Here 10 HCP (10 HL), 4-4-3-2.} Pass
+
+[Event "Entrainement Reveils - Donne 64"]
+[Board "64"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:KJT972.A83.KT.Q4 A854.JT6.AQ5.T95 3.Q754.87642.J83 Q6.K92.J93.AK762"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (15 HL), 6-3-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (15 HL), 6-3-2-2.} Pass Pass {Main nulle. Ici 3H (3 HL), 1-4-5-3. | Nothing. Here 3 HCP (3 HL), 1-4-5-3.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 13H (14 HL), 2-3-3-5. | Balancing double: opening values (14+ HL). Here 13 HCP (14 HL), 2-3-3-5.}
+Pass 2NT {2SA : 11-12 H, un arrêt et demi dans leur couleur. Ici 11H (11 HL), 4-3-3-3. | 2NT: 11-12 HCP, one and a half stoppers in their suit. Here 11 HCP (11 HL), 4-3-3-3.} Pass 3NT {Accepte l'invitation. Ici 13H (14 HL), 2-3-3-5. | Accepts the invitation. Here 13 HCP (14 HL), 2-3-3-5.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-3-3-3. | Final contract reached (default). Here 11 HCP (11 HL), 4-3-3-3.} Pass
+
+[Event "Entrainement Reveils - Donne 65"]
+[Board "65"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:Q7.AQ973.T9853.3 AK98532.K4.K4.AJ 6.J62.AQJ76.KT92 JT4.T85.2.Q87654"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "2H"]
+[Result ""]
+[Auction "N"]
+Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 18H (20 HL), 7-2-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 18 HCP (20 HL), 7-2-2-2.} Pass Pass {Main nulle. Ici 3H (3 HL), 3-3-1-6. | Nothing. Here 3 HCP (3 HL), 3-3-1-6.}
+2H {Réveil au palier de 2 : 5 cartes, 8-13 HL. Ici 8H (9 HL), 2-5-5-1. | Two-level balancing overcall: 5 cards, 8-13 HL. Here 8 HCP (9 HL), 2-5-5-1.} Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 66"]
+[Board "66"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:976.84.J853.JT53 T543.AQJ5.Q972.2 AK2.KT92.AKT.Q97 QJ8.763.64.AK864"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "1NT"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 19H (19 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 19 HCP (19 HL), 3-4-3-3.} Pass
+Pass {Moins de 5-6 H. Ici 2H (2 HL), 3-2-4-4. | Fewer than 5-6 HCP. Here 2 HCP (2 HL), 3-2-4-4.} X {Contre de réveil : 8+ H, court dans leur couleur. Ici 9H (9 HL), 4-4-4-1. | Balancing double: 8+ HCP, short in their suit. Here 9 HCP (9 HL), 4-4-4-1.} Pass 1NT {1SA : 8-10 H, régulier. Ici 10H (11 HL), 3-3-2-5. | 1NT: 8-10 HCP, balanced. Here 10 HCP (11 HL), 3-3-2-5.}
+Pass Pass {Minimum : passe. Ici 9H (9 HL), 4-4-4-1. | Minimum: pass. Here 9 HCP (9 HL), 4-4-4-1.} Pass
+
+[Event "Entrainement Reveils - Donne 67"]
+[Board "67"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:T2.Q53.AQJ.AKQ87 KQ73.T974.32.J63 J86.82.K98765.T5 A954.AKJ6.T4.942"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "1NT"]
+[Result ""]
+[Auction "S"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 18H (19 HL), 2-3-3-5. | Longest minor (3-3: 1♣). Here 18 HCP (19 HL), 2-3-3-5.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 3-2-6-2. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 3-2-6-2.} 1NT {Réveil à 1SA : 9-13 HL, arrêt ou trois cartes. Ici 12H (12 HL), 4-4-2-3. | Balancing 1NT: 9-13 HL, stopper or three cards. Here 12 HCP (12 HL), 4-4-2-3.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 68"]
+[Board "68"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:J.KQJ54.K72.KQT8 K8.T872.AT94.A52 T9754.3.Q83.9643 AQ632.A96.J65.J7"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "1S"]
+[Result ""]
+[Auction "W"]
+1H {5+ cœurs, 12+ H. Ici 15H (15 HL), 1-5-3-4. | 5+ hearts, 12+ HCP. Here 15 HCP (15 HL), 1-5-3-4.} Pass Pass {Main nulle. Ici 2H (2 HL), 5-1-3-4. | Nothing. Here 2 HCP (2 HL), 5-1-3-4.} 1S {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 12H (13 HL), 5-3-3-2. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 12 HCP (13 HL), 5-3-3-2.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 69"]
+[Board "69"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:QJ2.K842.KT5.A86 T54.J965.Q72.942 876.T.9863.KJ753 AK93.AQ73.AJ4.QT"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3H"]
+[Result ""]
+[Auction "N"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 3-4-3-3. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 3-4-3-3.} Pass Pass {Moins de 5-6 H. Ici 4H (5 HL), 3-1-4-5. | Fewer than 5-6 HCP. Here 4 HCP (5 HL), 3-1-4-5.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 20H (20 HL), 4-4-3-2. | Balancing double: opening values (14+ HL). Here 20 HCP (20 HL), 4-4-3-2.}
+Pass 1H {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 3H (3 HL), 3-4-3-3. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 3 HCP (3 HL), 3-4-3-3.} Pass 3H {Soutien à saut : 17+ H, 4 atouts. Ici 20H (20 HL), 4-4-3-2. | Jump raise: 17+ HCP, 4-card support. Here 20 HCP (20 HL), 4-4-3-2.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 70"]
+[Board "70"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:Q.AK64.QJ.QJT532 K853.QJ8.A984.94 J92.T953.7653.87 AT764.72.KT2.AK6"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2S"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 15H (15 HL), 1-4-2-6. | Longest minor (3-3: 1♣). Here 15 HCP (15 HL), 1-4-2-6.} Pass Pass {Moins de 5-6 H. Ici 1H (1 HL), 3-4-4-2. | Fewer than 5-6 HCP. Here 1 HCP (1 HL), 3-4-4-2.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 14H (14 HL), 5-2-3-3. | Balancing double: opening values (14+ HL). Here 14 HCP (14 HL), 5-2-3-3.}
+Pass 2S {Réponse à saut : majeure 4e (5e sur 1♠), 8-10 H. Ici 10H (10 HL), 4-3-4-2. | Jump answer: four-card major (five-card over 1♠), 8-10 HCP. Here 10 HCP (10 HL), 4-3-4-2.} Pass Pass {Minimum : passe. Ici 14H (14 HL), 5-2-3-3. | Minimum: pass. Here 14 HCP (14 HL), 5-2-3-3.}
+Pass
+
+[Event "Entrainement Reveils - Donne 71"]
+[Board "71"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:J7.AQ8.QJT54.Q95 K65.T965.A63.K82 Q9842.J2.87.7643 AT3.K743.K92.AJT"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (13 HL), 2-3-5-3. | Longest minor (4-4: 1♦). Here 12 HCP (13 HL), 2-3-5-3.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 5-2-2-4. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 5-2-2-4.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 15H (15 HL), 3-4-3-3. | Balancing double: opening values (14+ HL). Here 15 HCP (15 HL), 3-4-3-3.}
+Pass 2H {Réponse à saut : majeure 4e (5e sur 1♠), 8-10 H. Ici 10H (10 HL), 3-4-3-3. | Jump answer: four-card major (five-card over 1♠), 8-10 HCP. Here 10 HCP (10 HL), 3-4-3-3.} Pass 4H {Manche : fitté, 15+ H. Ici 15H (15 HL), 3-4-3-3. | Game: fit, 15+ HCP. Here 15 HCP (15 HL), 3-4-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 3-4-3-3. | Final contract reached (default). Here 10 HCP (10 HL), 3-4-3-3.} Pass
+
+[Event "Entrainement Reveils - Donne 72"]
+[Board "72"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:Q.K985.AKQ942.A4 72.AQT4.T65.QT98 AT854.32.73.7653 KJ963.J76.J8.KJ2"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "1S"]
+[Result ""]
+[Auction "W"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (19 HL), 1-4-6-2. | Longest minor (4-4: 1♦). Here 18 HCP (19 HL), 1-4-6-2.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 5-2-2-4. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 5-2-2-4.} 1S {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 10H (11 HL), 5-3-2-3. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 10 HCP (11 HL), 5-3-2-3.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 73"]
+[Board "73"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:Q98.AKQJ52.972.7 K532.96.T83.KQJ2 764.74.K54.T6543 AJT.T83.AQJ6.A98"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2S"]
+[Result ""]
+[Auction "N"]
+1H {5+ cœurs, 12+ H. Ici 12H (14 HL), 3-6-3-1. | 5+ hearts, 12+ HCP. Here 12 HCP (14 HL), 3-6-3-1.} Pass Pass {Main nulle. Ici 3H (3 HL), 3-2-3-5. | Nothing. Here 3 HCP (3 HL), 3-2-3-5.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 16H (16 HL), 3-3-4-3. | Balancing double: opening values (14+ HL). Here 16 HCP (16 HL), 3-3-4-3.}
+Pass 2S {Réponse à saut : majeure 4e (5e sur 1♠), 8-10 H. Ici 9H (9 HL), 4-2-3-4. | Jump answer: four-card major (five-card over 1♠), 8-10 HCP. Here 9 HCP (9 HL), 4-2-3-4.} Pass Pass {Minimum : passe. Ici 16H (16 HL), 3-3-4-3. | Minimum: pass. Here 16 HCP (16 HL), 3-3-4-3.}
+Pass
+
+[Event "Entrainement Reveils - Donne 74"]
+[Board "74"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:QJ82.AQ54.KJ72.8 654.K76.A5.QT976 T97.JT8.Q963.432 AK3.932.T84.AKJ5"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 4-4-4-1. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 4-4-4-1.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 3-3-4-3. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 3-3-4-3.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 15H (15 HL), 3-3-3-4. | Balancing double: opening values (14+ HL). Here 15 HCP (15 HL), 3-3-3-4.}
+Pass 1NT {1SA : 8-10 H, régulier. Ici 9H (9 HL), 3-3-2-5. | 1NT: 8-10 HCP, balanced. Here 9 HCP (9 HL), 3-3-2-5.} Pass 2NT {Invitation : 15-16 H. Ici 15H (15 HL), 3-3-3-4. | Invitation: 15-16 HCP. Here 15 HCP (15 HL), 3-3-3-4.}
+Pass 3NT {Maximum : 3SA. Ici 9H (9 HL), 3-3-2-5. | Maximum: 3NT. Here 9 HCP (9 HL), 3-3-2-5.} Pass Pass {Contrat final atteint (défaut). Ici 15H (15 HL), 3-3-3-4. | Final contract reached (default). Here 15 HCP (15 HL), 3-3-3-4.}
+Pass
+
+[Event "Entrainement Reveils - Donne 75"]
+[Board "75"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:T9543.A8.8763.72 AQ876.J962.J95.T KJ2.QT75.QT.A865 .K43.AK42.KQJ943"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "3NT"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 3-4-2-4. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 3-4-2-4.} Pass
+Pass {Moins de 5-6 H. Ici 4H (4 HL), 5-2-4-2. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 5-2-4-2.} 1S {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 8H (9 HL), 5-4-3-1. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 8 HCP (9 HL), 5-4-3-1.} Pass 3NT {Arrêt : manche à SA. Ici 16H (18 HL), 0-3-4-6. | Stopper: game in NT. Here 16 HCP (18 HL), 0-3-4-6.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (9 HL), 5-4-3-1. | Final contract reached (default). Here 8 HCP (9 HL), 5-4-3-1.} Pass
+
+[Event "Entrainement Reveils - Donne 76"]
+[Board "76"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:T832.5.Q8765.876 94.QJ84.J932.AT5 AQJ76.KT932.A.Q2 K5.A76.KT4.KJ943"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result ""]
+[Auction "W"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 16H (16 HL), 5-5-1-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 16 HCP (16 HL), 5-5-1-2.} Pass
+Pass {Main nulle. Ici 2H (2 HL), 4-1-5-3. | Nothing. Here 2 HCP (2 HL), 4-1-5-3.} X {Contre de réveil : 8+ H, court dans leur couleur. Ici 8H (8 HL), 2-4-4-3. | Balancing double: 8+ HCP, short in their suit. Here 8 HCP (8 HL), 2-4-4-3.} Pass 2S {Cue-bid : 11+ H, forcing (majeure seulement 4e, pas d'arrêt, ou espoir de chelem). Ici 14H (15 HL), 2-3-3-5. | Cue-bid: 11+ HCP, forcing (only a four-card major, no stopper, or slam hopes). Here 14 HCP (15 HL), 2-3-3-5.}
+Pass 3H {Majeure 4e (la moins chère). Ici 8H (8 HL), 2-4-4-3. | 4-card major (cheapest first). Here 8 HCP (8 HL), 2-4-4-3.} Pass 3NT {Manche à SA. Ici 14H (15 HL), 2-3-3-5. | Game in notrump. Here 14 HCP (15 HL), 2-3-3-5.}
+Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 2-4-4-3. | Final contract reached (default). Here 8 HCP (8 HL), 2-4-4-3.} Pass
+
+[Event "Entrainement Reveils - Donne 77"]
+[Board "77"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:A2.742.AQJT9.J62 Q4.A983.865.AK93 JT98.J6.2.QT8754 K7653.KQT5.K743."]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "1S"]
+[Result ""]
+[Auction "N"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (13 HL), 2-3-5-3. | Longest minor (4-4: 1♦). Here 12 HCP (13 HL), 2-3-5-3.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 4-2-1-6. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 4-2-1-6.} 1S {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 11H (11 HL), 5-4-4-0. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 11 HCP (11 HL), 5-4-4-0.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 78"]
+[Board "78"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal "E:A752.A4.JT.AJT63 .K95.97654.KQ985 T63.T873.K832.72 KQJ984.QJ62.AQ.4"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2D"]
+[Result ""]
+[Auction "E"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 4-2-2-5. | Longest minor (3-3: 1♣). Here 14 HCP (15 HL), 4-2-2-5.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 3-4-4-2. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 3-4-4-2.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 15H (16 HL), 6-4-2-1. | Balancing double: opening values (14+ HL). Here 15 HCP (16 HL), 6-4-2-1.}
+Pass 2D {Réponse à saut : mineure 5e, 8-10 H. Ici 8H (9 HL), 0-3-5-5. | Jump answer: five-card minor, 8-10 HCP. Here 8 HCP (9 HL), 0-3-5-5.} Pass Pass {Minimum : passe. Ici 15H (16 HL), 6-4-2-1. | Minimum: pass. Here 15 HCP (16 HL), 6-4-2-1.}
+Pass
+
+[Event "Entrainement Reveils - Donne 79"]
+[Board "79"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "S:AJ8.T86.AKJ5.876 653.AJ4.8643.AKQ T974.Q7532.T2.T2 KQ2.K9.Q97.J9543"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2NT"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 3-3-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 3-3-4-3.} Pass Pass {Moins de 5-6 H. Ici 2H (2 HL), 4-5-2-2. | Fewer than 5-6 HCP. Here 2 HCP (2 HL), 4-5-2-2.} 1NT {Réveil à 1SA : 9-13 HL, arrêt ou trois cartes. Ici 11H (11 HL), 3-2-3-5. | Balancing 1NT: 9-13 HL, stopper or three cards. Here 11 HCP (11 HL), 3-2-3-5.}
+Pass 2NT {Proposition de manche. Ici 14H (14 HL), 3-3-4-3. | Game invitation. Here 14 HCP (14 HL), 3-3-4-3.} Pass Pass {Minimum : passe. Ici 11H (11 HL), 3-2-3-5. | Minimum: pass. Here 11 HCP (11 HL), 3-2-3-5.}
+Pass
+
+[Event "Entrainement Reveils - Donne 80"]
+[Board "80"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "W:Q754.AKQ.Q.KJ853 8632.83.AK943.76 K9.97654.87652.9 AJT.JT2.JT.AQT42"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "1S"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 17H (17 HL), 4-3-1-5. | Longest minor (3-3: 1♣). Here 17 HCP (17 HL), 4-3-1-5.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 2-5-5-1. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 2-5-5-1.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 13H (14 HL), 3-3-2-5. | Balancing double: opening values (14+ HL). Here 13 HCP (14 HL), 3-3-2-5.}
+Pass 1S {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 7H (8 HL), 4-2-5-2. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 7 HCP (8 HL), 4-2-5-2.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 81"]
+[Board "81"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:42.973.73.T98432 Q9.86542.KT8.AQ7 AK865.KQ.Q654.K6 JT73.AJT.AJ92.J5"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 17H (17 HL), 5-2-4-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 17 HCP (17 HL), 5-2-4-2.} Pass
+Pass {Main nulle. Ici 0H (0 HL), 2-3-2-6. | Nothing. Here 0 HCP (0 HL), 2-3-2-6.} X {Contre de réveil : 8+ H, court dans leur couleur. Ici 11H (11 HL), 2-5-3-3. | Balancing double: 8+ HCP, short in their suit. Here 11 HCP (11 HL), 2-5-3-3.} Pass 2S {Cue-bid : 11+ H, forcing (majeure seulement 4e, pas d'arrêt, ou espoir de chelem). Ici 12H (12 HL), 4-3-4-2. | Cue-bid: 11+ HCP, forcing (only a four-card major, no stopper, or slam hopes). Here 12 HCP (12 HL), 4-3-4-2.}
+Pass 3H {Majeure 4e (la moins chère). Ici 11H (11 HL), 2-5-3-3. | 4-card major (cheapest first). Here 11 HCP (11 HL), 2-5-3-3.} Pass 3NT {Manche à SA. Ici 12H (12 HL), 4-3-4-2. | Game in notrump. Here 12 HCP (12 HL), 4-3-4-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 2-5-3-3. | Final contract reached (default). Here 11 HCP (11 HL), 2-5-3-3.} Pass
+
+[Event "Entrainement Reveils - Donne 82"]
+[Board "82"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "E:KJ3.J8.AQT5.AKJT QT987.K95.3.8432 65.QT6432.J986.6 A42.A7.K742.Q975"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "1NT"]
+[Result ""]
+[Auction "E"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 19H (19 HL), 3-2-4-4. | Longest minor (4-4: 1♦). Here 19 HCP (19 HL), 3-2-4-4.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 2-6-4-1. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 2-6-4-1.} 1NT {Réveil à 1SA : 9-13 HL, arrêt ou trois cartes. Ici 13H (13 HL), 3-2-4-4. | Balancing 1NT: 9-13 HL, stopper or three cards. Here 13 HCP (13 HL), 3-2-4-4.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 83"]
+[Board "83"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "S:KQ74.AT82.K97.Q7 T965.J654.J3.A82 J82.Q97.Q86.T964 A3.K3.AT542.KJ53"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "1S"]
+[Result ""]
+[Auction "S"]
+1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 4-4-3-2. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 4-4-3-2.} Pass Pass {Moins de 5-6 H. Ici 5H (5 HL), 3-3-3-4. | Fewer than 5-6 HCP. Here 5 HCP (5 HL), 3-3-3-4.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 15H (15 HL), 2-2-5-4. | Balancing double: opening values (14+ HL). Here 15 HCP (15 HL), 2-2-5-4.}
+Pass 1S {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 6H (6 HL), 4-4-2-3. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 6 HCP (6 HL), 4-4-2-3.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 84"]
+[Board "84"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "W:J876.AK96.AQ.T53 K94.42.872.QJ642 Q32.873.T9653.87 AT5.QJT5.KJ4.AK9"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2NT"]
+[Result ""]
+[Auction "W"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (13 HL), 4-4-2-3. | Longest minor (3-3: 1♣). Here 14 HCP (13 HL), 4-4-2-3.} Pass Pass {Moins de 5-6 H. Ici 2H (2 HL), 3-3-5-2. | Fewer than 5-6 HCP. Here 2 HCP (2 HL), 3-3-5-2.} 2NT {Réveil à 2SA : 17-19 HL, régulier, arrêt. Ici 18H (18 HL), 3-4-3-3. | Balancing 2NT: 17-19 HL, balanced, stopper. Here 18 HCP (18 HL), 3-4-3-3.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 85"]
+[Board "85"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:62.JT543.T86.Q62 J7.K762.Q2.A8743 KQT983.Q98.A5.K5 A54.A.KJ9743.JT9"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2C"]
+[Result ""]
+[Auction "N"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (16 HL), 6-3-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (16 HL), 6-3-2-2.} Pass
+Pass {Main nulle. Ici 3H (3 HL), 2-5-3-3. | Nothing. Here 3 HCP (3 HL), 2-5-3-3.} 2C {Réveil au palier de 2 : 5 cartes, 8-13 HL. Ici 10H (10 HL), 2-4-2-5. | Two-level balancing overcall: 5 cards, 8-13 HL. Here 10 HCP (10 HL), 2-4-2-5.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 86"]
+[Board "86"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "E:Q85.KJT2.54.Q962 J6.A84.K976.AJ54 AK32.Q75.AQJT8.8 T974.963.32.KT73"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3NT"]
+[Result ""]
+[Auction "E"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 2-3-4-4.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 4-3-2-4. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 4-3-2-4.}
+X {Contre de réveil : 8+ H, court dans leur couleur. Ici 8H (8 HL), 3-4-2-4. | Balancing double: 8+ HCP, short in their suit. Here 8 HCP (8 HL), 3-4-2-4.} Pass 2D {Cue-bid : 11+ H, forcing (majeure seulement 4e, pas d'arrêt, ou espoir de chelem). Ici 16H (17 HL), 4-3-5-1. | Cue-bid: 11+ HCP, forcing (only a four-card major, no stopper, or slam hopes). Here 16 HCP (17 HL), 4-3-5-1.} Pass
+2H {Majeure 4e (la moins chère). Ici 8H (8 HL), 3-4-2-4. | 4-card major (cheapest first). Here 8 HCP (8 HL), 3-4-2-4.} Pass 3NT {Manche à SA. Ici 16H (17 HL), 4-3-5-1. | Game in notrump. Here 16 HCP (17 HL), 4-3-5-1.} Pass
+Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 3-4-2-4. | Final contract reached (default). Here 8 HCP (8 HL), 3-4-2-4.} Pass
+
+[Event "Entrainement Reveils - Donne 87"]
+[Board "87"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "S:32.T63.KT764.T94 KT7.AJ9854.83.Q3 AJ865.K.A92.AK65 Q94.Q72.QJ5.J872"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "2H"]
+[Result ""]
+[Auction "S"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 19H (19 HL), 5-1-3-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 19 HCP (19 HL), 5-1-3-4.} Pass
+Pass {Main nulle. Ici 3H (3 HL), 2-3-5-3. | Nothing. Here 3 HCP (3 HL), 2-3-5-3.} 2H {Réveil au palier de 2 : 5 cartes, 8-13 HL. Ici 10H (12 HL), 3-6-2-2. | Two-level balancing overcall: 5 cards, 8-13 HL. Here 10 HCP (12 HL), 3-6-2-2.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 88"]
+[Board "88"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "None"]
+[Deal "W:.AKJT2.KQJ73.K65 A9875.95.A964.QT T432.Q863.T82.32 KQJ6.74.5.AJ9874"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "2C"]
+[Result ""]
+[Auction "W"]
+1H {5+ cœurs, 12+ H. Ici 17H (19 HL), 0-5-5-3. | 5+ hearts, 12+ HCP. Here 17 HCP (19 HL), 0-5-5-3.} Pass Pass {Main nulle. Ici 2H (2 HL), 4-4-3-2. | Nothing. Here 2 HCP (2 HL), 4-4-3-2.} 2C {Réveil au palier de 2 : 5 cartes, 8-13 HL. Ici 11H (13 HL), 4-2-1-6. | Two-level balancing overcall: 5 cards, 8-13 HL. Here 11 HCP (13 HL), 4-2-1-6.}
+Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 89"]
+[Board "89"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:KT862.Q75.J65.Q9 Q54.AK64.AKQ3.32 93.JT8.T987.AKJ7 AJ7.932.42.T8654"]
+[Scoring "MP"]
+[Declarer "N"]
+[Contract "1S"]
+[Result ""]
+[Auction "N"]
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (18 HL), 3-4-4-2. | Longest minor (4-4: 1♦). Here 18 HCP (18 HL), 3-4-4-2.} Pass Pass {Moins de 5-6 H. Ici 5H (5 HL), 3-3-2-5. | Fewer than 5-6 HCP. Here 5 HCP (5 HL), 3-3-2-5.}
+1S {Réveil : 5 cartes (dont 3 H) ou 6 cartes (dont 2 H), 8-13 HL. Ici 8H (8 HL), 5-3-3-2. | Balancing overcall: 5 cards (3 HCP in the suit) or 6 cards (2 HCP), 8-13 HL. Here 8 HCP (8 HL), 5-3-3-2.} Pass Pass Pass
+
+[Event "Entrainement Reveils - Donne 90"]
+[Board "90"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "E:6.T542.QJ87.8653 J874.KJ9.K9.Q972 KQT952.A87.43.AK A3.Q63.AT652.JT4"]
+[Scoring "MP"]
+[Declarer "S"]
+[Contract "1NT"]
+[Result ""]
+[Auction "E"]
+Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 16H (17 HL), 6-3-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 16 HCP (17 HL), 6-3-2-2.} Pass
+Pass {Main nulle. Ici 3H (3 HL), 1-4-4-4. | Nothing. Here 3 HCP (3 HL), 1-4-4-4.} 1NT {Réveil à 1SA : 9-13 HL, arrêt ou trois cartes. Ici 10H (10 HL), 4-3-2-4. | Balancing 1NT: 9-13 HL, stopper or three cards. Here 10 HCP (10 HL), 4-3-2-4.} Pass Pass
+Pass
+
+[Event "Entrainement Reveils - Donne 91"]
+[Board "91"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal "S:K75.AK52.53.A543 84.J76.874.KQ862 JT932.T8.JT6.JT9 AQ6.Q943.AKQ92.7"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "4H"]
+[Result ""]
+[Auction "S"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (14 HL), 3-4-2-4. | Longest minor (3-3: 1♣). Here 14 HCP (14 HL), 3-4-2-4.} Pass Pass {Moins de 5-6 H. Ici 3H (3 HL), 5-2-3-3. | Fewer than 5-6 HCP. Here 3 HCP (3 HL), 5-2-3-3.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 17H (18 HL), 3-4-5-1. | Balancing double: opening values (14+ HL). Here 17 HCP (18 HL), 3-4-5-1.}
+Pass 1H {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 6H (7 HL), 2-3-3-5. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 6 HCP (7 HL), 2-3-3-5.} Pass 3H {Soutien à saut : 17+ H, 4 atouts. Ici 17H (18 HL), 3-4-5-1. | Jump raise: 17+ HCP, 4-card support. Here 17 HCP (18 HL), 3-4-5-1.}
+Pass 4H {Accepte l'invitation. Ici 6H (7 HL), 2-3-3-5. | Accepts the invitation. Here 6 HCP (7 HL), 2-3-3-5.} Pass Pass {Contrat final atteint (défaut). Ici 17H (18 HL), 3-4-5-1. | Final contract reached (default). Here 17 HCP (18 HL), 3-4-5-1.}
+Pass
+
+[Event "Entrainement Reveils - Donne 92"]
+[Board "92"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "W:A852.82.84.QJ984 JT3.9753.75.KT65 Q6.Q.AQJT963.732 K974.AKJT64.K2.A"]
+[Scoring "MP"]
+[Declarer "E"]
+[Contract "2D"]
+[Result ""]
+[Auction "W"]
+Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 18H (19 HL), 4-6-2-1. | 5+ hearts, 12+ HCP. Here 18 HCP (19 HL), 4-6-2-1.}
+Pass Pass {Main nulle. Ici 4H (4 HL), 3-4-2-4. | Nothing. Here 4 HCP (4 HL), 3-4-2-4.} 2D {Réveil au palier de 2 : 5 cartes, 8-13 HL. Ici 11H (13 HL), 2-1-7-3. | Two-level balancing overcall: 5 cards, 8-13 HL. Here 11 HCP (13 HL), 2-1-7-3.} Pass
+Pass Pass
+
+[Event "Entrainement Reveils - Donne 93"]
+[Board "93"]
+[West "-"]
+[North "-"]
+[East "-"]
+[South "-"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:K72.8.AK97.KJ987 T964.AJ532.QJ86. A85.94.T53.T6543 QJ3.KQT76.42.AQ2"]
+[Scoring "MP"]
+[Declarer "W"]
+[Contract "3H"]
+[Result ""]
+[Auction "N"]
+1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 3-1-4-5. | Longest minor (3-3: 1♣). Here 14 HCP (15 HL), 3-1-4-5.} Pass Pass {Moins de 5-6 H. Ici 4H (4 HL), 3-2-3-5. | Fewer than 5-6 HCP. Here 4 HCP (4 HL), 3-2-3-5.} X {Contre de réveil : la valeur d'une ouverture (14+ HL). Ici 14H (15 HL), 3-5-2-3. | Balancing double: opening values (14+ HL). Here 14 HCP (15 HL), 3-5-2-3.}
+Pass 2C {Cue-bid : 8-10 H et les deux majeures 4e. Ici 8H (9 HL), 4-5-4-0. | Cue-bid: 8-10 HCP and both four-card majors. Here 8 HCP (9 HL), 4-5-4-0.} Pass 2H {Majeure 4e (la moins chère). Ici 14H (15 HL), 3-5-2-3. | 4-card major (cheapest first). Here 14 HCP (15 HL), 3-5-2-3.}
+Pass 3H {Fit 4-4 avec 8-10 H : invitation. Ici 8H (9 HL), 4-5-4-0. | 4-4 fit with 8-10 HCP: invitation. Here 8 HCP (9 HL), 4-5-4-0.} Pass Pass
+Pass

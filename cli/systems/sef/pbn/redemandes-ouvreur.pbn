@@ -3540,12 +3540,13 @@ Pass {Contrat final atteint (defaut). Ici 12H (13 HL), 2-4-5-2. | Final contract
 [Deal "S:AT876.AQ43.6.AK6 43.T97.KT8743.87 KJ9.KJ865.J.JT53 Q52.2.AQ952.Q942"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "6H"]
 [Result ""]
 [Auction "S"]
 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 17H (17 HL), 5-4-1-3. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 17 HCP (17 HL), 5-4-1-3.} Pass 2H {5+ cœurs, 10+ points (HL), forcing. Ici 10H (10 HL), 3-5-1-4. | 5+ hearts, 10+ points (HL), forcing. Here 10 HCP (10 HL), 3-5-1-4.} Pass
 3H {Fit ♥. Ici 17H (17 HL), 5-4-1-3. | ♥ fit. Here 17 HCP (17 HL), 5-4-1-3.} Pass 4H {Manche a ♥. Ici 10H (10 HL), 3-5-1-4. | Game in ♥. Here 10 HCP (10 HL), 3-5-1-4.} Pass
-Pass {Contrat final atteint (defaut). Ici 17H (17 HL), 5-4-1-3. | Final contract reached (default). Here 17 HCP (17 HL), 5-4-1-3.} Pass
+4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 17H (17 HL), 5-4-1-3. | Extras opposite the fast arrival: Blackwood. Here 17 HCP (17 HL), 5-4-1-3.} Pass 5D {4 ou 1 clé. Ici 10H (10 HL), 3-5-1-4. | 4 or 1 keycard. Here 10 HCP (10 HL), 3-5-1-4.} Pass
+6H {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 17H (17 HL), 5-4-1-3. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 17 HCP (17 HL), 5-4-1-3.} Pass Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 3-5-1-4. | Final contract reached (default). Here 10 HCP (10 HL), 3-5-1-4.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 201"]
 [Board "201"]
@@ -5941,12 +5942,12 @@ Pass {Contrat final atteint (defaut). Ici 12H (12 HL), 4-5-3-1. | Final contract
 [Deal "N:K3.AKQJ5.KQ2.KQ5 T9742.972.9863.6 A.T6.AJ74.AJ8742 QJ865.843.T5.T93"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "3NT"]
+[Contract "6NT"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 1-2-4-6. | Longest minor (3-3: 1♣). Here 14 HCP (15 HL), 1-2-4-6.} Pass 1H {4+ coeurs, 5+ H. Ici 23H (24 HL), 2-5-3-3. | 4+ hearts, 5+ HCP. Here 23 HCP (24 HL), 2-5-3-3.} Pass
-3C {6 cartes, 15-17 HL. Ici 14H (15 HL), 1-2-4-6. | 6 cards, 15-17 HL. Here 14 HCP (15 HL), 1-2-4-6.} Pass 3NT {Manche a SA : 9+ HL, et 2 cartes dans la couleur de l'ouvreur ou 11+ HL. Ici 23H (24 HL), 2-5-3-3. | Game in NT: 9+ HL, and 2 cards in opener's suit or 11+ HL. Here 23 HCP (24 HL), 2-5-3-3.} Pass
-Pass Pass
+3C {6 cartes, 15-17 HL. Ici 14H (15 HL), 1-2-4-6. | 6 cards, 15-17 HL. Here 14 HCP (15 HL), 1-2-4-6.} Pass 6NT {16+ H face au saut de l'ouvreur : petit chelem à SA. Ici 23H (24 HL), 2-5-3-3. | 16+ HCP opposite opener's jump rebid: small slam in notrump. Here 23 HCP (24 HL), 2-5-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 1-2-4-6. | Final contract reached (default). Here 14 HCP (15 HL), 1-2-4-6.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 337"]
 [Board "337"]
@@ -7992,12 +7993,13 @@ Pass {Contrat final atteint (defaut). Ici 13H (15 HL), 3-2-2-6. | Final contract
 [Deal "S:KQ754.AT97.AJ.A3 AT83.83.KT73.T54 6.KQJ6542.982.K7 J92..Q654.QJ9862"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "6H"]
 [Result ""]
 [Auction "S"]
 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 18H (18 HL), 5-4-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 18 HCP (18 HL), 5-4-2-2.} Pass 2H {5+ cœurs, 10+ points (HL), forcing. Ici 9H (12 HL), 1-7-3-2. | 5+ hearts, 10+ points (HL), forcing. Here 9 HCP (12 HL), 1-7-3-2.} Pass
 3H {Fit ♥. Ici 18H (18 HL), 5-4-2-2. | ♥ fit. Here 18 HCP (18 HL), 5-4-2-2.} Pass 4H {Manche a ♥. Ici 9H (12 HL), 1-7-3-2. | Game in ♥. Here 9 HCP (12 HL), 1-7-3-2.} Pass
-Pass {Contrat final atteint (defaut). Ici 18H (18 HL), 5-4-2-2. | Final contract reached (default). Here 18 HCP (18 HL), 5-4-2-2.} Pass
+4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 18H (18 HL), 5-4-2-2. | Extras opposite the fast arrival: Blackwood. Here 18 HCP (18 HL), 5-4-2-2.} Pass 5D {4 ou 1 clé. Ici 9H (12 HL), 1-7-3-2. | 4 or 1 keycard. Here 9 HCP (12 HL), 1-7-3-2.} Pass
+6H {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 18H (18 HL), 5-4-2-2. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 18 HCP (18 HL), 5-4-2-2.} Pass Pass {Contrat final atteint (défaut). Ici 9H (12 HL), 1-7-3-2. | Final contract reached (default). Here 9 HCP (12 HL), 1-7-3-2.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 453"]
 [Board "453"]
@@ -10696,14 +10698,12 @@ Pass Pass {Contrat final atteint (défaut). Ici 5H (5 HL), 3-5-2-3. | Final cont
 [Deal "S:AT.K63.542.KJT63 Q9754.T54.JT6.95 K3.AQJ87.AQ73.Q2 J862.92.K98.A874"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "6H"]
+[Contract "4H"]
 [Result ""]
 [Auction "S"]
 Pass Pass 1H {5+ cœurs, 12+ H. Ici 18H (19 HL), 2-5-4-2. | 5+ hearts, 12+ HCP. Here 18 HCP (19 HL), 2-5-4-2.} Pass
 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (12 HL), 2-3-3-5. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (12 HL), 2-3-3-5.} Pass 3C {16+ HLD. Ici 18H (19 HL), 2-5-4-2. | 16+ HLD. Here 18 HCP (19 HL), 2-5-4-2.} Pass
-4H {Vraie ouverture en face : manche. Ici 11H (12 HL), 2-3-3-5. | Real opening opposite: game. Here 11 HCP (12 HL), 2-3-3-5.} Pass 4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 18H (19 HL), 2-5-4-2. | Extras opposite the fast arrival: Blackwood. Here 18 HCP (19 HL), 2-5-4-2.} Pass
-5H {2 clés sans la Dame d'atout. Ici 11H (12 HL), 2-3-3-5. | 2 keycards without the trump queen. Here 11 HCP (12 HL), 2-3-3-5.} Pass 6H {Réponse 2 clés sans la Dame : au plus une clé manque, petit chelem. Ici 18H (19 HL), 2-5-4-2. | Answer 2 keycards without the queen: at most one keycard missing, small slam. Here 18 HCP (19 HL), 2-5-4-2.} Pass
-Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 2-3-3-5. | Final contract reached (default). Here 11 HCP (12 HL), 2-3-3-5.} Pass
+4H {Vraie ouverture en face : manche. Ici 11H (12 HL), 2-3-3-5. | Real opening opposite: game. Here 11 HCP (12 HL), 2-3-3-5.} Pass Pass {Le partenaire, déjà passé, est limité : la manche suffit. Ici 18H (19 HL), 2-5-4-2. | Partner is a passed hand, so limited: game is enough. Here 18 HCP (19 HL), 2-5-4-2.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 604"]
 [Board "604"]
@@ -12887,14 +12887,13 @@ Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 4-3-2-4. | Final co
 [Deal "W:85.AQ6.K9753.T82 92.9.AJ86.KQJ765 JT7643.J542.4.93 AKQ.KT873.QT2.A4"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "6H"]
+[Contract "4H"]
 [Result ""]
 [Auction "W"]
 Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 18H (18 HL), 3-5-3-2. | 5+ hearts, 12+ HCP. Here 18 HCP (18 HL), 3-5-3-2.}
 Pass 2C {4+ cartes, 11+ HL. Ici 11H (13 HL), 2-1-4-6. | 4+ cards, 11+ HL. Here 11 HCP (13 HL), 2-1-4-6.} Pass 3NT {17-19 H régulier. Ici 18H (18 HL), 3-5-3-2. | 17-19 HCP balanced. Here 18 HCP (18 HL), 3-5-3-2.}
-Pass 4H {Vraie ouverture en face : manche. Ici 11H (13 HL), 2-1-4-6. | Real opening opposite: game. Here 11 HCP (13 HL), 2-1-4-6.} Pass 4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 18H (18 HL), 3-5-3-2. | Extras opposite the fast arrival: Blackwood. Here 18 HCP (18 HL), 3-5-3-2.}
-Pass 5D {4 ou 1 clé. Ici 11H (13 HL), 2-1-4-6. | 4 or 1 keycard. Here 11 HCP (13 HL), 2-1-4-6.} Pass 6H {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 18H (18 HL), 3-5-3-2. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 18 HCP (18 HL), 3-5-3-2.}
-Pass Pass {Contrat final atteint (défaut). Ici 11H (13 HL), 2-1-4-6. | Final contract reached (default). Here 11 HCP (13 HL), 2-1-4-6.} Pass
+Pass 4H {Vraie ouverture en face : manche. Ici 11H (13 HL), 2-1-4-6. | Real opening opposite: game. Here 11 HCP (13 HL), 2-1-4-6.} Pass Pass {Le partenaire, déjà passé, est limité : la manche suffit. Ici 18H (18 HL), 3-5-3-2. | Partner is a passed hand, so limited: game is enough. Here 18 HCP (18 HL), 3-5-3-2.}
+Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 725"]
 [Board "725"]
@@ -21229,14 +21228,12 @@ Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 3-4-2-4. | Final contrac
 [Deal "E:A2.J83.KT732.QT4 T98.42.A9864.653 KJ3.AKQ96.J.AJ98 Q7654.T75.Q5.K72"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "6H"]
+[Contract "4H"]
 [Result ""]
 [Auction "E"]
 Pass Pass 1H {5+ cœurs, 12+ H. Ici 19H (19 HL), 3-5-1-4. | 5+ hearts, 12+ HCP. Here 19 HCP (19 HL), 3-5-1-4.} Pass
 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 10H (10 HL), 2-3-5-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 10 HCP (10 HL), 2-3-5-3.} Pass 3C {16+ HLD. Ici 19H (19 HL), 3-5-1-4. | 16+ HLD. Here 19 HCP (19 HL), 3-5-1-4.} Pass
-4H {Vraie ouverture en face : manche. Ici 10H (10 HL), 2-3-5-3. | Real opening opposite: game. Here 10 HCP (10 HL), 2-3-5-3.} Pass 4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 19H (19 HL), 3-5-1-4. | Extras opposite the fast arrival: Blackwood. Here 19 HCP (19 HL), 3-5-1-4.} Pass
-5D {4 ou 1 clé. Ici 10H (10 HL), 2-3-5-3. | 4 or 1 keycard. Here 10 HCP (10 HL), 2-3-5-3.} Pass 6H {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 19H (19 HL), 3-5-1-4. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 19 HCP (19 HL), 3-5-1-4.} Pass
-Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 2-3-5-3. | Final contract reached (default). Here 10 HCP (10 HL), 2-3-5-3.} Pass
+4H {Vraie ouverture en face : manche. Ici 10H (10 HL), 2-3-5-3. | Real opening opposite: game. Here 10 HCP (10 HL), 2-3-5-3.} Pass Pass {Le partenaire, déjà passé, est limité : la manche suffit. Ici 19H (19 HL), 3-5-1-4. | Partner is a passed hand, so limited: game is enough. Here 19 HCP (19 HL), 3-5-1-4.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 1187"]
 [Board "1187"]

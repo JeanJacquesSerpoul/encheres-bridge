@@ -4232,6 +4232,26 @@
   "status": "infere"
  },
  {
+  "id": "drury.H.x.4M.p",
+  "seq": "P 1H 2C 2NT|3C|3D|3H|3NT 4H",
+  "call": "P",
+  "cond": "hcp <= 19",
+  "forcing": "NF",
+  "meaning": "Le partenaire, déjà passé, est limité : la manche suffit",
+  "meaning_en": "Partner is a passed hand, so limited: game is enough",
+  "status": "infere"
+ },
+ {
+  "id": "drury.S.x.4M.p",
+  "seq": "P 1S 2C 2H|2NT|3C|3D|3H|3NT 4S",
+  "call": "P",
+  "cond": "hcp <= 19",
+  "forcing": "NF",
+  "meaning": "Le partenaire, déjà passé, est limité : la manche suffit",
+  "meaning_en": "Partner is a passed hand, so limited: game is enough",
+  "status": "infere"
+ },
+ {
   "id": "drury.H.p",
   "seq": [
    "P 1H 2C 2H",
@@ -8955,10 +8975,10 @@
  {
   "id": "sl.st.H.cue.bw",
   "seq": [
-   "1NT 2C 2H 3S 4C|4D|4H",
-   "1NT 2C 2NT 3H 4C|4D|4H",
-   "1NT (X) 2C 2H 3S 4C|4D|4H",
-   "1NT (X) 2C 2NT 3H 4C|4D|4H"
+   "1NT 2C 2H 3S 4C|4D",
+   "1NT 2C 2NT 3H 4C|4D",
+   "1NT (X) 2C 2H 3S 4C|4D",
+   "1NT (X) 2C 2NT 3H 4C|4D"
   ],
   "call": "4NT",
   "cond": "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))",
@@ -8993,21 +9013,6 @@
    "1NT (X) 2C 2NT 3H 4C|4D"
   ],
   "call": "4H",
-  "cond": "true",
-  "forcing": "SO",
-  "meaning": "Pas assez de clés : conclusion",
-  "meaning_en": "Not enough keycards: signoff",
-  "status": "infere"
- },
- {
-  "id": "sl.st.S.cue.4M",
-  "seq": [
-   "1NT 2C 2S 3H 4C|4D|4H",
-   "1NT 2C 2NT 3S 4C|4D|4H",
-   "1NT (X) 2C 2S 3H 4C|4D|4H",
-   "1NT (X) 2C 2NT 3S 4C|4D|4H"
-  ],
-  "call": "4S",
   "cond": "true",
   "forcing": "SO",
   "meaning": "Pas assez de clés : conclusion",
@@ -9974,7 +9979,6 @@
   "id": "q.2NT.5NT.7NT",
   "seq": [
    "2NT 5NT",
-   "2C 2D 2NT 5NT",
    "2D 2H|2S 2NT 5NT"
   ],
   "call": "7NT",
@@ -9982,6 +9986,16 @@
   "forcing": "SO",
   "meaning": "Maximum : accepte le grand chelem",
   "meaning_en": "Maximum: accepts the grand slam",
+  "status": "choix"
+ },
+ {
+  "id": "q.2C.2NT.5NT.7NT",
+  "seq": "2C 2D 2NT 5NT",
+  "call": "7NT",
+  "cond": "hl >= 23",
+  "forcing": "SO",
+  "meaning": "Maximum (23 HL) : accepte le grand chelem",
+  "meaning_en": "Maximum (23 HL): accepts the grand slam",
   "status": "choix"
  },
  {
@@ -10002,7 +10016,6 @@
   "id": "q.2NT.4NT",
   "seq": [
    "2NT 4NT",
-   "2C 2D 2NT 4NT",
    "2D 2H|2S 2NT 4NT"
   ],
   "call": "6NT",
@@ -10010,6 +10023,16 @@
   "forcing": "SO",
   "meaning": "Maximum : accepte",
   "meaning_en": "Maximum: accepts",
+  "status": "infere"
+ },
+ {
+  "id": "q.2C.2NT.4NT",
+  "seq": "2C 2D 2NT 4NT",
+  "call": "6NT",
+  "cond": "hl >= 23",
+  "forcing": "SO",
+  "meaning": "Maximum (23 HL) : accepte",
+  "meaning_en": "Maximum (23 HL): accepts",
   "status": "infere"
  },
  {
@@ -10410,8 +10433,8 @@
   "call": "2H",
   "cond": "H == 3",
   "forcing": "NF",
-  "meaning": "Fitté minimum : 3 cartes à ♥, 12-13 H",
-  "meaning_en": "Fit, minimum: three hearts, 12-13 HCP",
+  "meaning": "Fitté minimum : 3 cartes à ♥, 12 HLD au plus",
+  "meaning_en": "Fit, minimum: three hearts, at most 12 HLD",
   "status": "sef"
  },
  {
@@ -10423,8 +10446,8 @@
   "call": "2H",
   "cond": "H == 3",
   "forcing": "NF",
-  "meaning": "Fitté minimum : 3 cartes à ♥, 12-13 H",
-  "meaning_en": "Fit, minimum: three hearts, 12-13 HCP",
+  "meaning": "Fitté minimum : 3 cartes à ♥, 12 HLD au plus",
+  "meaning_en": "Fit, minimum: three hearts, at most 12 HLD",
   "status": "sef"
  },
  {
@@ -10433,8 +10456,8 @@
   "call": "2S",
   "cond": "S == 3 and hl >= 13",
   "forcing": "F1",
-  "meaning": "Fitté maximum : 3 cartes à ♠, 13-14 H",
-  "meaning_en": "Fit, maximum: three spades, 13-14 HCP",
+  "meaning": "Fitté maximum : 3 cartes à ♠, 13+ HL",
+  "meaning_en": "Fit, maximum: three spades, 13+ HL",
   "status": "choix",
   "alert": true
  },
@@ -10444,8 +10467,8 @@
   "call": "2S",
   "cond": "S == 3 and hl >= 13",
   "forcing": "F1",
-  "meaning": "Fitté maximum : 3 cartes à ♠, 13-14 H",
-  "meaning_en": "Fit, maximum: three spades, 13-14 HCP",
+  "meaning": "Fitté maximum : 3 cartes à ♠, 13+ HL",
+  "meaning_en": "Fit, maximum: three spades, 13+ HL",
   "status": "choix",
   "alert": true
  },
@@ -10455,8 +10478,8 @@
   "call": "2S",
   "cond": "S == 3 and hl >= 13",
   "forcing": "F1",
-  "meaning": "Fitté maximum : 3 cartes à ♠, 13-14 H",
-  "meaning_en": "Fit, maximum: three spades, 13-14 HCP",
+  "meaning": "Fitté maximum : 3 cartes à ♠, 13+ HL",
+  "meaning_en": "Fit, maximum: three spades, 13+ HL",
   "status": "choix",
   "alert": true
  },
@@ -10466,8 +10489,8 @@
   "call": "2H",
   "cond": "S == 3",
   "forcing": "F1",
-  "meaning": "Fitté minimum : 3 cartes à ♠, 12-13 H",
-  "meaning_en": "Fit, minimum: three spades, 12-13 HCP",
+  "meaning": "Fitté minimum : 3 cartes à ♠, 12 HL au plus",
+  "meaning_en": "Fit, minimum: three spades, at most 12 HL",
   "status": "choix",
   "alert": true
  },
@@ -10477,8 +10500,8 @@
   "call": "2H",
   "cond": "S == 3",
   "forcing": "F1",
-  "meaning": "Fitté minimum : 3 cartes à ♠, 12-13 H",
-  "meaning_en": "Fit, minimum: three spades, 12-13 HCP",
+  "meaning": "Fitté minimum : 3 cartes à ♠, 12 HL au plus",
+  "meaning_en": "Fit, minimum: three spades, at most 12 HL",
   "status": "choix",
   "alert": true
  },
@@ -10488,8 +10511,8 @@
   "call": "2H",
   "cond": "S == 3",
   "forcing": "F1",
-  "meaning": "Fitté minimum : 3 cartes à ♠, 12-13 H",
-  "meaning_en": "Fit, minimum: three spades, 12-13 HCP",
+  "meaning": "Fitté minimum : 3 cartes à ♠, 12 HL au plus",
+  "meaning_en": "Fit, minimum: three spades, at most 12 HL",
   "status": "choix",
   "alert": true
  },
@@ -10918,8 +10941,8 @@
   "call": "2NT",
   "cond": "true",
   "forcing": "INV",
-  "meaning": "Naturel, 11-12 H : l'ouvreur conclut selon sa force",
-  "meaning_en": "Natural, 11-12 HCP: opener decides on strength",
+  "meaning": "Naturel, 10-11 HL : l'ouvreur conclut selon sa force",
+  "meaning_en": "Natural, 10-11 HL: opener decides on strength",
   "status": "sef"
  },
  {
@@ -10931,8 +10954,8 @@
   "call": "2NT",
   "cond": "true",
   "forcing": "INV",
-  "meaning": "Naturel, 11-12 H : l'ouvreur conclut selon sa force",
-  "meaning_en": "Natural, 11-12 HCP: opener decides on strength",
+  "meaning": "Naturel, 10-11 HL : l'ouvreur conclut selon sa force",
+  "meaning_en": "Natural, 10-11 HL: opener decides on strength",
   "status": "sef"
  },
  {
@@ -10944,8 +10967,8 @@
   "call": "2NT",
   "cond": "true",
   "forcing": "INV",
-  "meaning": "Naturel, 11-12 H : l'ouvreur conclut selon sa force",
-  "meaning_en": "Natural, 11-12 HCP: opener decides on strength",
+  "meaning": "Naturel, 10-11 HL : l'ouvreur conclut selon sa force",
+  "meaning_en": "Natural, 10-11 HL: opener decides on strength",
   "status": "sef"
  },
  {
@@ -10957,8 +10980,8 @@
   "call": "2NT",
   "cond": "true",
   "forcing": "INV",
-  "meaning": "Naturel, 11-12 H : l'ouvreur conclut selon sa force",
-  "meaning_en": "Natural, 11-12 HCP: opener decides on strength",
+  "meaning": "Naturel, 10-11 HL : l'ouvreur conclut selon sa force",
+  "meaning_en": "Natural, 10-11 HL: opener decides on strength",
   "status": "sef"
  },
  {
@@ -10970,8 +10993,8 @@
   "call": "2NT",
   "cond": "true",
   "forcing": "INV",
-  "meaning": "Naturel, 11-12 H : l'ouvreur conclut selon sa force",
-  "meaning_en": "Natural, 11-12 HCP: opener decides on strength",
+  "meaning": "Naturel, 10-11 HL : l'ouvreur conclut selon sa force",
+  "meaning_en": "Natural, 10-11 HL: opener decides on strength",
   "status": "sef"
  },
  {
@@ -12246,8 +12269,8 @@
   "call": "3NT",
   "cond": "stop('C')",
   "forcing": "SO",
-  "meaning": "Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL)",
-  "meaning_en": "Stopper in the fourth suit (2NT: 12-15 or 18-19 HL)",
+  "meaning": "Arrêt dans la 4e couleur",
+  "meaning_en": "Stopper in the fourth suit",
   "status": "sef"
  },
  {
@@ -26220,7 +26243,7 @@
   "cond": "C >= 5 and S >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore 5-5 ♣ et ♠, 4 perdantes au plus (forcing)",
-  "meaning_en": "5-5 two-suiter in ♣ et ♠, at most 4 losers (forcing)",
+  "meaning_en": "5-5 two-suiter in ♣ and ♠, at most 4 losers (forcing)",
   "status": "choix",
   "alert": true
  },
@@ -26234,7 +26257,7 @@
   "cond": "D >= 5 and S >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore 5-5 ♦ et ♠, 4 perdantes au plus (forcing)",
-  "meaning_en": "5-5 two-suiter in ♦ et ♠, at most 4 losers (forcing)",
+  "meaning_en": "5-5 two-suiter in ♦ and ♠, at most 4 losers (forcing)",
   "status": "choix",
   "alert": true
  },
@@ -26248,7 +26271,7 @@
   "cond": "C >= 5 and H >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore 5-5 ♣ et ♥, 4 perdantes au plus (forcing)",
-  "meaning_en": "5-5 two-suiter in ♣ et ♥, at most 4 losers (forcing)",
+  "meaning_en": "5-5 two-suiter in ♣ and ♥, at most 4 losers (forcing)",
   "status": "choix",
   "alert": true
  },
@@ -26262,7 +26285,7 @@
   "cond": "D >= 5 and H >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore 5-5 ♦ et ♥, 4 perdantes au plus (forcing)",
-  "meaning_en": "5-5 two-suiter in ♦ et ♥, at most 4 losers (forcing)",
+  "meaning_en": "5-5 two-suiter in ♦ and ♥, at most 4 losers (forcing)",
   "status": "choix",
   "alert": true
  },
@@ -26761,8 +26784,8 @@
   "call": "3S",
   "cond": "S >= 5 and hcp >= 6",
   "forcing": "NF",
-  "meaning": "Réponse au contre : 0-8 H, sa couleur la plus longue, la majeure d'abord",
-  "meaning_en": "Answer to the double: 0-8 HCP, longest suit, the major first",
+  "meaning": "Réponse au contre : 5+ piques, 6-8 H",
+  "meaning_en": "Answer to the double: 5+ spades, 6-8 HCP",
   "status": "choix"
  },
  {
@@ -27841,10 +27864,7 @@
  },
  {
   "id": "d2f.2H.2NT.3NT",
-  "seq": [
-   "(2H) 2NT",
-   "(2H) P 2NT"
-  ],
+  "seq": "(2H) 2NT",
   "call": "3NT",
   "cond": "hcp >= 8",
   "forcing": "SO",
@@ -27854,10 +27874,7 @@
  },
  {
   "id": "d2f.2S.2NT.3NT",
-  "seq": [
-   "(2S) 2NT",
-   "(2S) P 2NT"
-  ],
+  "seq": "(2S) 2NT",
   "call": "3NT",
   "cond": "hcp >= 8",
   "forcing": "SO",
@@ -29540,7 +29557,7 @@
   "cond": "D >= 5 and H >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore ♦ et ♥ 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (♦ et ♥), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (♦ and ♥), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -29554,7 +29571,7 @@
   "cond": "H >= 5 and S >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore majeur 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (majeur), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (majors), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -29568,7 +29585,7 @@
   "cond": "H >= 5 and S >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore majeur 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (majeur), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (majors), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -29582,7 +29599,7 @@
   "cond": "S >= 5 and max(C, D) >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore ♠ et une mineure 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (♠ et une mineure), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (♠ and a minor), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -29596,7 +29613,7 @@
   "cond": "C >= 5 and D >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore mineur 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (mineur), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (minors), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -29610,7 +29627,7 @@
   "cond": "H >= 5 and max(C, D) >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore ♥ et une mineure 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (♥ et une mineure), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (♥ and a minor), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -29624,7 +29641,7 @@
   "cond": "C >= 5 and D >= 5 and losers <= 4",
   "forcing": "F1",
   "meaning": "Bicolore mineur 5-5, 4 perdantes au plus",
-  "meaning_en": "5-5 two-suiter (mineur), at most 4 losers",
+  "meaning_en": "5-5 two-suiter (minors), at most 4 losers",
   "status": "choix",
   "alert": true
  },
@@ -31942,8 +31959,8 @@
   "call": "3H",
   "cond": "H >= 6 and hl >= 16",
   "forcing": "INV",
-  "meaning": "6+ cartes, 15-17 HL",
-  "meaning_en": "6+ cards, 15-17 HL",
+  "meaning": "6+ cartes, 16-18 HL",
+  "meaning_en": "6+ cards, 16-18 HL",
   "status": "infere"
  },
  {
@@ -31952,8 +31969,8 @@
   "call": "3S",
   "cond": "S >= 6 and hl >= 16",
   "forcing": "INV",
-  "meaning": "6+ cartes, 15-17 HL",
-  "meaning_en": "6+ cards, 15-17 HL",
+  "meaning": "6+ cartes, 16-18 HL",
+  "meaning_en": "6+ cards, 16-18 HL",
   "status": "infere"
  },
  {

@@ -1901,6 +1901,15 @@
   meaning: "Vraie ouverture en face : manche"
   meaning_en: "Real opening opposite: game"
   status: infere
+- id: "drury.{M}.x.4M.p"
+  for: [{M: H, r: "2NT|3C|3D|3H|3NT"}, {M: S, r: "2H|2NT|3C|3D|3H|3NT"}]
+  seq: "P 1{M} 2C {r} 4{M}"
+  call: P
+  cond: "hcp <= 19"
+  forcing: NF
+  meaning: "Le partenaire, déjà passé, est limité : la manche suffit"
+  meaning_en: "Partner is a passed hand, so limited: game is enough"
+  status: infere
 - id: "drury.{M}.p"
   for: [{M: H}, {M: S}]
   seq: ["P 1{M} 2C 2{M}", "P 1{M} 2C 2D 2{M}"]
@@ -4496,8 +4505,8 @@
   status: infere
   trump: "{M}"
 - id: "sl.st.{M}.cue.bw"
-  for: [{M: H, x: 3S, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {M: S, x: 3H, km: "true"}]
-  seq: ["1NT 2C 2{M} {x} 4C|4D|4H", "1NT 2C 2NT 3{M} 4C|4D|4H", "1NT (X) 2C 2{M} {x} 4C|4D|4H", "1NT (X) 2C 2NT 3{M} 4C|4D|4H"]
+  for: [{M: H, x: 3S, c: "4C|4D", km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {M: S, x: 3H, c: "4C|4D|4H", km: "true"}]
+  seq: ["1NT 2C 2{M} {x} {c}", "1NT 2C 2NT 3{M} {c}", "1NT (X) 2C 2{M} {x} {c}", "1NT (X) 2C 2NT 3{M} {c}"]
   call: 4NT
   cond: "{km}"
   forcing: ASK
@@ -4506,7 +4515,7 @@
   status: infere
   alert: true
 - id: "sl.st.{M}.cue.4M"
-  for: [{M: H, x: 3S, c: "4C|4D"}, {M: S, x: 3H, c: "4C|4D|4H"}]
+  for: [{M: H, x: 3S, c: "4C|4D"}]
   seq: ["1NT 2C 2{M} {x} {c}", "1NT 2C 2NT 3{M} {c}", "1NT (X) 2C 2{M} {x} {c}", "1NT (X) 2C 2NT 3{M} {c}"]
   call: "4{M}"
   cond: "true"
@@ -4698,12 +4707,20 @@
 # --- chelems à SA par les points (règle de la fiche : 4SA qui suit directement une enchère à SA est quantitatif)
 # en: notrump slams on points (card rule: 4NT directly over a notrump bid is quantitative)
 - id: q.2NT.5NT.7NT
-  seq: ["2NT 5NT", "2C 2D 2NT 5NT", "2D 2H|2S 2NT 5NT"]
+  seq: ["2NT 5NT", "2D 2H|2S 2NT 5NT"]
   call: 7NT
   cond: "hl >= 21"
   forcing: SO
   meaning: "Maximum : accepte le grand chelem"
   meaning_en: "Maximum: accepts the grand slam"
+  status: choix
+- id: q.2C.2NT.5NT.7NT
+  seq: "2C 2D 2NT 5NT"
+  call: 7NT
+  cond: "hl >= 23"
+  forcing: SO
+  meaning: "Maximum (23 HL) : accepte le grand chelem"
+  meaning_en: "Maximum (23 HL): accepts the grand slam"
   status: choix
 - id: q.2NT.5NT
   seq: ["2NT 5NT", "2C 2D 2NT 5NT", "2D 2H|2S 2NT 5NT"]
@@ -4714,12 +4731,20 @@
   meaning_en: "Minimum: small slam"
   status: choix
 - id: q.2NT.4NT
-  seq: ["2NT 4NT", "2C 2D 2NT 4NT", "2D 2H|2S 2NT 4NT"]
+  seq: ["2NT 4NT", "2D 2H|2S 2NT 4NT"]
   call: 6NT
   cond: "hl >= 21"
   forcing: SO
   meaning: "Maximum : accepte"
   meaning_en: "Maximum: accepts"
+  status: infere
+- id: q.2C.2NT.4NT
+  seq: "2C 2D 2NT 4NT"
+  call: 6NT
+  cond: "hl >= 23"
+  forcing: SO
+  meaning: "Maximum (23 HL) : accepte"
+  meaning_en: "Maximum (23 HL): accepts"
   status: infere
 - id: q.2NT.4NT.p
   seq: ["2NT 4NT", "2C 2D 2NT 4NT", "2D 2H|2S 2NT 4NT"]
@@ -4849,8 +4874,8 @@
   call: 2H
   cond: "H == 3"
   forcing: NF
-  meaning: "Fitté minimum : 3 cartes à ♥, 12-13 H"
-  meaning_en: "Fit, minimum: three hearts, 12-13 HCP"
+  meaning: "Fitté minimum : 3 cartes à ♥, 12 HLD au plus"
+  meaning_en: "Fit, minimum: three hearts, at most 12 HLD"
   status: sef
 - id: "roudi.{m}.S.2S"
   for: [{m: C}, {m: D}, {m: H}]
@@ -4858,8 +4883,8 @@
   call: 2S
   cond: "S == 3 and hl >= 13"
   forcing: F1
-  meaning: "Fitté maximum : 3 cartes à ♠, 13-14 H"
-  meaning_en: "Fit, maximum: three spades, 13-14 HCP"
+  meaning: "Fitté maximum : 3 cartes à ♠, 13+ HL"
+  meaning_en: "Fit, maximum: three spades, 13+ HL"
   status: choix
   alert: true
 - id: "roudi.{m}.S.2H"
@@ -4868,8 +4893,8 @@
   call: 2H
   cond: "S == 3"
   forcing: F1
-  meaning: "Fitté minimum : 3 cartes à ♠, 12-13 H"
-  meaning_en: "Fit, minimum: three spades, 12-13 HCP"
+  meaning: "Fitté minimum : 3 cartes à ♠, 12 HL au plus"
+  meaning_en: "Fit, minimum: three spades, at most 12 HL"
   status: choix
   alert: true
 - id: "roudi.{m}.{M}.2D"
@@ -4953,8 +4978,8 @@
   call: 2NT
   cond: "true"
   forcing: INV
-  meaning: "Naturel, 11-12 H : l'ouvreur conclut selon sa force"
-  meaning_en: "Natural, 11-12 HCP: opener decides on strength"
+  meaning: "Naturel, 10-11 HL : l'ouvreur conclut selon sa force"
+  meaning_en: "Natural, 10-11 HL: opener decides on strength"
   status: sef
 - id: "roudi.{m}.{M}.2NT.o"
   for: [{m: C, M: H, iv: 1S}, {m: C, M: S, iv: X}, {m: D, M: H, iv: 1S}, {m: D, M: S, iv: X}, {m: H, M: S, iv: X}]
@@ -5288,13 +5313,13 @@
   meaning_en: "3 cards in responder's major"
   status: sef
 - id: "fcf.{k}.nt"
-  for: [{k: a, s: "1C 1H 1S 2D", F: D, nt: 2NT, fo: FM, iv: X}, {k: b, s: "1D 1H 1S 2C", F: C, nt: 2NT, fo: FM, iv: X}, {k: c, s: "1D 1S 2C 2H", F: H, nt: 2NT, fo: FM, iv: X}, {k: e, s: "1H 1S 2C 2D", F: D, nt: 2NT, fo: FM, iv: X}, {k: f, s: "1H 1S 2D 3C", F: C, nt: 3NT, fo: SO, iv: 2C}]
+  for: [{k: a, s: "1C 1H 1S 2D", F: D, nt: 2NT, fo: FM, iv: X, z: " (2SA : 12-15 ou 18-19 HL)", ze: " (2NT: 12-15 or 18-19 HL)"}, {k: b, s: "1D 1H 1S 2C", F: C, nt: 2NT, fo: FM, iv: X, z: " (2SA : 12-15 ou 18-19 HL)", ze: " (2NT: 12-15 or 18-19 HL)"}, {k: c, s: "1D 1S 2C 2H", F: H, nt: 2NT, fo: FM, iv: X, z: " (2SA : 12-15 ou 18-19 HL)", ze: " (2NT: 12-15 or 18-19 HL)"}, {k: e, s: "1H 1S 2C 2D", F: D, nt: 2NT, fo: FM, iv: X, z: " (2SA : 12-15 ou 18-19 HL)", ze: " (2NT: 12-15 or 18-19 HL)"}, {k: f, s: "1H 1S 2D 3C", F: C, nt: 3NT, fo: SO, iv: 2C, z: "", ze: ""}]
   seq: ["{s}", "{s} ({iv})"]
   call: "{nt}"
   cond: "stop('{F}')"
   forcing: "{fo}"
-  meaning: "Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL)"
-  meaning_en: "Stopper in the fourth suit (2NT: 12-15 or 18-19 HL)"
+  meaning: "Arrêt dans la 4e couleur{z}"
+  meaning_en: "Stopper in the fourth suit{ze}"
   status: sef
 - id: "fcf.{k}.rebid2"
   for: [{k: a, s: "1C 1H 1S 2D", o2: S, c: 2S, iv: X}, {k: b, s: "1D 1H 1S 2C", o2: S, c: 2S, iv: X}, {k: c, s: "1D 1S 2C 2H", o2: C, c: 3C, iv: X}, {k: e, s: "1H 1S 2C 2D", o2: C, c: 3C, iv: X}, {k: f, s: "1H 1S 2D 3C", o2: D, c: 3D, iv: 2C}]
@@ -8931,13 +8956,13 @@
 # M = couleur du barrage, N = l'autre majeure
 # en: M = the preempt suit, N = the other major
 - id: "d2f.{o}.bic.{m}"
-  for: [{o: 2H, N: S, m: C, c: 4C, l: "♣ et ♠"}, {o: 2H, N: S, m: D, c: 4D, l: "♦ et ♠"}, {o: 2S, N: H, m: C, c: 4C, l: "♣ et ♥"}, {o: 2S, N: H, m: D, c: 4D, l: "♦ et ♥"}]
+  for: [{o: 2H, N: S, m: C, c: 4C, l: "♣ et ♠", le: "♣ and ♠"}, {o: 2H, N: S, m: D, c: 4D, l: "♦ et ♠", le: "♦ and ♠"}, {o: 2S, N: H, m: C, c: 4C, l: "♣ et ♥", le: "♣ and ♥"}, {o: 2S, N: H, m: D, c: 4D, l: "♦ et ♥", le: "♦ and ♥"}]
   seq: ["({o})", "({o}) P"]
   call: "{c}"
   cond: "{m} >= 5 and {N} >= 5 and losers <= 4"
   forcing: F1
   meaning: "Bicolore 5-5 {l}, 4 perdantes au plus (forcing)"
-  meaning_en: "5-5 two-suiter in {l}, at most 4 losers (forcing)"
+  meaning_en: "5-5 two-suiter in {le}, at most 4 losers (forcing)"
   status: choix
   alert: true
 - id: "d2f.{o}.cue"
@@ -9104,16 +9129,16 @@
   status: choix
   alert: true
 - id: "d2f.{o}.X.{c}.{n}"
-  for: [{o: 2H, c: 3S, t: "S >= 5 and hcp >= 6", n: 0}, {o: 2H, c: 2S, t: "S >= 4", n: 1}, {o: 2H, c: 3D, t: "D >= 4 and D > C", n: 2}, {o: 2H, c: 3C, t: "C >= 4", n: 3},
-        {o: 2H, c: 2S, t: "true", n: 4},
-        {o: 2S, c: 3H, t: "H >= 4", n: 5}, {o: 2S, c: 3D, t: "D >= 4 and D > C", n: 6}, {o: 2S, c: 3C, t: "C >= 4", n: 7}, {o: 2S, c: 3H, t: "H >= 3", n: 8},
-        {o: 2S, c: 3C, t: "true", n: 9}]
+  for: [{o: 2H, c: 3S, t: "S >= 5 and hcp >= 6", n: 0, z: "5+ piques, 6-8 H", ze: "5+ spades, 6-8 HCP"}, {o: 2H, c: 2S, t: "S >= 4", n: 1, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"}, {o: 2H, c: 3D, t: "D >= 4 and D > C", n: 2, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"}, {o: 2H, c: 3C, t: "C >= 4", n: 3, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"},
+        {o: 2H, c: 2S, t: "true", n: 4, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"},
+        {o: 2S, c: 3H, t: "H >= 4", n: 5, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"}, {o: 2S, c: 3D, t: "D >= 4 and D > C", n: 6, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"}, {o: 2S, c: 3C, t: "C >= 4", n: 7, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"}, {o: 2S, c: 3H, t: "H >= 3", n: 8, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"},
+        {o: 2S, c: 3C, t: "true", n: 9, z: "0-8 H, sa couleur la plus longue, la majeure d'abord", ze: "0-8 HCP, longest suit, the major first"}]
   seq: ["({o}) X", "({o}) P X"]
   call: "{c}"
   cond: "{t}"
   forcing: NF
-  meaning: "Réponse au contre : 0-8 H, sa couleur la plus longue, la majeure d'abord"
-  meaning_en: "Answer to the double: 0-8 HCP, longest suit, the major first"
+  meaning: "Réponse au contre : {z}"
+  meaning_en: "Answer to the double: {ze}"
   status: choix
 # --- redemandes du contreur sur les réponses simples (0-8 H)
 # en: doubler's rebids over the simple answers (0-8 HCP)
@@ -9281,7 +9306,7 @@
   alert: true
 - id: "d2f.{o}.2NT.3NT"
   for: [{o: 2H, lo: 8}, {o: 2S, lo: 8}]
-  seq: ["({o}) 2NT", "({o}) P 2NT"]
+  seq: "({o}) 2NT"
   call: 3NT
   cond: "hcp >= {lo}"
   forcing: SO
@@ -9680,15 +9705,15 @@
 # --- barrages de 3 : bicolores (5-5, mains prometteuses)
 # en: three-level preempts: two-suiters (5-5, promising hands)
 - id: "dbar.{o}.bic.{c}"
-  for: [{o: 3C, c: 4C, t: "D >= 5 and H >= 5", l: "♦ et ♥"}, {o: 3C, c: 4D, t: "H >= 5 and S >= 5", l: "majeur"}, {o: 3D, c: 4D, t: "H >= 5 and S >= 5", l: "majeur"},
-        {o: 3H, c: 4H, t: "S >= 5 and max(C, D) >= 5", l: "♠ et une mineure"}, {o: 3H, c: 4NT, t: "C >= 5 and D >= 5", l: "mineur"},
-        {o: 3S, c: 4S, t: "H >= 5 and max(C, D) >= 5", l: "♥ et une mineure"}, {o: 3S, c: 4NT, t: "C >= 5 and D >= 5", l: "mineur"}]
+  for: [{o: 3C, c: 4C, t: "D >= 5 and H >= 5", l: "♦ et ♥", le: "♦ and ♥"}, {o: 3C, c: 4D, t: "H >= 5 and S >= 5", l: "majeur", le: "majors"}, {o: 3D, c: 4D, t: "H >= 5 and S >= 5", l: "majeur", le: "majors"},
+        {o: 3H, c: 4H, t: "S >= 5 and max(C, D) >= 5", l: "♠ et une mineure", le: "♠ and a minor"}, {o: 3H, c: 4NT, t: "C >= 5 and D >= 5", l: "mineur", le: "minors"},
+        {o: 3S, c: 4S, t: "H >= 5 and max(C, D) >= 5", l: "♥ et une mineure", le: "♥ and a minor"}, {o: 3S, c: 4NT, t: "C >= 5 and D >= 5", l: "mineur", le: "minors"}]
   seq: ["({o})", "({o}) P"]
   call: "{c}"
   cond: "{t} and losers <= 4"
   forcing: F1
   meaning: "Bicolore {l} 5-5, 4 perdantes au plus"
-  meaning_en: "5-5 two-suiter ({l}), at most 4 losers"
+  meaning_en: "5-5 two-suiter ({le}), at most 4 losers"
   status: choix
   alert: true
 # --- barrages de 3 : position directe
@@ -10232,8 +10257,8 @@
   call: "3{M}"
   cond: "{M} >= 6 and hl >= 16"
   forcing: INV
-  meaning: "6+ cartes, 15-17 HL"
-  meaning_en: "6+ cards, 15-17 HL"
+  meaning: "6+ cartes, 16-18 HL"
+  meaning_en: "6+ cards, 16-18 HL"
   status: infere
 - id: "1{M}.1NT.2{M}"
   for: [{M: H}, {M: S}]

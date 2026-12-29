@@ -104,16 +104,16 @@ Pass Pass
 [South "-"]
 [Dealer "S"]
 [Vulnerable "NS"]
-[Deal "S:AQJ74.5.2.KQJ852 9.KJ4.A983.T9764 K82.AT963.J74.A3 T653.Q872.KQT65."]
+[Deal "S:KT76.A9.K2.KT963 J54.743.Q9653.A7 AQ3.QJT86.J.Q854 982.K52.AT874.J2"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4S"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
-1C {Ouverture 1T : 6 cartes a Trefle, 13H. | 1C opening: 6 clubs, 13 HCP.} Pass 1H {Reponse naturelle : 5 cartes a Coeur, 12H. | Natural response: 5 hearts, 12 HCP.} Pass
-1S {Redemande a 1 Pique : 4 cartes, pas 4 Coeurs. | 1S rebid: 4 spades, not 4 hearts.} Pass 2D {4e couleur forcing de manche (12 HL) : pas d'arret a Carreau pour dire SA. | Fourth suit forcing to game (12 HL): no diamond stopper to bid NT.} Pass
-2S {5 cartes a Pique, sans 3 cartes a Coeur ni arret a Carreau. | 5 spades, without 3 hearts or a diamond stopper.} Pass 4S {3 Piques face a 5 : fit 5-3, manche. | 3 spades opposite 5: 5-3 fit, game.} Pass
-Pass Pass
+1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 4-2-2-5. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 4-2-2-5.} Pass 1H {4+ cœurs, 5+ H. Ici 12H (12 HL), 3-5-1-4. | 4+ hearts, 5+ HCP. Here 12 HCP (12 HL), 3-5-1-4.} Pass
+1S {4+ piques. Ici 13H (13 HL), 4-2-2-5. | 4+ spades. Here 13 HCP (13 HL), 4-2-2-5.} Pass 2D {4e couleur forcing. Ici 12H (12 HL), 3-5-1-4. | Fourth suit forcing. Here 12 HCP (12 HL), 3-5-1-4.} Pass
+2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 13H (13 HL), 4-2-2-5. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 13 HCP (13 HL), 4-2-2-5.} Pass 3NT {Manche à SA. Ici 12H (12 HL), 3-5-1-4. | Game in NT. Here 12 HCP (12 HL), 3-5-1-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 4-2-2-5. | Final contract reached (default). Here 13 HCP (13 HL), 4-2-2-5.} Pass
 
 [Event "Entrainement 4e couleur forcing - Donne 7"]
 [Board "7"]
@@ -123,16 +123,17 @@ Pass Pass
 [South "-"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "S:KQT95.6.4.AQJ753 A874.J543.AT7.T4 3.AQ872.KJ52.K92 J62.KT9.Q9863.86"]
+[Deal "S:AQJT.3.KT.AK9653 962.KT9.942.Q742 8.AQ752.AQ765.JT K7543.J864.J83.8"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "3NT"]
+[Declarer "S"]
+[Contract "6NT"]
 [Result ""]
 [Auction "S"]
-1C {Ouverture 1T : 6 cartes a Trefle, 12H. | 1C opening: 6 clubs, 12 HCP.} Pass 1H {Reponse naturelle : 5 cartes a Coeur, 13H. | Natural response: 5 hearts, 13 HCP.} Pass
-1S {Redemande a 1 Pique : 4 cartes, pas 4 Coeurs. | 1S rebid: 4 spades, not 4 hearts.} Pass 2D {4e couleur forcing de manche (14 HL) : main irreguliere, la 4e couleur cherche le meilleur contrat. | Fourth suit forcing to game (14 HL): unbalanced hand, the fourth suit looks for the best contract.} Pass
-2S {5 cartes a Pique, sans 3 cartes a Coeur ni arret a Carreau. | 5 spades, without 3 hearts or a diamond stopper.} Pass 3NT {Arret a Carreau dans la main (KJ52) : 3SA. | Diamond stopper in hand (KJ52): 3NT.} Pass
-Pass Pass
+1C {Mineure la plus longue (3-3 : 1♣). Ici 17H (19 HL), 4-1-2-6. | Longest minor (3-3: 1♣). Here 17 HCP (19 HL), 4-1-2-6.} Pass 1H {4+ cœurs, 5+ H. Ici 13H (15 HL), 1-5-5-2. | 4+ hearts, 5+ HCP. Here 13 HCP (15 HL), 1-5-5-2.} Pass
+1S {4+ piques. Ici 17H (19 HL), 4-1-2-6. | 4+ spades. Here 17 HCP (19 HL), 4-1-2-6.} Pass 2D {4e couleur forcing. Ici 13H (15 HL), 1-5-5-2. | Fourth suit forcing. Here 13 HCP (15 HL), 1-5-5-2.} Pass
+2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 17H (19 HL), 4-1-2-6. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 17 HCP (19 HL), 4-1-2-6.} Pass 3NT {Manche à SA. Ici 13H (15 HL), 1-5-5-2. | Game in NT. Here 13 HCP (15 HL), 1-5-5-2.} Pass
+4NT {18-19 : quantitatif. Ici 17H (19 HL), 4-1-2-6. | 18-19: quantitative. Here 17 HCP (19 HL), 4-1-2-6.} Pass 6NT {Accepte. Ici 13H (15 HL), 1-5-5-2. | Accepts. Here 13 HCP (15 HL), 1-5-5-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 17H (19 HL), 4-1-2-6. | Final contract reached (default). Here 17 HCP (19 HL), 4-1-2-6.} Pass
 
 [Event "Entrainement 4e couleur forcing - Donne 8"]
 [Board "8"]
@@ -637,16 +638,16 @@ Pass Pass
 [South "-"]
 [Dealer "S"]
 [Vulnerable "NS"]
-[Deal "S:7.AQJ862.94.AK75 AJ4.KT93.KQ8732. KQ985.5.AJ6.QJ94 T632.74.T5.T8632"]
+[Deal "S:A7.KT865.KJ.A982 T94.AQ432..JT643 KQJ62..AQT985.75 853.J97.76432.KQ"]
 [Scoring "MP"]
-[Declarer "N"]
+[Declarer "S"]
 [Contract "3NT"]
 [Result ""]
 [Auction "S"]
-1H {Ouverture 1C : 6 cartes a Coeur, 14H. | 1H opening: 6 hearts, 14 HCP.} Pass 1S {Reponse naturelle : 5 cartes a Pique, 13H. | Natural response: 5 spades, 13 HCP.} Pass
-2C {2e couleur : 4 cartes a Trefle, sans 4 cartes a Pique. | Second suit: 4 clubs, without 4 spades.} Pass 2D {4e couleur forcing de manche (14 HL) : main irreguliere, la 4e couleur cherche le meilleur contrat. | Fourth suit forcing to game (14 HL): unbalanced hand, the fourth suit looks for the best contract.} Pass
-2H {Repetition des Coeurs (6 cartes) : ni 3 cartes a Pique, ni arret a Carreau. | Rebids hearts (6 cards): neither 3 spades nor a diamond stopper.} Pass 3NT {Arret a Carreau dans la main (AJ6) : 3SA. | Diamond stopper in hand (AJ6): 3NT.} Pass
-Pass Pass
+1H {5+ cœurs, 12+ H. Ici 15H (14 HL), 2-5-2-4. | 5+ hearts, 12+ HCP. Here 15 HCP (14 HL), 2-5-2-4.} Pass 1S {4+ piques, 5+ H. Ici 12H (15 HL), 5-0-6-2. | 4+ spades, 5+ HCP. Here 12 HCP (15 HL), 5-0-6-2.} Pass
+2C {Bicolore, 4+ cartes. Ici 15H (14 HL), 2-5-2-4. | Two-suiter, 4+ cards. Here 15 HCP (14 HL), 2-5-2-4.} Pass 2D {4e couleur forcing. Ici 12H (15 HL), 5-0-6-2. | Fourth suit forcing. Here 12 HCP (15 HL), 5-0-6-2.} Pass
+2NT {Arrêt dans la 4e couleur (2SA : 12-15 ou 18-19 HL). Ici 15H (14 HL), 2-5-2-4. | Stopper in the fourth suit (2NT: 12-15 or 18-19 HL). Here 15 HCP (14 HL), 2-5-2-4.} Pass 3NT {Manche à SA. Ici 12H (15 HL), 5-0-6-2. | Game in NT. Here 12 HCP (15 HL), 5-0-6-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 15H (14 HL), 2-5-2-4. | Final contract reached (default). Here 15 HCP (14 HL), 2-5-2-4.} Pass
 
 [Event "Entrainement 4e couleur forcing - Donne 35"]
 [Board "35"]
@@ -675,17 +676,16 @@ Pass Pass
 [South "-"]
 [Dealer "S"]
 [Vulnerable "All"]
-[Deal "S:5.AKJ74.AQ6.KJ83 K742.T632.KT.976 AQ863.Q5.874.AT5 JT9.98.J9532.Q42"]
+[Deal "S:QJ2.KQJ94..AT542 7.87653.A76.KQ87 AT85.A.K9843.J93 K9643.T2.QJT52.6"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "6NT"]
+[Declarer "N"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
-1H {Ouverture 1C : 5 cartes a Coeur, 18H. | 1H opening: 5 hearts, 18 HCP.} Pass 1S {Reponse naturelle : 5 cartes a Pique, 12H. | Natural response: 5 spades, 12 HCP.} Pass
-2C {2e couleur : 4 cartes a Trefle, sans 4 cartes a Pique. | Second suit: 4 clubs, without 4 spades.} Pass 2D {4e couleur forcing de manche (13 HL) : pas d'arret a Carreau pour dire SA. | Fourth suit forcing to game (13 HL): no diamond stopper to bid NT.} Pass
-2NT {Arret a Carreau (AQ6), zone 18-19 HL (ici 19). | Diamond stopper (AQ6), 18-19 HL range (19 here).} Pass 3NT {Manche a SA : l'arret est chez l'ouvreur. | Game in NT: opener has the stopper.} Pass
-4NT {18-19 HL (19) : 4SA quantitatif, propose le chelem. | 18-19 HL (19): quantitative 4NT, slam try.} Pass 6NT {13 HL : accepte, 6SA. | 13 HL: accepts, 6NT.} Pass
-Pass Pass
+1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 3-5-0-5. | 5+ hearts, 12+ HCP. Here 13 HCP (14 HL), 3-5-0-5.} Pass 1S {4+ piques, 5+ H. Ici 12H (11 HL), 4-1-5-3. | 4+ spades, 5+ HCP. Here 12 HCP (11 HL), 4-1-5-3.} Pass
+2C {Bicolore, 4+ cartes. Ici 13H (14 HL), 3-5-0-5. | Two-suiter, 4+ cards. Here 13 HCP (14 HL), 3-5-0-5.} Pass 2D {4e couleur forcing. Ici 12H (11 HL), 4-1-5-3. | Fourth suit forcing. Here 12 HCP (11 HL), 4-1-5-3.} Pass
+2S {3 cartes dans la majeure du répondant. Ici 13H (14 HL), 3-5-0-5. | 3 cards in responder's major. Here 13 HCP (14 HL), 3-5-0-5.} Pass 3NT {Manche à SA. Ici 12H (11 HL), 4-1-5-3. | Game in NT. Here 12 HCP (11 HL), 4-1-5-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 3-5-0-5. | Final contract reached (default). Here 13 HCP (14 HL), 3-5-0-5.} Pass
 
 [Event "Entrainement 4e couleur forcing - Donne 37"]
 [Board "37"]

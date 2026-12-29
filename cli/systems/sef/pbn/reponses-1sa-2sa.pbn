@@ -30,11 +30,11 @@ Pass {Fin. Ici 19H (20 HL), 2-5-4-2. | End. Here 19 HCP (20 HL), 2-5-4-2.} Pass
 [Deal "S:AQT.KQT.Q3.AQ876 9.7652.9865.JT93 KJ8.A98.AKJT.K42 765432.J43.742.5"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "5NT"]
+[Contract "6NT"]
 [Result ""]
 [Auction "S"]
 2NT {20-21 HL, regulier (5M, 5422 ou 6322 avec 6 cartes mineures possibles). Ici 19H (20 HL), 3-3-2-5. | 20-21 HL, balanced (5-card major, 5422 or 6322 with a 6-card minor possible). Here 19 HCP (20 HL), 3-3-2-5.} Pass 5NT {16+ HL regulier : proposition de grand chelem. Ici 19H (19 HL), 3-3-4-3. | 16+ HL balanced: grand-slam invitation. Here 19 HCP (19 HL), 3-3-4-3.} Pass
-Pass {Fin (sur 4SA/5SA : l'ouvreur maximum peut accepter, non code). Ici 19H (20 HL), 3-3-2-5. | End (over 4NT/5NT: a maximum opener may accept, not coded). Here 19 HCP (20 HL), 3-3-2-5.} Pass
+6NT {Minimum : petit chelem. Ici 19H (20 HL), 3-3-2-5. | Minimum: small slam. Here 19 HCP (20 HL), 3-3-2-5.} Pass Pass {Contrat final atteint (défaut). Ici 19H (19 HL), 3-3-4-3. | Final contract reached (default). Here 19 HCP (19 HL), 3-3-4-3.} Pass
 
 [Event "Entrainement Reponses a 1SA et 2SA - Donne 3"]
 [Board "3"]
@@ -572,11 +572,11 @@ Pass {Minimum / pas de fit / conclusion. Ici 15H (15 HL), 4-2-3-4. | Minimum / n
 [Deal "S:632.AJ7.AK97.AKJ T987.T543.43.976 AKQ.KQ8.QT652.Q8 J54.962.J8.T5432"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "5NT"]
+[Contract "6NT"]
 [Result ""]
 [Auction "S"]
 2NT {20-21 HL, regulier (5M, 5422 ou 6322 avec 6 cartes mineures possibles). Ici 20H (20 HL), 3-3-4-3. | 20-21 HL, balanced (5-card major, 5422 or 6322 with a 6-card minor possible). Here 20 HCP (20 HL), 3-3-4-3.} Pass 5NT {16+ HL regulier : proposition de grand chelem. Ici 18H (18 HL), 3-3-5-2. | 16+ HL balanced: grand-slam invitation. Here 18 HCP (18 HL), 3-3-5-2.} Pass
-Pass {Fin (sur 4SA/5SA : l'ouvreur maximum peut accepter, non code). Ici 20H (20 HL), 3-3-4-3. | End (over 4NT/5NT: a maximum opener may accept, not coded). Here 20 HCP (20 HL), 3-3-4-3.} Pass
+6NT {Minimum : petit chelem. Ici 20H (20 HL), 3-3-4-3. | Minimum: small slam. Here 20 HCP (20 HL), 3-3-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 18H (18 HL), 3-3-5-2. | Final contract reached (default). Here 18 HCP (18 HL), 3-3-5-2.} Pass
 
 [Event "Entrainement Reponses a 1SA et 2SA - Donne 34"]
 [Board "34"]

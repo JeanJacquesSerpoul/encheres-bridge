@@ -15764,6 +15764,99 @@
 
 # --- ouvreur, 4e enchère après une 3e enchère limitée du répondant
 # en: opener, fourth call after responder's limited third call
+# --- compétition autour de 1SA : le répondant après son Texas Rubensohl, le partenaire après 2♥ / 2♠ sur 1SA
+# en: competition around 1NT: responder after his Rubensohl transfer, partner after 2♥ / 2♠ over 1NT
+- id: "rub.{y}.{t}.s.4{s}"
+  for: [{y: "2H", ys: "H", t: "3H", r: "3S", s: "S"}, {y: "2S", ys: "S", t: "3D", r: "3H", s: "H"}]
+  seq: "1NT ({y}) {t} {r}"
+  call: "4{s}"
+  cond: "{s} >= 6 and hl >= 8"
+  forcing: SO
+  meaning: "Majeure 6e, valeurs de manche"
+  meaning_en: "Six-card major, game values"
+  status: infere
+- id: "rub.{y}.{t}.s.3NT"
+  for: [{y: "2H", ys: "H", t: "3H", r: "3S", s: "S"}, {y: "2S", ys: "S", t: "3D", r: "3H", s: "H"}]
+  seq: "1NT ({y}) {t} {r}"
+  call: "3NT"
+  cond: "{s} == 5 and hl >= 9"
+  forcing: NF
+  meaning: "5 cartes, manche : l'ouvreur choisit"
+  meaning_en: "5 cards, game values: opener chooses"
+  status: infere
+- id: "rub.{y}.{t}.s.3NT.4{s}"
+  for: [{y: "2H", ys: "H", t: "3H", r: "3S", s: "S"}, {y: "2S", ys: "S", t: "3D", r: "3H", s: "H"}]
+  seq: "1NT ({y}) {t} {r} 3NT"
+  call: "4{s}"
+  cond: "{s} >= 3"
+  forcing: SO
+  meaning: "Fit 5-3 : manche en majeure"
+  meaning_en: "5-3 fit: game in the major"
+  status: infere
+- id: "rub.{y}.{t}.s.3NT"
+  for: [{y: "2H", ys: "H", t: "2NT", r: "3C", s: "C", q: "3H"}, {y: "2H", ys: "H", t: "3C", r: "3D", s: "D", q: "3H"}, {y: "2S", ys: "S", t: "2NT", r: "3C", s: "C", q: "3S"}, {y: "2S", ys: "S", t: "3C", r: "3D", s: "D", q: "3S"}]
+  seq: "1NT ({y}) {t} {r}"
+  call: "3NT"
+  cond: "hl >= 9 and stop('{ys}')"
+  forcing: SO
+  meaning: "Valeurs de manche et l'arrêt : 3SA"
+  meaning_en: "Game values and a stopper: 3NT"
+  status: infere
+- id: "rub.{y}.{t}.s.{q}"
+  for: [{y: "2H", ys: "H", t: "2NT", r: "3C", s: "C", q: "3H"}, {y: "2H", ys: "H", t: "3C", r: "3D", s: "D", q: "3H"}, {y: "2S", ys: "S", t: "2NT", r: "3C", s: "C", q: "3S"}, {y: "2S", ys: "S", t: "3C", r: "3D", s: "D", q: "3S"}]
+  seq: "1NT ({y}) {t} {r}"
+  call: "{q}"
+  cond: "hl >= 9"
+  forcing: F1
+  meaning: "Valeurs de manche sans l'arrêt : demande d'arrêt"
+  meaning_en: "Game values without a stopper: asks for one"
+  status: infere
+  alert: true
+- id: "rub.{y}.{t}.s.{q}.3NT"
+  for: [{y: "2H", ys: "H", t: "2NT", r: "3C", s: "C", q: "3H"}, {y: "2H", ys: "H", t: "3C", r: "3D", s: "D", q: "3H"}, {y: "2S", ys: "S", t: "2NT", r: "3C", s: "C", q: "3S"}, {y: "2S", ys: "S", t: "3C", r: "3D", s: "D", q: "3S"}]
+  seq: "1NT ({y}) {t} {r} {q}"
+  call: "3NT"
+  cond: "stop('{ys}')"
+  forcing: SO
+  meaning: "3SA avec l'arrêt"
+  meaning_en: "3NT with the stopper"
+  status: infere
+- id: "rub.{y}.{t}.s.{q}.4{s}"
+  for: [{y: "2H", ys: "H", t: "2NT", r: "3C", s: "C", q: "3H"}, {y: "2H", ys: "H", t: "3C", r: "3D", s: "D", q: "3H"}, {y: "2S", ys: "S", t: "2NT", r: "3C", s: "C", q: "3S"}, {y: "2S", ys: "S", t: "3C", r: "3D", s: "D", q: "3S"}]
+  seq: "1NT ({y}) {t} {r} {q}"
+  call: "4{s}"
+  cond: "true"
+  forcing: NF
+  meaning: "Pas d'arrêt : retour à la mineure"
+  meaning_en: "No stopper: back to the minor"
+  status: infere
+- id: "{p}.2{s}.4{s}"
+  for: [{p: "def1NT", q: "(1NT) 2", s: "H"}, {p: "rev1NT", q: "(1NT) P 2", s: "H"}, {p: "def1NT", q: "(1NT) 2", s: "S"}, {p: "rev1NT", q: "(1NT) P 2", s: "S"}]
+  seq: "{q}{s}"
+  call: "4{s}"
+  cond: "{s} >= 2 and hld >= 13"
+  forcing: SO
+  meaning: "Fit face à une couleur 6e : manche"
+  meaning_en: "Fit opposite a six-card suit: game"
+  status: infere
+- id: "{p}.2{s}.3{s}"
+  for: [{p: "def1NT", q: "(1NT) 2", s: "H"}, {p: "rev1NT", q: "(1NT) P 2", s: "H"}, {p: "def1NT", q: "(1NT) 2", s: "S"}, {p: "rev1NT", q: "(1NT) P 2", s: "S"}]
+  seq: "{q}{s}"
+  call: "3{s}"
+  cond: "{s} >= 2 and hld >= 11"
+  forcing: INV
+  meaning: "Fit face à une couleur 6e : invitation"
+  meaning_en: "Fit opposite a six-card suit: invitation"
+  status: infere
+- id: "{p}.2{s}.3{s}.4{s}"
+  for: [{p: "def1NT", q: "(1NT) 2", s: "H"}, {p: "rev1NT", q: "(1NT) P 2", s: "H"}, {p: "def1NT", q: "(1NT) 2", s: "S"}, {p: "rev1NT", q: "(1NT) P 2", s: "S"}]
+  seq: "{q}{s} 3{s}"
+  call: "4{s}"
+  cond: "hcp >= 12"
+  forcing: SO
+  meaning: "Accepte l'invitation"
+  meaning_en: "Accepts the invitation"
+  status: infere
 - id: gen.o4.2NT
   seq: "* * * 2NT"
   call: 3NT

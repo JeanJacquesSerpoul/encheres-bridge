@@ -144,3 +144,33 @@ func TestDefenceToRaisedWeakTwo(t *testing.T) {
 		}
 	}
 }
+
+// TestCompetitionAroundNotrump: responder goes on after his Rubensohl
+// transfer, and the partner of a 2M overcall over 1NT can raise.
+func TestCompetitionAroundNotrump(t *testing.T) {
+	rs := loadTestRules(t)
+	for name, c := range map[string]struct{ hand, seq, want string }{
+		"Texas ♠ 6e, manche":      {"KQJ765.65.A72.72", "1NT (2H) 3H 3S", "4S"},
+		"Texas ♠ 6e, faible":      {"QJ9765.65.972.72", "1NT (2H) 3H 3S", ""},
+		"Texas ♠ 5e : 3SA":        {"KQJ76.65.A72.972", "1NT (2H) 3H 3S", "3NT"},
+		"l'ouvreur corrige":       {"A95.K65.KQ72.KQ7", "1NT (2H) 3H 3S 3NT", "4S"},
+		"l'ouvreur laisse 3SA":    {"A9.KJ65.KQ72.KQ7", "1NT (2H) 3H 3S 3NT", "P"},
+		"Texas ♥ sur 2♠":          {"65.KQJ765.A72.72", "1NT (2S) 3D 3H", "4H"},
+		"Texas ♣ avec l'arrêt":    {"65.KJ7.Q72.AQ765", "1NT (2H) 2NT 3C", "3NT"},
+		"Texas ♣ sans l'arrêt":    {"K65.72.Q72.AQ765", "1NT (2H) 2NT 3C", "3H"},
+		"l'ouvreur a l'arrêt":     {"AQ7.KJ5.KJ72.K72", "1NT (2H) 2NT 3C 3H", "3NT"},
+		"l'ouvreur sans l'arrêt":  {"AQ75.65.AKJ2.K72", "1NT (2H) 2NT 3C 3H", "4C"},
+		"fit sur 2♠ : manche":     {"K72.A65.AKJ72.72", "(1NT) 2S", "4S"},
+		"fit sur 2♠ : invitation": {"K7.QJ65.KJ72.872", "(1NT) 2S", "3S"},
+		"fit en réveil":           {"K72.A65.AKJ72.72", "(1NT) P 2S", "4S"},
+	} {
+		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
+		got := ""
+		if r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, ""); r != nil {
+			got = r.CallText
+		}
+		if got != c.want {
+			t.Errorf("%s : %q, attendu %q", name, got, c.want)
+		}
+	}
+}

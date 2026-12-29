@@ -55879,6 +55879,350 @@
   "status": "infere"
  },
  {
+  "id": "rub.2H.3H.s.4S",
+  "seq": "1NT (2H) 3H 3S",
+  "call": "4S",
+  "cond": "S >= 6 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Majeure 6e, valeurs de manche",
+  "meaning_en": "Six-card major, game values",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.3D.s.4H",
+  "seq": "1NT (2S) 3D 3H",
+  "call": "4H",
+  "cond": "H >= 6 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Majeure 6e, valeurs de manche",
+  "meaning_en": "Six-card major, game values",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.3H.s.3NT",
+  "seq": "1NT (2H) 3H 3S",
+  "call": "3NT",
+  "cond": "S == 5 and hl >= 9",
+  "forcing": "NF",
+  "meaning": "5 cartes, manche : l'ouvreur choisit",
+  "meaning_en": "5 cards, game values: opener chooses",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.3D.s.3NT",
+  "seq": "1NT (2S) 3D 3H",
+  "call": "3NT",
+  "cond": "H == 5 and hl >= 9",
+  "forcing": "NF",
+  "meaning": "5 cartes, manche : l'ouvreur choisit",
+  "meaning_en": "5 cards, game values: opener chooses",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.3H.s.3NT.4S",
+  "seq": "1NT (2H) 3H 3S 3NT",
+  "call": "4S",
+  "cond": "S >= 3",
+  "forcing": "SO",
+  "meaning": "Fit 5-3 : manche en majeure",
+  "meaning_en": "5-3 fit: game in the major",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.3D.s.3NT.4H",
+  "seq": "1NT (2S) 3D 3H 3NT",
+  "call": "4H",
+  "cond": "H >= 3",
+  "forcing": "SO",
+  "meaning": "Fit 5-3 : manche en majeure",
+  "meaning_en": "5-3 fit: game in the major",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.2NT.s.3NT",
+  "seq": "1NT (2H) 2NT 3C",
+  "call": "3NT",
+  "cond": "hl >= 9 and stop('H')",
+  "forcing": "SO",
+  "meaning": "Valeurs de manche et l'arrêt : 3SA",
+  "meaning_en": "Game values and a stopper: 3NT",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.3C.s.3NT",
+  "seq": "1NT (2H) 3C 3D",
+  "call": "3NT",
+  "cond": "hl >= 9 and stop('H')",
+  "forcing": "SO",
+  "meaning": "Valeurs de manche et l'arrêt : 3SA",
+  "meaning_en": "Game values and a stopper: 3NT",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.2NT.s.3NT",
+  "seq": "1NT (2S) 2NT 3C",
+  "call": "3NT",
+  "cond": "hl >= 9 and stop('S')",
+  "forcing": "SO",
+  "meaning": "Valeurs de manche et l'arrêt : 3SA",
+  "meaning_en": "Game values and a stopper: 3NT",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.3C.s.3NT",
+  "seq": "1NT (2S) 3C 3D",
+  "call": "3NT",
+  "cond": "hl >= 9 and stop('S')",
+  "forcing": "SO",
+  "meaning": "Valeurs de manche et l'arrêt : 3SA",
+  "meaning_en": "Game values and a stopper: 3NT",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.2NT.s.3H",
+  "seq": "1NT (2H) 2NT 3C",
+  "call": "3H",
+  "cond": "hl >= 9",
+  "forcing": "F1",
+  "meaning": "Valeurs de manche sans l'arrêt : demande d'arrêt",
+  "meaning_en": "Game values without a stopper: asks for one",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "rub.2H.3C.s.3H",
+  "seq": "1NT (2H) 3C 3D",
+  "call": "3H",
+  "cond": "hl >= 9",
+  "forcing": "F1",
+  "meaning": "Valeurs de manche sans l'arrêt : demande d'arrêt",
+  "meaning_en": "Game values without a stopper: asks for one",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "rub.2S.2NT.s.3S",
+  "seq": "1NT (2S) 2NT 3C",
+  "call": "3S",
+  "cond": "hl >= 9",
+  "forcing": "F1",
+  "meaning": "Valeurs de manche sans l'arrêt : demande d'arrêt",
+  "meaning_en": "Game values without a stopper: asks for one",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "rub.2S.3C.s.3S",
+  "seq": "1NT (2S) 3C 3D",
+  "call": "3S",
+  "cond": "hl >= 9",
+  "forcing": "F1",
+  "meaning": "Valeurs de manche sans l'arrêt : demande d'arrêt",
+  "meaning_en": "Game values without a stopper: asks for one",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "rub.2H.2NT.s.3H.3NT",
+  "seq": "1NT (2H) 2NT 3C 3H",
+  "call": "3NT",
+  "cond": "stop('H')",
+  "forcing": "SO",
+  "meaning": "3SA avec l'arrêt",
+  "meaning_en": "3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.3C.s.3H.3NT",
+  "seq": "1NT (2H) 3C 3D 3H",
+  "call": "3NT",
+  "cond": "stop('H')",
+  "forcing": "SO",
+  "meaning": "3SA avec l'arrêt",
+  "meaning_en": "3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.2NT.s.3S.3NT",
+  "seq": "1NT (2S) 2NT 3C 3S",
+  "call": "3NT",
+  "cond": "stop('S')",
+  "forcing": "SO",
+  "meaning": "3SA avec l'arrêt",
+  "meaning_en": "3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.3C.s.3S.3NT",
+  "seq": "1NT (2S) 3C 3D 3S",
+  "call": "3NT",
+  "cond": "stop('S')",
+  "forcing": "SO",
+  "meaning": "3SA avec l'arrêt",
+  "meaning_en": "3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.2NT.s.3H.4C",
+  "seq": "1NT (2H) 2NT 3C 3H",
+  "call": "4C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Pas d'arrêt : retour à la mineure",
+  "meaning_en": "No stopper: back to the minor",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2H.3C.s.3H.4D",
+  "seq": "1NT (2H) 3C 3D 3H",
+  "call": "4D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Pas d'arrêt : retour à la mineure",
+  "meaning_en": "No stopper: back to the minor",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.2NT.s.3S.4C",
+  "seq": "1NT (2S) 2NT 3C 3S",
+  "call": "4C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Pas d'arrêt : retour à la mineure",
+  "meaning_en": "No stopper: back to the minor",
+  "status": "infere"
+ },
+ {
+  "id": "rub.2S.3C.s.3S.4D",
+  "seq": "1NT (2S) 3C 3D 3S",
+  "call": "4D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Pas d'arrêt : retour à la mineure",
+  "meaning_en": "No stopper: back to the minor",
+  "status": "infere"
+ },
+ {
+  "id": "def1NT.2H.4H",
+  "seq": "(1NT) 2H",
+  "call": "4H",
+  "cond": "H >= 2 and hld >= 13",
+  "forcing": "SO",
+  "meaning": "Fit face à une couleur 6e : manche",
+  "meaning_en": "Fit opposite a six-card suit: game",
+  "status": "infere"
+ },
+ {
+  "id": "rev1NT.2H.4H",
+  "seq": "(1NT) P 2H",
+  "call": "4H",
+  "cond": "H >= 2 and hld >= 13",
+  "forcing": "SO",
+  "meaning": "Fit face à une couleur 6e : manche",
+  "meaning_en": "Fit opposite a six-card suit: game",
+  "status": "infere"
+ },
+ {
+  "id": "def1NT.2S.4S",
+  "seq": "(1NT) 2S",
+  "call": "4S",
+  "cond": "S >= 2 and hld >= 13",
+  "forcing": "SO",
+  "meaning": "Fit face à une couleur 6e : manche",
+  "meaning_en": "Fit opposite a six-card suit: game",
+  "status": "infere"
+ },
+ {
+  "id": "rev1NT.2S.4S",
+  "seq": "(1NT) P 2S",
+  "call": "4S",
+  "cond": "S >= 2 and hld >= 13",
+  "forcing": "SO",
+  "meaning": "Fit face à une couleur 6e : manche",
+  "meaning_en": "Fit opposite a six-card suit: game",
+  "status": "infere"
+ },
+ {
+  "id": "def1NT.2H.3H",
+  "seq": "(1NT) 2H",
+  "call": "3H",
+  "cond": "H >= 2 and hld >= 11",
+  "forcing": "INV",
+  "meaning": "Fit face à une couleur 6e : invitation",
+  "meaning_en": "Fit opposite a six-card suit: invitation",
+  "status": "infere"
+ },
+ {
+  "id": "rev1NT.2H.3H",
+  "seq": "(1NT) P 2H",
+  "call": "3H",
+  "cond": "H >= 2 and hld >= 11",
+  "forcing": "INV",
+  "meaning": "Fit face à une couleur 6e : invitation",
+  "meaning_en": "Fit opposite a six-card suit: invitation",
+  "status": "infere"
+ },
+ {
+  "id": "def1NT.2S.3S",
+  "seq": "(1NT) 2S",
+  "call": "3S",
+  "cond": "S >= 2 and hld >= 11",
+  "forcing": "INV",
+  "meaning": "Fit face à une couleur 6e : invitation",
+  "meaning_en": "Fit opposite a six-card suit: invitation",
+  "status": "infere"
+ },
+ {
+  "id": "rev1NT.2S.3S",
+  "seq": "(1NT) P 2S",
+  "call": "3S",
+  "cond": "S >= 2 and hld >= 11",
+  "forcing": "INV",
+  "meaning": "Fit face à une couleur 6e : invitation",
+  "meaning_en": "Fit opposite a six-card suit: invitation",
+  "status": "infere"
+ },
+ {
+  "id": "def1NT.2H.3H.4H",
+  "seq": "(1NT) 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 12",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "rev1NT.2H.3H.4H",
+  "seq": "(1NT) P 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 12",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "def1NT.2S.3S.4S",
+  "seq": "(1NT) 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 12",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "rev1NT.2S.3S.4S",
+  "seq": "(1NT) P 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 12",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
   "id": "gen.o4.2NT",
   "seq": "* * * 2NT",
   "call": "3NT",

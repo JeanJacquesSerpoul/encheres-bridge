@@ -834,17 +834,17 @@ Pass Pass
 [South "-"]
 [Dealer "S"]
 [Vulnerable "EW"]
-[Deal "S:K4.AQJT.Q73.QJ93 T953.98.K94.A874 AQ76.K743.AJ85.6 J82.652.T62.KT52"]
+[Deal "S:Q864.KJ876.86.92 93.AQT4.AJT7.KQ3 JT75..K5432.8765 AK2.9532.Q9.AJT4"]
 [Scoring "MP"]
-[Declarer "S"]
+[Declarer "W"]
 [Contract "6H"]
 [Result ""]
 [Auction "S"]
-1NT {15-17 HL regulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 2-4-3-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 2-4-3-4.} Pass 2C {Stayman 4 reponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 14H (14 HL), 4-4-4-1. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 14 HCP (14 HL), 4-4-4-1.} Pass
-2H {Stayman : 4 cœurs. Ici 15H (15 HL), 2-4-3-4. | Stayman: 4 hearts. Here 15 HCP (15 HL), 2-4-3-4.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 14H (14 HL), 4-4-4-1. | Fit in opener's major, slam interest. Here 14 HCP (14 HL), 4-4-4-1.} Pass
-4H {Minimum ou pas de controle : conclusion. Ici 15H (15 HL), 2-4-3-4. | Minimum or no control: signoff. Here 15 HCP (15 HL), 2-4-3-4.} Pass 4NT {Apres un controle : Blackwood. Ici 14H (14 HL), 4-4-4-1. | After a control: Blackwood. Here 14 HCP (14 HL), 4-4-4-1.} Pass
-5D {4 ou 1 cle. Ici 15H (15 HL), 2-4-3-4. | 4 or 1 keycard. Here 15 HCP (15 HL), 2-4-3-4.} Pass 6H {Reponse 1 ou 4 cles : au plus une cle manque, petit chelem. Ici 14H (14 HL), 4-4-4-1. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 14 HCP (14 HL), 4-4-4-1.} Pass
-Pass {Contrat final atteint (defaut). Ici 15H (15 HL), 2-4-3-4. | Final contract reached (default). Here 15 HCP (15 HL), 2-4-3-4.} Pass
+Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (16 HL), 2-4-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (16 HL), 2-4-4-3.} Pass 2C {Stayman 4 réponses : majeure 4e, 7+ H (4333 : 12+ H). Ici 14H (14 HL), 3-4-2-4. | 4-response Stayman: 4-card major, 7+ HCP (4333: 12+ HCP). Here 14 HCP (14 HL), 3-4-2-4.}
+Pass 2H {Stayman : 4 cœurs. Ici 16H (16 HL), 2-4-4-3. | Stayman: 4 hearts. Here 16 HCP (16 HL), 2-4-4-3.} Pass 3S {Fit dans la majeure de l'ouvreur, espoir de chelem. Ici 14H (14 HL), 3-4-2-4. | Fit in opener's major, slam interest. Here 14 HCP (14 HL), 3-4-2-4.}
+Pass 4C {Maximum : contrôle dans la couleur (As, Roi, singleton ou chicane), le plus économique. Ici 16H (16 HL), 2-4-4-3. | Maximum: control in the suit (ace, king, singleton or void), the cheapest. Here 16 HCP (16 HL), 2-4-4-3.} Pass 4NT {Après un contrôle : Blackwood. Ici 14H (14 HL), 3-4-2-4. | After a control: Blackwood. Here 14 HCP (14 HL), 3-4-2-4.}
+Pass 5S {2 clés avec la Dame d'atout. Ici 16H (16 HL), 2-4-4-3. | 2 keycards with the trump queen. Here 16 HCP (16 HL), 2-4-4-3.} Pass 6H {Réponse 2 clés avec la Dame : au plus une clé manque, petit chelem. Ici 14H (14 HL), 3-4-2-4. | Answer 2 keycards with the queen: at most one keycard missing, small slam. Here 14 HCP (14 HL), 3-4-2-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 16H (16 HL), 2-4-4-3. | Final contract reached (default). Here 16 HCP (16 HL), 2-4-4-3.} Pass
 
 [Event "Entrainement Controles - Donne 44"]
 [Board "44"]

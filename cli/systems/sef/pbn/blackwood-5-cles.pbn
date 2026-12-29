@@ -1328,14 +1328,15 @@ Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 5-4-2-2. | Final contrac
 [South "-"]
 [Dealer "E"]
 [Vulnerable "EW"]
-[Deal "E:Q8.Q42.Q973.Q543 K72.J73.KJ65.K98 T6543.95.842.AT7 AJ9.AKT86.AT.J62"]
+[Deal "E:6.J86.JT9876.J73 KJT87.K974.2.Q94 5432.QT5.Q543.62 AQ9.A32.AK.AKT85"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "6H"]
+[Contract "6S"]
 [Result ""]
 [Auction "E"]
-Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 17H (18 HL), 3-5-2-3. | 5+ hearts, 12+ HCP. Here 17 HCP (18 HL), 3-5-2-3.}
-Pass 2C {Drury : soutien 3 atouts (ou 4 sans singleton), 11-12 HLD. Ici 11H (11 HL), 3-3-4-3. | Drury: 3-card support (or 4 without a singleton), 11-12 HLD. Here 11 HCP (11 HL), 3-3-4-3.} Pass 3NT {17-19 H régulier. Ici 17H (18 HL), 3-5-2-3. | 17-19 HCP balanced. Here 17 HCP (18 HL), 3-5-2-3.}
-Pass 4H {Vraie ouverture en face : manche. Ici 11H (11 HL), 3-3-4-3. | Real opening opposite: game. Here 11 HCP (11 HL), 3-3-4-3.} Pass 4NT {Réserves face à l'arrivée rapide : Blackwood. Ici 17H (18 HL), 3-5-2-3. | Extras opposite the fast arrival: Blackwood. Here 17 HCP (18 HL), 3-5-2-3.}
-Pass 5C {3 ou 0 clé. Ici 11H (11 HL), 3-3-4-3. | 3 or 0 keycards. Here 11 HCP (11 HL), 3-3-4-3.} Pass 6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 17H (18 HL), 3-5-2-3. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 17 HCP (18 HL), 3-5-2-3.}
-Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-3-4-3. | Final contract reached (default). Here 11 HCP (11 HL), 3-3-4-3.} Pass
+Pass Pass Pass 2D {Forcing de manche : 24+ HL, ou la manche à une levée près (9 levées de jeu avec une majeure longue, 10 avec une mineure longue) et 2 levées de défense. Ici 24H (24 HL), 3-3-2-5. | Game-forcing: 24+ HL, or game within one trick (9 playing tricks with a long major, 10 with a long minor) and 2 defensive tricks. Here 24 HCP (24 HL), 3-3-2-5.}
+Pass 2H {Pas d'As : 0-7 H, ou 8+ H avec une courte. Ici 9H (10 HL), 5-4-1-3. | No aces: 0-7 HCP, or 8+ HCP with a short suit. Here 9 HCP (10 HL), 5-4-1-3.} Pass 2NT {Redemande par défaut, souvent régulière. Ici 24H (24 HL), 3-3-2-5. | Default rebid, often balanced. Here 24 HCP (24 HL), 3-3-2-5.}
+Pass 3H {Texas ♠, sans minimum de points. Ici 9H (10 HL), 5-4-1-3. | Texas ♠, no point minimum. Here 9 HCP (10 HL), 5-4-1-3.} Pass 3S {Rectification : fit par 3 cartes ou plus. Ici 24H (24 HL), 3-3-2-5. | Correction: a fit of three cards or more. Here 24 HCP (24 HL), 3-3-2-5.}
+Pass 4NT {Fit et 9+ HL : Blackwood. Ici 9H (10 HL), 5-4-1-3. | Fit and 9+ HL: Blackwood. Here 9 HCP (10 HL), 5-4-1-3.} Pass 5D {4 ou 1 clé. Ici 24H (24 HL), 3-3-2-5. | 4 or 1 keycard. Here 24 HCP (24 HL), 3-3-2-5.}
+Pass 6S {Réponse 1 ou 4 clés : au plus une clé manque, petit chelem. Ici 9H (10 HL), 5-4-1-3. | Answer 1 or 4 keycards: at most one keycard missing, small slam. Here 9 HCP (10 HL), 5-4-1-3.} Pass Pass {Contrat final atteint (défaut). Ici 24H (24 HL), 3-3-2-5. | Final contract reached (default). Here 24 HCP (24 HL), 3-3-2-5.}
+Pass

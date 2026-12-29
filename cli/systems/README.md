@@ -6,7 +6,7 @@ Chaque système d'enchères est un dossier, que l'on choisit dans **Réglages �
 systems/
   index.json            la liste des systèmes proposés, avec leur nom
   sef/                  le SEF 2024, système par défaut
-    rules.yaml          ses règles : 1 189 une fois les modèles for: expansés
+    rules.yaml          ses règles : plus de 3 700 une fois les modèles for: expansés
     rules.pdf           leur description en PDF (bouton ? des Réglages)
     rules.en.pdf        la même, en anglais
     pbn/                ses donnes thématiques : index.json et fichiers .pbn

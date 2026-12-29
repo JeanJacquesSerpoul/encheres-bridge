@@ -3,8 +3,8 @@
 ## Le problème et l'approche
 
 Les enchères sont aujourd'hui calculées **dans le navigateur** par un moteur Go
-compilé en WebAssembly ([cli/bids.wasm](cli/bids.wasm), 4,5 Mo) lisant les règles
-YAML d'un système ([cli/systems/sef/rules.yaml](cli/systems/sef/rules.yaml),
+compilé en WebAssembly ([cli/bids.wasm](../cli/bids.wasm), 4,5 Mo) lisant les règles
+YAML d'un système ([cli/systems/sef/rules.yaml](../cli/systems/sef/rules.yaml),
 280 Ko). Le moteur, sa référence Python, ses PDF, ses données de test et ses
 générateurs forment un écosystème de ~14 Mo ; ses enchères de compétition
 s'arrêtent souvent au passe par défaut ; et toute la page en dépend.
@@ -36,7 +36,7 @@ Trois conséquences à assumer :
 
 ### Ce qui part
 
-`POST /api/chat` d'openrouter_proxy ([openrouter_proxy/internal/handler/chat.go](openrouter_proxy/internal/handler/chat.go))
+`POST /api/chat` d'openrouter_proxy ([openrouter_proxy/internal/handler/chat.go](../openrouter_proxy/internal/handler/chat.go))
 — `{ text, model }` → `{ success, response, model, usage }`. Le corps accepte en
 plus `image`, `pdf`, `provider` ; `DisallowUnknownFields` interdit tout autre
 champ. Aucun mode JSON structuré n'est disponible : la sortie est du **texte
@@ -83,7 +83,7 @@ toujours la **notation standard**.
 ### Ce qui est écrit dans le fichier
 
 Après `[Deal]`, dans le même bloc, **sans ligne vide** (le client découpe les
-fichiers sur les lignes vides, [splitPbnGames](cli/app.js:1645)) :
+fichiers sur les lignes vides, [splitPbnGames](../cli/app.js:1645)) :
 
 ```
 [Dealer "N"]
@@ -101,7 +101,7 @@ Pass
 Pass
 ```
 
-Le format de référence du dépôt ([docs/pbn.txt](docs/pbn.txt) § 3.5) définit une
+Le format de référence du dépôt ([docs/pbn.txt](../docs/pbn.txt) § 3.5) définit une
 convention d'annotation **standard** par tags `[Note "1:…"]` et références
 `=1=` sur les appels. Elle est plus interopérable que la ligne `%`, mais elle est
 plus verbeuse et impose un compteur. **Le validateur la lira aussi** s'il la
@@ -146,7 +146,7 @@ eux-mêmes.
 - `readAuction` tolère l'absence de section, une section mal formée, une ligne
   vide au milieu (refus), les remarques `%` alors que le bloc en porte déjà en
   tête (`% Titre-FR:` des fichiers thématiques ne doit pas être pris pour un
-  commentaire d'appel — [pbnTitles](cli/app.js:1270) reste le seul à les lire).
+  commentaire d'appel — [pbnTitles](../cli/app.js:1270) reste le seul à les lire).
 - `writeAuction` **remplace** une section existante au lieu de s'ajouter : un
   second clic ne doit pas empiler deux `[Auction]`.
 - `fingerprint(block)` = `donneur | vulnérabilité | Deal canonicalisé`. La
@@ -159,15 +159,15 @@ eux-mêmes.
 - `parseCall`, `callToken`, `detectConvention`, `isLegal`, `isAuctionComplete`,
   `contract(auction)`, `declarer(auction)`, `doubled(auction)`.
 - `hPoints(hand)` — déjà présent côté client sous le nom
-  [handHCP](cli/app.js:2357), à déplacer ici ;
+  [handHCP](../cli/app.js:2357), à déplacer ici ;
 - `hlPoints(hand)`, `handType(hand)` — portage de
-  [engine/features.go](engine/features.go), vérifié par les vecteurs de L1 ;
+  [engine/features.go](../engine/features.go), vérifié par les vecteurs de L1 ;
 - `analyzeHand(hand)` → `{ h_points, hl_points, type }`.
 
 ### L4 — Action « Afficher les enchères »
 
-Dans [cli/app.js](cli/app.js), remplace [simulate](cli/app.js:4878) et supprime
-[scheduleAutoBid](cli/app.js:3115) et [autoBidAllowed](cli/app.js:3108).
+Dans [cli/app.js](../cli/app.js), remplace [simulate](../cli/app.js:4878) et supprime
+[scheduleAutoBid](../cli/app.js:3115) et [autoBidAllowed](../cli/app.js:3108).
 
 - Aucun calcul automatique : ni au chargement, ni après un tirage, un
   déplacement de carte ou un changement de langue.
@@ -177,8 +177,8 @@ Dans [cli/app.js](cli/app.js), remplace [simulate](cli/app.js:4878) et supprime
   IA répond ; sinon il est éteint, avec la raison en clair sous lui.
 - Le résultat est mis en forme **dans le même objet** que celui que rendait le
   moteur (`dealer`, `vulnerable`, `hands`, `auction`, `contract`, `declarer`,
-  `doubled`) : [renderResult](cli/app.js:4402), [renderTrainTable](cli/app.js:5220)
-  et [parSetDeal](cli/par.js) continuent de fonctionner sans être réécrits.
+  `doubled`) : [renderResult](../cli/app.js:4402), [renderTrainTable](../cli/app.js:5220)
+  et [parSetDeal](../cli/par.js) continuent de fonctionner sans être réécrits.
 - `auction[].trace` disparaît (le moteur seul traçait un arbre) ;
   `auction[].comment` prend sa place.
 
@@ -200,7 +200,7 @@ l'analyse est ce qui a été demandé ; si ce risque gêne, la variante est de
 
 ### L6 — Réglages
 
-[index.html](cli/index.html) : retrait de `#rules-system`, `#rules-help`, de la
+[index.html](../cli/index.html) : retrait de `#rules-system`, `#rules-help`, de la
 fenêtre PDF (`#rules-pdf-dialog`) et des trois lignes d'état du moteur
 (`#health-dot`, `#health-text`, `#app-version`, `#engine-error`,
 `#engine-loading`).
@@ -210,7 +210,7 @@ Ajout, autour du serveur IA unique :
 | Champ | Clé `localStorage` |
 |---|---|
 | Serveur IA (local/distant + URL) | `ia.mode`, `ia.local`, `ia.remote` *(existants)* |
-| Modèle de reconnaissance des cartes | `ia.model` *(nouveau ; remplace la constante [IA_MODEL](cli/app.js:3706))* |
+| Modèle de reconnaissance des cartes | `ia.model` *(nouveau ; remplace la constante [IA_MODEL](../cli/app.js:3706))* |
 | Modèle d'enchères | `bids.model` *(nouveau)* |
 | Fin du prompt d'enchères | `bids.bidSystem` *(nouveau)* |
 | Reconnaissance par photo (boutons appareil photo) | `ia.enabled` *(existant, ne cache plus le serveur)* |
@@ -220,11 +220,11 @@ n'est plus masqué par la case photo : les enchères en dépendent aussi.
 
 ### L7 — Affichage du résultat
 
-- Chaque main reçoit `analyzeHand` (L3) côté client : [handHTML](cli/app.js:1955)
-  et [renderTrainTable](cli/app.js:5224) ne changent pas de forme.
+- Chaque main reçoit `analyzeHand` (L3) côté client : [handHTML](../cli/app.js:1955)
+  et [renderTrainTable](../cli/app.js:5224) ne changent pas de forme.
 - Le commentaire d'un appel n'est **plus écrit dans la liste** : l'icône d'arbre
   de décision, qui dépliait la trace du moteur, déplie désormais la ligne `%`
-  rattachée à cet appel. [decisionTreeHTML](cli/app.js:5290) et
+  rattachée à cet appel. [decisionTreeHTML](../cli/app.js:5290) et
   `commentsTree` sont remplacés par un rendu de commentaire.
 - L'entraînement garde son verdict « enchère attendue + explication » : c'est
   tout l'intérêt de l'exercice.
@@ -241,12 +241,12 @@ n'est plus masqué par la case photo : les enchères en dépendent aussi.
 
 ### L9 — Entraînement
 
-- [drawPracticePBN](cli/app.js:5520) : la branche `random` disparaît
+- [drawPracticePBN](../cli/app.js:5520) : la branche `random` disparaît
   (`bids.trainSource` valant `random` retombe sur `all`).
-- [pickThemedBlock](cli/app.js) ne retient que les blocs dont la section
+- [pickThemedBlock](../cli/app.js) ne retient que les blocs dont la section
   `[Auction]` est complète, valide et concordante avec la donne. Un thème sans
   aucune donne enrichie le dit clairement.
-- [newTrainTable](cli/app.js:5553) n'appelle plus le moteur : l'objet `result`
+- [newTrainTable](../cli/app.js:5553) n'appelle plus le moteur : l'objet `result`
   est construit avec `cli/bids.js` depuis l'enchère enregistrée.
 - `declaringSeat` (main tirée dans le camp du déclarant) fonctionne sur le
   contrat calculé localement, sans changement.
@@ -277,12 +277,12 @@ avec la clé, `ALLOWED_MODELS` contenant le modèle d'enchères).
 
 `serve.py` : sert `cli/` sur `localhost:9015`, pose `Cross-Origin-Opener-Policy`,
 `Cross-Origin-Embedder-Policy` et `Cache-Control: no-cache` (ce que faisait
-[serve/main.go](serve/main.go)). `run.ps1`, `run.sh` et `run-macos.command`
+[serve/main.go](../serve/main.go)). `run.ps1`, `run.sh` et `run-macos.command`
 l'appellent et vérifient la présence de Python au lieu de Go ; l'option
 `-ForceWasm` disparaît, `-Port` et `-NoBrowser` restent.
 
 *Simplification possible :* `python -m http.server` seul, l'isolation étant déjà
-assurée par [cli/coi-serviceworker.js](cli/coi-serviceworker.js) au prix d'un
+assurée par [cli/coi-serviceworker.js](../cli/coi-serviceworker.js) au prix d'un
 rechargement à la première visite. Le serveur dédié évite ce rechargement.
 
 ### L12 — Suppression de l'ancien moteur
@@ -304,7 +304,7 @@ Conservés : `docs/pbn.txt` (format de référence), `cli/par.js` et le solveur 
 (le PAR ne dépend pas du moteur), `openrouter_proxy/`, `tools/tutorial/`.
 
 À ajuster : `.gitignore` (entrées `bids`, `bids.exe`, `cli/bids_wasm_bin.js`)
-et [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) — la section **yaml.v3**
+et [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md) — la section **yaml.v3**
 tombe avec le moteur, celle de **DDS** reste.
 
 ### L13 — CI
@@ -319,7 +319,7 @@ tombe avec le moteur, celle de **DDS** reste.
 
 ### L14 — Documentation
 
-- [README.md](README.md) : « Le moteur dans la page » devient « Le serveur IA
+- [README.md](../README.md) : « Le moteur dans la page » devient « Le serveur IA
   d'enchères » ; « Voir les enchères », « S'entraîner », « Ce que le navigateur
   retient », « Reconnaissance des cartes par photo », « Tests », « Structure du
   projet », « Démarrage » (prérequis : Python, plus Go) et « Hébergement
@@ -327,9 +327,9 @@ tombe avec le moteur, celle de **DDS** reste.
   repris. « Audit du par » et « Format de la réponse du moteur » disparaissent,
   remplacés par la description du prompt, du format `[Auction]` et de
   l'empreinte.
-- Aide intégrée d'[index.html](cli/index.html) (42 mentions du moteur ou du
+- Aide intégrée d'[index.html](../cli/index.html) (42 mentions du moteur ou du
   système) et `TUTORIAL_STEPS` (129 mentions dans
-  [app.js](cli/app.js)) réécrits.
+  [app.js](../cli/app.js)) réécrits.
 - **Captures du tutoriel** (`cli/tutorial/{fr,en}/01..16.jpg`, 32 fichiers) :
   à reprendre, l'interface change visiblement. À lancer après les lots L4 à L9.
 

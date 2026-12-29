@@ -1,6 +1,6 @@
 # engine_bids — moteur d'enchères SEF 2024
 
-Règles d'enchères du système SEF 2024 (1 189 règles après expansion), deux moteurs qui les appliquent (Python et JavaScript), et un programme qui lit un fichier PBN et sort les enchères d'une donne en JSON.
+Règles d'enchères du système SEF 2024 (plus de 3 700 règles après expansion), deux moteurs qui les appliquent (Python et JavaScript), et un programme qui lit un fichier PBN et sort les enchères d'une donne en JSON.
 
 ## Fichiers
 
@@ -8,7 +8,7 @@ Règles d'enchères du système SEF 2024 (1 189 règles après expansion), deux 
 |---|---|
 | [`../../cli/systems/sef/rules.yaml`](../../cli/systems/sef/rules.yaml) | **Source unique des règles** : c'est le seul fichier de règles à modifier. Il vit dans le client web, où le moteur Go/WASM de la page le lit à chaque chargement |
 | [`../../engine/testdata/systems/sef/`](../../engine/testdata/systems/sef/) `rules.json` | Règles expansées, générées depuis le YAML |
-| `…/systems/sef/tests.json` | Cas de test de référence (9 572 cas), générés depuis le YAML ; rejoués aussi par le moteur Go (`engine/rules_test.go`) |
+| `…/systems/sef/tests.json` | Cas de test de référence (9 888 cas), générés depuis le YAML ; rejoués aussi par le moteur Go (`engine/rules_test.go`) |
 | `sef_rules.py` | Moteur de référence (Python) et outil de validation, d'export et de test |
 | `sef_engine.js` | Second moteur (Node.js), écrit d'après la spécification seule ; rejoue `tests.json` |
 | `pbn_auction.py` | Lit un fichier PBN et sort la séquence d'enchères d'une donne en JSON ; le moteur Go de l'application en est le portage |

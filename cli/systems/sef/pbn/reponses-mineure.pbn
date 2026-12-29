@@ -12,11 +12,12 @@
 [Deal "S:AJT3.K.AK42.KJ53 64.AT6.Q8.AT9876 KQ2.J987532.9.Q4 9875.Q4.JT7653.2"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "5H"]
 [Result ""]
 [Auction "S"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 19H (18 HL), 4-1-4-4. | Longest minor (4-4: 1♦). Here 19 HCP (18 HL), 4-1-4-4.} Pass 4H {Naturel, 7-8 cartes, semi-barrage, 10 H max. Ici 8H (8 HL), 3-7-1-2. | Natural, 7-8 cards, semi-preempt, 10 HCP max. Here 8 HCP (8 HL), 3-7-1-2.} Pass
-Pass {Contrat final atteint (defaut). Ici 19H (18 HL), 4-1-4-4. | Final contract reached (default). Here 19 HCP (18 HL), 4-1-4-4.} Pass
+4NT {Ouverture forte face au semi-barrage : Blackwood. Ici 19H (18 HL), 4-1-4-4. | Strong opening opposite the semi-preempt: Blackwood. Here 19 HCP (18 HL), 4-1-4-4.} Pass 5C {3 ou 0 clé. Ici 8H (8 HL), 3-7-1-2. | 3 or 0 keycards. Here 8 HCP (8 HL), 3-7-1-2.} Pass
+5H {Deux clés manquent : on s'arrête à 5. Ici 19H (18 HL), 4-1-4-4. | Two keycards missing: stop at 5. Here 19 HCP (18 HL), 4-1-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 3-7-1-2. | Final contract reached (default). Here 8 HCP (8 HL), 3-7-1-2.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 2"]
 [Board "2"]
@@ -64,12 +65,13 @@ Pass {Minimum. Ici 13H (12 HL), 4-3-1-5. | Minimum. Here 13 HCP (12 HL), 4-3-1-5
 [Deal "S:KT.KJ53.AT7.Q876 97.42.KJ98532.94 AQ8652.T97..AKJ5 J43.AQ86.Q64.T32"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4S"]
+[Contract "6S"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 2-4-3-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 2-4-3-4.} Pass 2S {6 cartes, 16+ HL : proposition de chelem. Ici 14H (16 HL), 6-3-0-4. | 6 cards, 16+ HL: slam try. Here 14 HCP (16 HL), 6-3-0-4.} Pass
 3NT {Sans fit majeur : 3SA (suites de chelem non codees). Ici 13H (13 HL), 2-4-3-4. | No major fit: 3NT (slam continuations not coded). Here 13 HCP (13 HL), 2-4-3-4.} Pass 4S {Manche dans la majeure. Ici 14H (16 HL), 6-3-0-4. | Game in the major. Here 14 HCP (16 HL), 6-3-0-4.} Pass
-Pass {Contrat final atteint (defaut). Ici 13H (13 HL), 2-4-3-4. | Final contract reached (default). Here 13 HCP (13 HL), 2-4-3-4.} Pass
+4NT {Fit face à la réponse à saut (16+) : Blackwood. Ici 13H (13 HL), 2-4-3-4. | Fit opposite the jump response (16+): Blackwood. Here 13 HCP (13 HL), 2-4-3-4.} Pass 5NT {2 clés (ou 4) et une chicane. Ici 14H (16 HL), 6-3-0-4. | 2 keycards (or 4) and a void. Here 14 HCP (16 HL), 6-3-0-4.} Pass
+6S {Petit chelem (ou pas de palier de 5 disponible). Ici 13H (13 HL), 2-4-3-4. | Small slam (or no 5-level available). Here 13 HCP (13 HL), 2-4-3-4.} Pass Pass {Contrat final atteint (défaut). Ici 14H (16 HL), 6-3-0-4. | Final contract reached (default). Here 14 HCP (16 HL), 6-3-0-4.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 5"]
 [Board "5"]
@@ -255,11 +257,12 @@ Pass {Pas de manche. Ici 13H (12 HL), 3-2-4-4. | No game. Here 13 HCP (12 HL), 3
 [Deal "S:AKJ.2.T53.AKJ954 842.AKT64.J4.T62 6.QJ98753.A9.Q83 QT9753..KQ8762.7"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "5H"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 16H (18 HL), 3-1-3-6. | Longest minor (3-3: 1♣). Here 16 HCP (18 HL), 3-1-3-6.} Pass 4H {Naturel, 7-8 cartes, semi-barrage, 10 H max. Ici 9H (12 HL), 1-7-2-3. | Natural, 7-8 cards, semi-preempt, 10 HCP max. Here 9 HCP (12 HL), 1-7-2-3.} Pass
-Pass {Contrat final atteint (defaut). Ici 16H (18 HL), 3-1-3-6. | Final contract reached (default). Here 16 HCP (18 HL), 3-1-3-6.} Pass
+4NT {Ouverture forte face au semi-barrage : Blackwood. Ici 16H (18 HL), 3-1-3-6. | Strong opening opposite the semi-preempt: Blackwood. Here 16 HCP (18 HL), 3-1-3-6.} Pass 5D {4 ou 1 clé. Ici 9H (12 HL), 1-7-2-3. | 4 or 1 keycard. Here 9 HCP (12 HL), 1-7-2-3.} Pass
+5H {Deux clés manquent : on s'arrête à 5. Ici 16H (18 HL), 3-1-3-6. | Two keycards missing: stop at 5. Here 16 HCP (18 HL), 3-1-3-6.} Pass Pass {Contrat final atteint (défaut). Ici 9H (12 HL), 1-7-2-3. | Final contract reached (default). Here 9 HCP (12 HL), 1-7-2-3.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 16"]
 [Board "16"]
@@ -431,12 +434,13 @@ Pass {Contrat final atteint (defaut). Ici 13H (13 HL), 3-3-3-4. | Final contract
 [Deal "S:A754.T8.Q72.AK97 QJT8.9.K9654.T63 2.AKJ6532.AJ.J54 K963.Q74.T83.Q82"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "6H"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 4-2-3-4. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 4-2-3-4.} Pass 2H {6 cartes, 16+ HL : proposition de chelem. Ici 14H (16 HL), 1-7-2-3. | 6 cards, 16+ HL: slam try. Here 14 HCP (16 HL), 1-7-2-3.} Pass
 3NT {Sans fit majeur : 3SA (suites de chelem non codees). Ici 13H (13 HL), 4-2-3-4. | No major fit: 3NT (slam continuations not coded). Here 13 HCP (13 HL), 4-2-3-4.} Pass 4H {Manche dans la majeure. Ici 14H (16 HL), 1-7-2-3. | Game in the major. Here 14 HCP (16 HL), 1-7-2-3.} Pass
-Pass {Contrat final atteint (defaut). Ici 13H (13 HL), 4-2-3-4. | Final contract reached (default). Here 13 HCP (13 HL), 4-2-3-4.} Pass
+4NT {Fit face à la réponse à saut (16+) : Blackwood. Ici 13H (13 HL), 4-2-3-4. | Fit opposite the jump response (16+): Blackwood. Here 13 HCP (13 HL), 4-2-3-4.} Pass 5C {3 ou 0 clé. Ici 14H (16 HL), 1-7-2-3. | 3 or 0 keycards. Here 14 HCP (16 HL), 1-7-2-3.} Pass
+6H {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 13H (13 HL), 4-2-3-4. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 13 HCP (13 HL), 4-2-3-4.} Pass Pass {Contrat final atteint (défaut). Ici 14H (16 HL), 1-7-2-3. | Final contract reached (default). Here 14 HCP (16 HL), 1-7-2-3.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 26"]
 [Board "26"]
@@ -449,12 +453,13 @@ Pass {Contrat final atteint (defaut). Ici 13H (13 HL), 4-2-3-4. | Final contract
 [Deal "S:2.KJ2.A764.KQJ94 Q987.98763.K9.A7 AKJT543.A5.Q5.62 6.QT4.JT832.T853"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4S"]
+[Contract "6S"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 1-3-4-5. | Longest minor (3-3: 1♣). Here 14 HCP (15 HL), 1-3-4-5.} Pass 2S {6 cartes, 16+ HL : proposition de chelem. Ici 14H (17 HL), 7-2-2-2. | 6 cards, 16+ HL: slam try. Here 14 HCP (17 HL), 7-2-2-2.} Pass
 3NT {Sans fit majeur : 3SA (suites de chelem non codees). Ici 14H (15 HL), 1-3-4-5. | No major fit: 3NT (slam continuations not coded). Here 14 HCP (15 HL), 1-3-4-5.} Pass 4S {Manche dans la majeure. Ici 14H (17 HL), 7-2-2-2. | Game in the major. Here 14 HCP (17 HL), 7-2-2-2.} Pass
-Pass {Contrat final atteint (defaut). Ici 14H (15 HL), 1-3-4-5. | Final contract reached (default). Here 14 HCP (15 HL), 1-3-4-5.} Pass
+4NT {Fit face à la réponse à saut (16+) : Blackwood. Ici 14H (15 HL), 1-3-4-5. | Fit opposite the jump response (16+): Blackwood. Here 14 HCP (15 HL), 1-3-4-5.} Pass 5C {3 ou 0 clé. Ici 14H (17 HL), 7-2-2-2. | 3 or 0 keycards. Here 14 HCP (17 HL), 7-2-2-2.} Pass
+6S {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 14H (15 HL), 1-3-4-5. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 14 HCP (15 HL), 1-3-4-5.} Pass Pass {Contrat final atteint (défaut). Ici 14H (17 HL), 7-2-2-2. | Final contract reached (default). Here 14 HCP (17 HL), 7-2-2-2.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 27"]
 [Board "27"]
@@ -572,12 +577,13 @@ Pass {Contrat final atteint (defaut). Ici 14H (14 HL), 4-3-3-3. | Final contract
 [Deal "S:2.K87.A8754.AQJ4 T63.Q5432.T.9652 AK8754.AJ6.J93.K QJ9.T9.KQ62.T873"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4S"]
+[Contract "6S"]
 [Result ""]
 [Auction "S"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 1-3-5-4. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 1-3-5-4.} Pass 2S {6 cartes, 16+ HL : proposition de chelem. Ici 16H (17 HL), 6-3-3-1. | 6 cards, 16+ HL: slam try. Here 16 HCP (17 HL), 6-3-3-1.} Pass
 3NT {Sans fit majeur : 3SA (suites de chelem non codees). Ici 14H (14 HL), 1-3-5-4. | No major fit: 3NT (slam continuations not coded). Here 14 HCP (14 HL), 1-3-5-4.} Pass 4S {Manche dans la majeure. Ici 16H (17 HL), 6-3-3-1. | Game in the major. Here 16 HCP (17 HL), 6-3-3-1.} Pass
-Pass {Contrat final atteint (defaut). Ici 14H (14 HL), 1-3-5-4. | Final contract reached (default). Here 14 HCP (14 HL), 1-3-5-4.} Pass
+4NT {Fit face à la réponse à saut (16+) : Blackwood. Ici 14H (14 HL), 1-3-5-4. | Fit opposite the jump response (16+): Blackwood. Here 14 HCP (14 HL), 1-3-5-4.} Pass 5C {3 ou 0 clé. Ici 16H (17 HL), 6-3-3-1. | 3 or 0 keycards. Here 16 HCP (17 HL), 6-3-3-1.} Pass
+6S {Réponse 0 ou 3 clés : au plus une clé manque, petit chelem. Ici 14H (14 HL), 1-3-5-4. | Answer 0 or 3 keycards: at most one keycard missing, small slam. Here 14 HCP (14 HL), 1-3-5-4.} Pass Pass {Contrat final atteint (défaut). Ici 16H (17 HL), 6-3-3-1. | Final contract reached (default). Here 16 HCP (17 HL), 6-3-3-1.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 34"]
 [Board "34"]

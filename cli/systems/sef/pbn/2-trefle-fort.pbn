@@ -272,8 +272,8 @@ Pass Pass
 [Result ""]
 [Auction "S"]
 2C {2T fort indetermine, ici main reguliere de 22H. | Strong catch-all 2C, here a balanced hand with 22 HCP.} Pass 2D {Relais obligatoire, quelle que soit la force : ici 14H. | Compulsory relay, whatever the strength: 14 HCP here.} Pass
-2NT {22-23 HL regulier, non forcing : les suites sont celles de l'ouverture de 2SA. | 22-23 HL balanced, non-forcing: continuations as over a 2NT opening.} Pass 6NT {14 HL regulier, sans majeure 4e : 22 + 14 = 36, le petit chelem. | 14 HL balanced, no 4-card major: 22 + 14 = 36, small slam.} Pass
-Pass Pass
+2NT {22-23 HL regulier, non forcing : les suites sont celles de l'ouverture de 2SA. | 22-23 HL balanced, non-forcing: continuations as over a 2NT opening.} Pass 5NT {14+ HL régulier : proposition de grand chelem. Ici 14H (14 HL), 3-3-3-4. | 14+ HL balanced: grand-slam invitation. Here 14 HCP (14 HL), 3-3-3-4.} Pass
+6NT {Minimum : petit chelem. Ici 22H (22 HL), 3-3-4-3. | Minimum: small slam. Here 22 HCP (22 HL), 3-3-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 3-3-3-4. | Final contract reached (default). Here 14 HCP (14 HL), 3-3-3-4.} Pass
 
 [Event "Entrainement 2 Trefle fort indetermine - Donne 16"]
 [Board "16"]
@@ -1038,13 +1038,12 @@ Pass Pass {Contrat final atteint (défaut). Ici 7H (8 HL), 4-2-2-5. | Final cont
 [Deal "N:985.QJ8.KQJ76.52 QT3.T7542.T84.98 A6.AK.A93.AQT743 KJ742.963.52.KJ6"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "6NT"]
+[Contract "4NT"]
 [Result ""]
 [Auction "N"]
 Pass Pass 2C {Fort indéterminé : majeure 6e (8-8½ levées de jeu, 2 levées de défense) ou 5e (21-23 HL), 7 belles cartes, bicolore majeur de 3 perdantes, ou 22-23 HL (semi-)régulier. Ici 21H (22 HL), 2-2-3-6. | Strong, undefined: 6-card major (8-8½ playing tricks, 2 defensive tricks) or 5-card major (21-23 HL), 7 good cards, major two-suiter with 3 losers, or (semi-)balanced 22-23 HL. Here 21 HCP (22 HL), 2-2-3-6.} Pass
 2D {Relais obligatoire. Ici 9H (10 HL), 3-3-5-2. | Compulsory relay. Here 9 HCP (10 HL), 3-3-5-2.} Pass 2NT {22-23 HL (semi-)régulier, majeure 5e possible (suites comme sur 2SA). Ici 21H (22 HL), 2-2-3-6. | 22-23 HL (semi-)balanced, possibly a 5-card major (continuations as over 2NT). Here 21 HCP (22 HL), 2-2-3-6.} Pass
-4NT {10 HL régulier : proposition de petit chelem. Ici 9H (10 HL), 3-3-5-2. | 10 HL balanced: small-slam invitation. Here 9 HCP (10 HL), 3-3-5-2.} Pass 6NT {Maximum : accepte. Ici 21H (22 HL), 2-2-3-6. | Maximum: accepts. Here 21 HCP (22 HL), 2-2-3-6.} Pass
-Pass {Contrat final atteint (défaut). Ici 9H (10 HL), 3-3-5-2. | Final contract reached (default). Here 9 HCP (10 HL), 3-3-5-2.} Pass
+4NT {10 HL régulier : proposition de petit chelem. Ici 9H (10 HL), 3-3-5-2. | 10 HL balanced: small-slam invitation. Here 9 HCP (10 HL), 3-3-5-2.} Pass Pass {Minimum. Ici 21H (22 HL), 2-2-3-6. | Minimum. Here 21 HCP (22 HL), 2-2-3-6.} Pass
 
 [Event "Entrainement 2 Trefle fort indetermine - Donne 58"]
 [Board "58"]

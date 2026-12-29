@@ -42,6 +42,30 @@ type matchResult struct {
 	// Rule is the new rules' choice at the first call where the tables part
 	// ("" for a default pass).
 	Rule string `json:"rule"`
+	// Gap is the old rules' forcing bid left to play doubled, "" if none: the
+	// partner passed for want of a rule, so the gain is a hole in the old
+	// rules, not a merit of the new ones (see passedOut).
+	Gap string `json:"gap,omitempty"`
+}
+
+// passedOut is the rule of the final contract when it is a forcing bid that
+// the old rules' pair let play doubled: a Stayman or a transfer doubled for
+// the lead, that its opener passes because no rule covers the double. ""
+// otherwise.
+func passedOut(calls []SeatCall, was int) string {
+	contract, declarer, doubled := finalContract(calls)
+	if declarer < 0 || !contract.IsBid() || !doubled || sideOf(declarer) != was {
+		return ""
+	}
+	for i := len(calls) - 1; i >= 0; i-- {
+		if c := calls[i]; c.Call.IsBid() {
+			if c.Rule != nil && forcingKinds[c.Rule.Forcing] {
+				return c.Rule.ID
+			}
+			return ""
+		}
+	}
+	return ""
 }
 
 // playMatch plays one deal at both tables; ok is false when they bid alike.
@@ -58,6 +82,9 @@ func playMatch(b *benchDeal, d *Deal, was, now *RuleSet) (m matchResult, ok bool
 	}
 	m = matchResult{Board: b.ID, PBN: b.Deal, NS: ns.Auction, EW: ew.Auction,
 		ScoreNS: ns.Score, ScoreEW: ew.Score, IMP: imps(ns.Score - ew.Score)}
+	if m.Gap = passedOut(nsCalls, 1); m.Gap == "" {
+		m.Gap = passedOut(ewCalls, 0)
+	}
 	for i := range min(len(nsCalls), len(ewCalls)) {
 		if nsCalls[i].Call == ewCalls[i].Call {
 			continue
@@ -122,10 +149,13 @@ func (y *matchTally) add(imp int) {
 // describeMatch: the total and its standard error (that of a sum over all the
 // deals, the ones bid alike counting for zero), then the rules behind it.
 func describeMatch(name string, deals int, results []matchResult) string {
-	var total matchTally
+	var total, gaps matchTally
 	byRule := map[string]*matchTally{}
 	for _, m := range results {
 		total.add(m.IMP)
+		if m.Gap != "" {
+			gaps.add(m.IMP)
+		}
 		id := m.Rule
 		if id == "" {
 			id = "(passe par défaut)"
@@ -141,6 +171,10 @@ func describeMatch(name string, deals int, results []matchResult) string {
 	var b strings.Builder
 	fmt.Fprintf(&b, "%s : %d donnes, %+d IMP pour les nouvelles règles (erreur type %.0f), %d donnes enchéries autrement, %d gagnées, %d perdues",
 		name, deals, total.imp, stderr, total.n, total.won, total.lost)
+	if gaps.n > 0 {
+		fmt.Fprintf(&b, "\n  dont %+d IMP sur %d donnes où les anciennes règles laissent jouer contrée leur propre enchère forcing :"+
+			" un trou chez elles, à ne pas compter comme un gain (reste %+d IMP)", gaps.imp, gaps.n, total.imp-gaps.imp)
+	}
 	ids := make([]string, 0, len(byRule))
 	for id := range byRule {
 		ids = append(ids, id)
@@ -219,6 +253,32 @@ func TestMatchSeesWhoGains(t *testing.T) {
 		}
 		if _, ok := playMatch(&b, d, now, now); ok {
 			t.Errorf("donneur %s : les mêmes règles enchérissent autrement aux deux tables", dealer)
+		}
+	}
+}
+
+// TestMatchFlagsPassedForcingBid: a doubled Stayman that opener passes for want
+// of a rule is reported as a hole, whichever side holds the new rules.
+func TestMatchFlagsPassedForcingBid(t *testing.T) {
+	const system = `
+- {id: open, seq: "", call: 1NT, cond: "seat == 1", forcing: NF, meaning: x, meaning_en: x, status: infere}
+- {id: stayman, seq: "1NT", call: 2C, cond: "true", forcing: F1, meaning: x, meaning_en: x, status: infere}
+- {id: answer, seq: "1NT 2C", call: 2D, cond: "true", forcing: NF, meaning: x, meaning_en: x, status: infere}
+`
+	load := func(text string) *RuleSet {
+		rs, err := LoadRules([]byte(text))
+		if err != nil {
+			t.Fatal(err)
+		}
+		return rs
+	}
+	was := load(system)
+	now := load(system + `- {id: dbl, seq: "(1NT) P (2C)", call: X, cond: "true", forcing: PEN, meaning: x, meaning_en: x, status: infere}`)
+	for _, dealer := range []string{"N", "E"} {
+		b := loadDeals(t, parHoldoutData)[0]
+		b.Dealer = dealer
+		if m, ok := playMatch(&b, b.parse(t), was, now); !ok || m.Gap != "stayman" {
+			t.Errorf("donneur %s : trou %q, attendu stayman (%+v)", dealer, m.Gap, m)
 		}
 	}
 }

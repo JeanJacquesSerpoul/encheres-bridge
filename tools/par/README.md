@@ -115,6 +115,13 @@ Deux lots sont joués, chacun avec son total :
   donnes de la graine 77001. Ne pas y régler de seuil : un gain qui n'existe
   que sur le banc est un sur-ajustement.
 
+**Gains factices.** Quand l'adversaire contre un Stayman ou un Texas et que
+l'ouvreur passe faute de règle, les anciennes règles jouent leur enchère
+conventionnelle contrée et chutent lourdement. C'est un trou chez elles, pas un
+mérite des nouvelles. Le bilan isole ces donnes (« dont … IMP ») ; seul le reste
+compte. `PAR_MATCH_OUT=<fichier>` liste toutes les donnes enchéries autrement,
+avec dans `gap` l'enchère forcing ainsi abandonnée.
+
 Ce que le match ne dit pas : la levée est comptée en double-mort, et
 l'adversaire garde les anciennes règles, sans s'adapter aux nouvelles. Seules
 les règles sont comparées ; une modification du code Go s'applique aux deux

@@ -21238,6 +21238,84 @@
   "status": "infere"
  },
  {
+  "id": "dblF.1C.1D.fit.3NT",
+  "seq": [
+   "(1C) X 1D 3D",
+   "(1C) P X 1D 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "Accepte : 3SA avec l'arrêt",
+  "meaning_en": "Accepts: 3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.fit.3NT",
+  "seq": [
+   "(1D) X 2C 3C",
+   "(1D) P X 2C 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "Accepte : 3SA avec l'arrêt",
+  "meaning_en": "Accepts: 3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.fit.3NT",
+  "seq": [
+   "(1H) X 2C 3C",
+   "(1H) P X 2C 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "Accepte : 3SA avec l'arrêt",
+  "meaning_en": "Accepts: 3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.fit.3NT",
+  "seq": [
+   "(1H) X 2D 3D",
+   "(1H) P X 2D 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "Accepte : 3SA avec l'arrêt",
+  "meaning_en": "Accepts: 3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.fit.3NT",
+  "seq": [
+   "(1S) X 2C 3C",
+   "(1S) P X 2C 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "Accepte : 3SA avec l'arrêt",
+  "meaning_en": "Accepts: 3NT with the stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.fit.3NT",
+  "seq": [
+   "(1S) X 2D 3D",
+   "(1S) P X 2D 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "Accepte : 3SA avec l'arrêt",
+  "meaning_en": "Accepts: 3NT with the stopper",
+  "status": "infere"
+ },
+ {
   "id": "dblF.1C.1D.1S.4S",
   "seq": [
    "(1C) X 1D 1S",
@@ -24796,7 +24874,10 @@
  },
  {
   "id": "ouv.1C.1D.P.X.pen",
-  "seq": "1C (1D) P X",
+  "seq": [
+   "1C (1D) P X",
+   "1C (1D) P X (XX)"
+  ],
   "call": "P",
   "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24806,7 +24887,10 @@
  },
  {
   "id": "ouv.1C.1H.P.X.pen",
-  "seq": "1C (1H) P X",
+  "seq": [
+   "1C (1H) P X",
+   "1C (1H) P X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24816,7 +24900,10 @@
  },
  {
   "id": "ouv.1C.1S.P.X.pen",
-  "seq": "1C (1S) P X",
+  "seq": [
+   "1C (1S) P X",
+   "1C (1S) P X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24826,7 +24913,10 @@
  },
  {
   "id": "ouv.1D.1H.P.X.pen",
-  "seq": "1D (1H) P X",
+  "seq": [
+   "1D (1H) P X",
+   "1D (1H) P X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24836,7 +24926,10 @@
  },
  {
   "id": "ouv.1D.1S.P.X.pen",
-  "seq": "1D (1S) P X",
+  "seq": [
+   "1D (1S) P X",
+   "1D (1S) P X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24846,7 +24939,10 @@
  },
  {
   "id": "ouv.1H.1S.P.X.pen",
-  "seq": "1H (1S) P X",
+  "seq": [
+   "1H (1S) P X",
+   "1H (1S) P X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24856,7 +24952,10 @@
  },
  {
   "id": "ouv.1D.2C.P.X.pen",
-  "seq": "1D (2C) P X",
+  "seq": [
+   "1D (2C) P X",
+   "1D (2C) P X (XX)"
+  ],
   "call": "P",
   "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24866,7 +24965,10 @@
  },
  {
   "id": "ouv.1H.2C.P.X.pen",
-  "seq": "1H (2C) P X",
+  "seq": [
+   "1H (2C) P X",
+   "1H (2C) P X (XX)"
+  ],
   "call": "P",
   "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24876,7 +24978,10 @@
  },
  {
   "id": "ouv.1H.2D.P.X.pen",
-  "seq": "1H (2D) P X",
+  "seq": [
+   "1H (2D) P X",
+   "1H (2D) P X (XX)"
+  ],
   "call": "P",
   "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24886,7 +24991,10 @@
  },
  {
   "id": "ouv.1S.2C.P.X.pen",
-  "seq": "1S (2C) P X",
+  "seq": [
+   "1S (2C) P X",
+   "1S (2C) P X (XX)"
+  ],
   "call": "P",
   "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24896,7 +25004,10 @@
  },
  {
   "id": "ouv.1S.2D.P.X.pen",
-  "seq": "1S (2D) P X",
+  "seq": [
+   "1S (2D) P X",
+   "1S (2D) P X (XX)"
+  ],
   "call": "P",
   "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24906,7 +25017,10 @@
  },
  {
   "id": "ouv.1S.2H.P.X.pen",
-  "seq": "1S (2H) P X",
+  "seq": [
+   "1S (2H) P X",
+   "1S (2H) P X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24916,7 +25030,10 @@
  },
  {
   "id": "ouv.1C.2H.P.X.pen",
-  "seq": "1C (2H) P X",
+  "seq": [
+   "1C (2H) P X",
+   "1C (2H) P X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24926,7 +25043,10 @@
  },
  {
   "id": "ouv.1C.2S.P.X.pen",
-  "seq": "1C (2S) P X",
+  "seq": [
+   "1C (2S) P X",
+   "1C (2S) P X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24936,7 +25056,10 @@
  },
  {
   "id": "ouv.1D.2H.P.X.pen",
-  "seq": "1D (2H) P X",
+  "seq": [
+   "1D (2H) P X",
+   "1D (2H) P X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24946,7 +25069,10 @@
  },
  {
   "id": "ouv.1D.2S.P.X.pen",
-  "seq": "1D (2S) P X",
+  "seq": [
+   "1D (2S) P X",
+   "1D (2S) P X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24956,7 +25082,10 @@
  },
  {
   "id": "ouv.1H.2S.P.X.pen",
-  "seq": "1H (2S) P X",
+  "seq": [
+   "1H (2S) P X",
+   "1H (2S) P X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -24966,7 +25095,10 @@
  },
  {
   "id": "ouv.1C.1D.P.X.1S",
-  "seq": "1C (1D) P X",
+  "seq": [
+   "1C (1D) P X",
+   "1C (1D) P X (XX)"
+  ],
   "call": "1S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -24976,7 +25108,10 @@
  },
  {
   "id": "ouv.1C.1D.P.X.1H",
-  "seq": "1C (1D) P X",
+  "seq": [
+   "1C (1D) P X",
+   "1C (1D) P X (XX)"
+  ],
   "call": "1H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -24986,7 +25121,10 @@
  },
  {
   "id": "ouv.1C.1H.P.X.1S",
-  "seq": "1C (1H) P X",
+  "seq": [
+   "1C (1H) P X",
+   "1C (1H) P X (XX)"
+  ],
   "call": "1S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -24996,7 +25134,10 @@
  },
  {
   "id": "ouv.1C.1S.P.X.2H",
-  "seq": "1C (1S) P X",
+  "seq": [
+   "1C (1S) P X",
+   "1C (1S) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25006,7 +25147,10 @@
  },
  {
   "id": "ouv.1D.1H.P.X.1S",
-  "seq": "1D (1H) P X",
+  "seq": [
+   "1D (1H) P X",
+   "1D (1H) P X (XX)"
+  ],
   "call": "1S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -25016,7 +25160,10 @@
  },
  {
   "id": "ouv.1D.1S.P.X.2H",
-  "seq": "1D (1S) P X",
+  "seq": [
+   "1D (1S) P X",
+   "1D (1S) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25026,7 +25173,10 @@
  },
  {
   "id": "ouv.1D.2C.P.X.2S",
-  "seq": "1D (2C) P X",
+  "seq": [
+   "1D (2C) P X",
+   "1D (2C) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -25036,7 +25186,10 @@
  },
  {
   "id": "ouv.1D.2C.P.X.2H",
-  "seq": "1D (2C) P X",
+  "seq": [
+   "1D (2C) P X",
+   "1D (2C) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25046,7 +25199,10 @@
  },
  {
   "id": "ouv.1H.2C.P.X.2S",
-  "seq": "1H (2C) P X",
+  "seq": [
+   "1H (2C) P X",
+   "1H (2C) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -25056,7 +25212,10 @@
  },
  {
   "id": "ouv.1H.2D.P.X.2S",
-  "seq": "1H (2D) P X",
+  "seq": [
+   "1H (2D) P X",
+   "1H (2D) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -25066,7 +25225,10 @@
  },
  {
   "id": "ouv.1S.2C.P.X.2H",
-  "seq": "1S (2C) P X",
+  "seq": [
+   "1S (2C) P X",
+   "1S (2C) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25076,7 +25238,10 @@
  },
  {
   "id": "ouv.1S.2D.P.X.2H",
-  "seq": "1S (2D) P X",
+  "seq": [
+   "1S (2D) P X",
+   "1S (2D) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25086,7 +25251,10 @@
  },
  {
   "id": "ouv.1C.2H.P.X.2S",
-  "seq": "1C (2H) P X",
+  "seq": [
+   "1C (2H) P X",
+   "1C (2H) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -25096,7 +25264,10 @@
  },
  {
   "id": "ouv.1C.2S.P.X.3H",
-  "seq": "1C (2S) P X",
+  "seq": [
+   "1C (2S) P X",
+   "1C (2S) P X (XX)"
+  ],
   "call": "3H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25106,7 +25277,10 @@
  },
  {
   "id": "ouv.1D.2H.P.X.2S",
-  "seq": "1D (2H) P X",
+  "seq": [
+   "1D (2H) P X",
+   "1D (2H) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -25116,7 +25290,10 @@
  },
  {
   "id": "ouv.1D.2S.P.X.3H",
-  "seq": "1D (2S) P X",
+  "seq": [
+   "1D (2S) P X",
+   "1D (2S) P X (XX)"
+  ],
   "call": "3H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -25126,7 +25303,10 @@
  },
  {
   "id": "ouv.1C.1D.P.X.1NT",
-  "seq": "1C (1D) P X",
+  "seq": [
+   "1C (1D) P X",
+   "1C (1D) P X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('D') and hcp >= 5",
   "forcing": "NF",
@@ -25136,7 +25316,10 @@
  },
  {
   "id": "ouv.1C.1H.P.X.1NT",
-  "seq": "1C (1H) P X",
+  "seq": [
+   "1C (1H) P X",
+   "1C (1H) P X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('H') and hcp >= 5",
   "forcing": "NF",
@@ -25146,7 +25329,10 @@
  },
  {
   "id": "ouv.1C.1S.P.X.1NT",
-  "seq": "1C (1S) P X",
+  "seq": [
+   "1C (1S) P X",
+   "1C (1S) P X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('S') and hcp >= 5",
   "forcing": "NF",
@@ -25156,7 +25342,10 @@
  },
  {
   "id": "ouv.1D.1H.P.X.1NT",
-  "seq": "1D (1H) P X",
+  "seq": [
+   "1D (1H) P X",
+   "1D (1H) P X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('H') and hcp >= 5",
   "forcing": "NF",
@@ -25166,7 +25355,10 @@
  },
  {
   "id": "ouv.1D.1S.P.X.1NT",
-  "seq": "1D (1S) P X",
+  "seq": [
+   "1D (1S) P X",
+   "1D (1S) P X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('S') and hcp >= 5",
   "forcing": "NF",
@@ -25176,7 +25368,10 @@
  },
  {
   "id": "ouv.1H.1S.P.X.1NT",
-  "seq": "1H (1S) P X",
+  "seq": [
+   "1H (1S) P X",
+   "1H (1S) P X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('S') and hcp >= 5",
   "forcing": "NF",
@@ -25186,7 +25381,10 @@
  },
  {
   "id": "ouv.1C.1D.P.X.fitC",
-  "seq": "1C (1D) P X",
+  "seq": [
+   "1C (1D) P X",
+   "1C (1D) P X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -25196,7 +25394,10 @@
  },
  {
   "id": "ouv.1C.1H.P.X.fitC",
-  "seq": "1C (1H) P X",
+  "seq": [
+   "1C (1H) P X",
+   "1C (1H) P X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -25206,7 +25407,10 @@
  },
  {
   "id": "ouv.1C.1S.P.X.fitC",
-  "seq": "1C (1S) P X",
+  "seq": [
+   "1C (1S) P X",
+   "1C (1S) P X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -25216,7 +25420,10 @@
  },
  {
   "id": "ouv.1D.1H.P.X.fitD",
-  "seq": "1D (1H) P X",
+  "seq": [
+   "1D (1H) P X",
+   "1D (1H) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -25226,7 +25433,10 @@
  },
  {
   "id": "ouv.1D.1S.P.X.fitD",
-  "seq": "1D (1S) P X",
+  "seq": [
+   "1D (1S) P X",
+   "1D (1S) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -25236,7 +25446,10 @@
  },
  {
   "id": "ouv.1H.1S.P.X.fitH",
-  "seq": "1H (1S) P X",
+  "seq": [
+   "1H (1S) P X",
+   "1H (1S) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -25246,7 +25459,10 @@
  },
  {
   "id": "ouv.1D.2C.P.X.fitD",
-  "seq": "1D (2C) P X",
+  "seq": [
+   "1D (2C) P X",
+   "1D (2C) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -25256,7 +25472,10 @@
  },
  {
   "id": "ouv.1H.2C.P.X.fitH",
-  "seq": "1H (2C) P X",
+  "seq": [
+   "1H (2C) P X",
+   "1H (2C) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -25266,7 +25485,10 @@
  },
  {
   "id": "ouv.1H.2D.P.X.fitH",
-  "seq": "1H (2D) P X",
+  "seq": [
+   "1H (2D) P X",
+   "1H (2D) P X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -25276,7 +25498,10 @@
  },
  {
   "id": "ouv.1S.2C.P.X.fitS",
-  "seq": "1S (2C) P X",
+  "seq": [
+   "1S (2C) P X",
+   "1S (2C) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 3",
   "forcing": "NF",
@@ -25286,7 +25511,10 @@
  },
  {
   "id": "ouv.1S.2D.P.X.fitS",
-  "seq": "1S (2D) P X",
+  "seq": [
+   "1S (2D) P X",
+   "1S (2D) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 3",
   "forcing": "NF",
@@ -25296,7 +25524,10 @@
  },
  {
   "id": "ouv.1S.2H.P.X.fitS",
-  "seq": "1S (2H) P X",
+  "seq": [
+   "1S (2H) P X",
+   "1S (2H) P X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 3",
   "forcing": "NF",
@@ -25306,7 +25537,10 @@
  },
  {
   "id": "ouv.1C.2H.P.X.fitC",
-  "seq": "1C (2H) P X",
+  "seq": [
+   "1C (2H) P X",
+   "1C (2H) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -25316,7 +25550,10 @@
  },
  {
   "id": "ouv.1C.2S.P.X.fitC",
-  "seq": "1C (2S) P X",
+  "seq": [
+   "1C (2S) P X",
+   "1C (2S) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -25326,7 +25563,10 @@
  },
  {
   "id": "ouv.1D.2H.P.X.fitD",
-  "seq": "1D (2H) P X",
+  "seq": [
+   "1D (2H) P X",
+   "1D (2H) P X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -25336,7 +25576,10 @@
  },
  {
   "id": "ouv.1D.2S.P.X.fitD",
-  "seq": "1D (2S) P X",
+  "seq": [
+   "1D (2S) P X",
+   "1D (2S) P X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -25346,7 +25589,10 @@
  },
  {
   "id": "ouv.1H.2S.P.X.fitH",
-  "seq": "1H (2S) P X",
+  "seq": [
+   "1H (2S) P X",
+   "1H (2S) P X (XX)"
+  ],
   "call": "3H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -25356,7 +25602,10 @@
  },
  {
   "id": "ouv.1C.1H.P.X.m2D",
-  "seq": "1C (1H) P X",
+  "seq": [
+   "1C (1H) P X",
+   "1C (1H) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25366,7 +25615,10 @@
  },
  {
   "id": "ouv.1C.1S.P.X.m2D",
-  "seq": "1C (1S) P X",
+  "seq": [
+   "1C (1S) P X",
+   "1C (1S) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25376,7 +25628,10 @@
  },
  {
   "id": "ouv.1D.1H.P.X.m2C",
-  "seq": "1D (1H) P X",
+  "seq": [
+   "1D (1H) P X",
+   "1D (1H) P X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25386,7 +25641,10 @@
  },
  {
   "id": "ouv.1D.1S.P.X.m2C",
-  "seq": "1D (1S) P X",
+  "seq": [
+   "1D (1S) P X",
+   "1D (1S) P X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25396,7 +25654,10 @@
  },
  {
   "id": "ouv.1H.1S.P.X.m2D",
-  "seq": "1H (1S) P X",
+  "seq": [
+   "1H (1S) P X",
+   "1H (1S) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25406,7 +25667,10 @@
  },
  {
   "id": "ouv.1H.1S.P.X.m2C",
-  "seq": "1H (1S) P X",
+  "seq": [
+   "1H (1S) P X",
+   "1H (1S) P X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25416,7 +25680,10 @@
  },
  {
   "id": "ouv.1H.2C.P.X.m2D",
-  "seq": "1H (2C) P X",
+  "seq": [
+   "1H (2C) P X",
+   "1H (2C) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25426,7 +25693,10 @@
  },
  {
   "id": "ouv.1H.2D.P.X.m3C",
-  "seq": "1H (2D) P X",
+  "seq": [
+   "1H (2D) P X",
+   "1H (2D) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25436,7 +25706,10 @@
  },
  {
   "id": "ouv.1S.2C.P.X.m2D",
-  "seq": "1S (2C) P X",
+  "seq": [
+   "1S (2C) P X",
+   "1S (2C) P X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25446,7 +25719,10 @@
  },
  {
   "id": "ouv.1S.2D.P.X.m3C",
-  "seq": "1S (2D) P X",
+  "seq": [
+   "1S (2D) P X",
+   "1S (2D) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25456,7 +25732,10 @@
  },
  {
   "id": "ouv.1S.2H.P.X.m3D",
-  "seq": "1S (2H) P X",
+  "seq": [
+   "1S (2H) P X",
+   "1S (2H) P X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25466,7 +25745,10 @@
  },
  {
   "id": "ouv.1S.2H.P.X.m3C",
-  "seq": "1S (2H) P X",
+  "seq": [
+   "1S (2H) P X",
+   "1S (2H) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25476,7 +25758,10 @@
  },
  {
   "id": "ouv.1C.2H.P.X.m3D",
-  "seq": "1C (2H) P X",
+  "seq": [
+   "1C (2H) P X",
+   "1C (2H) P X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25486,7 +25771,10 @@
  },
  {
   "id": "ouv.1C.2S.P.X.m3D",
-  "seq": "1C (2S) P X",
+  "seq": [
+   "1C (2S) P X",
+   "1C (2S) P X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25496,7 +25784,10 @@
  },
  {
   "id": "ouv.1D.2H.P.X.m3C",
-  "seq": "1D (2H) P X",
+  "seq": [
+   "1D (2H) P X",
+   "1D (2H) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25506,7 +25797,10 @@
  },
  {
   "id": "ouv.1D.2S.P.X.m3C",
-  "seq": "1D (2S) P X",
+  "seq": [
+   "1D (2S) P X",
+   "1D (2S) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25516,7 +25810,10 @@
  },
  {
   "id": "ouv.1H.2S.P.X.m3D",
-  "seq": "1H (2S) P X",
+  "seq": [
+   "1H (2S) P X",
+   "1H (2S) P X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -25526,7 +25823,10 @@
  },
  {
   "id": "ouv.1H.2S.P.X.m3C",
-  "seq": "1H (2S) P X",
+  "seq": [
+   "1H (2S) P X",
+   "1H (2S) P X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -25536,7 +25836,10 @@
  },
  {
   "id": "ouv.1C.1D.P.X.defC",
-  "seq": "1C (1D) P X",
+  "seq": [
+   "1C (1D) P X",
+   "1C (1D) P X (XX)"
+  ],
   "call": "2C",
   "cond": "true",
   "forcing": "NF",
@@ -25546,7 +25849,10 @@
  },
  {
   "id": "ouv.1C.1H.P.X.defC",
-  "seq": "1C (1H) P X",
+  "seq": [
+   "1C (1H) P X",
+   "1C (1H) P X (XX)"
+  ],
   "call": "2C",
   "cond": "true",
   "forcing": "NF",
@@ -25556,7 +25862,10 @@
  },
  {
   "id": "ouv.1C.1S.P.X.defC",
-  "seq": "1C (1S) P X",
+  "seq": [
+   "1C (1S) P X",
+   "1C (1S) P X (XX)"
+  ],
   "call": "2C",
   "cond": "true",
   "forcing": "NF",
@@ -25566,7 +25875,10 @@
  },
  {
   "id": "ouv.1D.1H.P.X.defD",
-  "seq": "1D (1H) P X",
+  "seq": [
+   "1D (1H) P X",
+   "1D (1H) P X (XX)"
+  ],
   "call": "2D",
   "cond": "true",
   "forcing": "NF",
@@ -25576,7 +25888,10 @@
  },
  {
   "id": "ouv.1D.1S.P.X.defD",
-  "seq": "1D (1S) P X",
+  "seq": [
+   "1D (1S) P X",
+   "1D (1S) P X (XX)"
+  ],
   "call": "2D",
   "cond": "true",
   "forcing": "NF",
@@ -25586,7 +25901,10 @@
  },
  {
   "id": "ouv.1H.1S.P.X.defH",
-  "seq": "1H (1S) P X",
+  "seq": [
+   "1H (1S) P X",
+   "1H (1S) P X (XX)"
+  ],
   "call": "2H",
   "cond": "true",
   "forcing": "NF",
@@ -25596,7 +25914,10 @@
  },
  {
   "id": "ouv.1D.2C.P.X.defD",
-  "seq": "1D (2C) P X",
+  "seq": [
+   "1D (2C) P X",
+   "1D (2C) P X (XX)"
+  ],
   "call": "2D",
   "cond": "true",
   "forcing": "NF",
@@ -25606,7 +25927,10 @@
  },
  {
   "id": "ouv.1H.2C.P.X.defH",
-  "seq": "1H (2C) P X",
+  "seq": [
+   "1H (2C) P X",
+   "1H (2C) P X (XX)"
+  ],
   "call": "2H",
   "cond": "true",
   "forcing": "NF",
@@ -25616,7 +25940,10 @@
  },
  {
   "id": "ouv.1H.2D.P.X.defH",
-  "seq": "1H (2D) P X",
+  "seq": [
+   "1H (2D) P X",
+   "1H (2D) P X (XX)"
+  ],
   "call": "2H",
   "cond": "true",
   "forcing": "NF",
@@ -25626,7 +25953,10 @@
  },
  {
   "id": "ouv.1S.2C.P.X.defS",
-  "seq": "1S (2C) P X",
+  "seq": [
+   "1S (2C) P X",
+   "1S (2C) P X (XX)"
+  ],
   "call": "2S",
   "cond": "true",
   "forcing": "NF",
@@ -25636,7 +25966,10 @@
  },
  {
   "id": "ouv.1S.2D.P.X.defS",
-  "seq": "1S (2D) P X",
+  "seq": [
+   "1S (2D) P X",
+   "1S (2D) P X (XX)"
+  ],
   "call": "2S",
   "cond": "true",
   "forcing": "NF",
@@ -25646,7 +25979,10 @@
  },
  {
   "id": "ouv.1S.2H.P.X.defS",
-  "seq": "1S (2H) P X",
+  "seq": [
+   "1S (2H) P X",
+   "1S (2H) P X (XX)"
+  ],
   "call": "2S",
   "cond": "true",
   "forcing": "NF",
@@ -25656,7 +25992,10 @@
  },
  {
   "id": "ouv.1C.2H.P.X.defC",
-  "seq": "1C (2H) P X",
+  "seq": [
+   "1C (2H) P X",
+   "1C (2H) P X (XX)"
+  ],
   "call": "3C",
   "cond": "true",
   "forcing": "NF",
@@ -25666,7 +26005,10 @@
  },
  {
   "id": "ouv.1C.2S.P.X.defC",
-  "seq": "1C (2S) P X",
+  "seq": [
+   "1C (2S) P X",
+   "1C (2S) P X (XX)"
+  ],
   "call": "3C",
   "cond": "true",
   "forcing": "NF",
@@ -25676,7 +26018,10 @@
  },
  {
   "id": "ouv.1D.2H.P.X.defD",
-  "seq": "1D (2H) P X",
+  "seq": [
+   "1D (2H) P X",
+   "1D (2H) P X (XX)"
+  ],
   "call": "3D",
   "cond": "true",
   "forcing": "NF",
@@ -25686,7 +26031,10 @@
  },
  {
   "id": "ouv.1D.2S.P.X.defD",
-  "seq": "1D (2S) P X",
+  "seq": [
+   "1D (2S) P X",
+   "1D (2S) P X (XX)"
+  ],
   "call": "3D",
   "cond": "true",
   "forcing": "NF",
@@ -25696,7 +26044,10 @@
  },
  {
   "id": "ouv.1H.2S.P.X.defH",
-  "seq": "1H (2S) P X",
+  "seq": [
+   "1H (2S) P X",
+   "1H (2S) P X (XX)"
+  ],
   "call": "3H",
   "cond": "true",
   "forcing": "NF",
@@ -25875,6 +26226,1666 @@
   "status": "infere"
  },
  {
+  "id": "ouv.1C.1D.P.X.1H.4H",
+  "seq": "1C (1D) P X 1H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1S.4S",
+  "seq": "1C (1D) P X 1S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1S.4S",
+  "seq": "1C (1H) P X 1S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.2H.4H",
+  "seq": "1C (1S) P X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1S.4S",
+  "seq": "1D (1H) P X 1S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.2H.4H",
+  "seq": "1D (1S) P X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2H.4H",
+  "seq": "1D (2C) P X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2S.4S",
+  "seq": "1D (2C) P X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.2S.4S",
+  "seq": "1H (2C) P X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.2S.4S",
+  "seq": "1H (2D) P X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.2H.4H",
+  "seq": "1S (2C) P X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.2H.4H",
+  "seq": "1S (2D) P X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.2S.4S",
+  "seq": "1C (2H) P X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2S.P.X.3H.4H",
+  "seq": "1C (2S) P X 3H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.2S.4S",
+  "seq": "1D (2H) P X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2S.P.X.3H.4H",
+  "seq": "1D (2S) P X 3H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1H.3H",
+  "seq": "1C (1D) P X 1H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1S.3S",
+  "seq": "1C (1D) P X 1S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1S.3S",
+  "seq": "1C (1H) P X 1S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.2H.3H",
+  "seq": "1C (1S) P X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1S.3S",
+  "seq": "1D (1H) P X 1S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.2H.3H",
+  "seq": "1D (1S) P X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2H.3H",
+  "seq": "1D (2C) P X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2S.3S",
+  "seq": "1D (2C) P X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.2S.3S",
+  "seq": "1H (2C) P X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.2S.3S",
+  "seq": "1H (2D) P X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.2H.3H",
+  "seq": "1S (2C) P X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.2H.3H",
+  "seq": "1S (2D) P X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.2S.3S",
+  "seq": "1C (2H) P X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.2S.3S",
+  "seq": "1D (2H) P X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1H.3H.4H",
+  "seq": "1C (1D) P X 1H 3H",
+  "call": "4H",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1S.3S.4S",
+  "seq": "1C (1D) P X 1S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1S.3S.4S",
+  "seq": "1C (1H) P X 1S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.2H.3H.4H",
+  "seq": "1C (1S) P X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1S.3S.4S",
+  "seq": "1D (1H) P X 1S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.2H.3H.4H",
+  "seq": "1D (1S) P X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2H.3H.4H",
+  "seq": "1D (2C) P X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2S.3S.4S",
+  "seq": "1D (2C) P X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.2S.3S.4S",
+  "seq": "1H (2C) P X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.2S.3S.4S",
+  "seq": "1H (2D) P X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.2H.3H.4H",
+  "seq": "1S (2C) P X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.2H.3H.4H",
+  "seq": "1S (2D) P X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.2S.3S.4S",
+  "seq": "1C (2H) P X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.2S.3S.4S",
+  "seq": "1D (2H) P X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1H.3H.P",
+  "seq": "1C (1D) P X 1H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1S.3S.P",
+  "seq": "1C (1D) P X 1S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1S.3S.P",
+  "seq": "1C (1H) P X 1S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.2H.3H.P",
+  "seq": "1C (1S) P X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1S.3S.P",
+  "seq": "1D (1H) P X 1S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.2H.3H.P",
+  "seq": "1D (1S) P X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2H.3H.P",
+  "seq": "1D (2C) P X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2S.3S.P",
+  "seq": "1D (2C) P X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.2S.3S.P",
+  "seq": "1H (2C) P X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.2S.3S.P",
+  "seq": "1H (2D) P X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.2H.3H.P",
+  "seq": "1S (2C) P X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.2H.3H.P",
+  "seq": "1S (2D) P X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.2S.3S.P",
+  "seq": "1C (2H) P X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.2S.3S.P",
+  "seq": "1D (2H) P X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1H.4H",
+  "seq": "1C P (1D) X 1H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1S.4S",
+  "seq": "1C P (1D) X 1S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1S.4S",
+  "seq": "1C P (1H) X 1S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.2H.4H",
+  "seq": "1C P (1S) X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1S.4S",
+  "seq": "1D P (1H) X 1S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.2H.4H",
+  "seq": "1D P (1S) X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2H.4H",
+  "seq": "1D P (2C) X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2S.4S",
+  "seq": "1D P (2C) X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.2S.4S",
+  "seq": "1H P (2C) X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.2S.4S",
+  "seq": "1H P (2D) X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.2H.4H",
+  "seq": "1S P (2C) X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.2H.4H",
+  "seq": "1S P (2D) X 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 22",
+  "forcing": "SO",
+  "meaning": "Fit 4e et main très forte : manche",
+  "meaning_en": "4-card fit and a very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1H.3H",
+  "seq": "1C P (1D) X 1H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1S.3S",
+  "seq": "1C P (1D) X 1S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1S.3S",
+  "seq": "1C P (1H) X 1S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.2H.3H",
+  "seq": "1C P (1S) X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1S.3S",
+  "seq": "1D P (1H) X 1S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.2H.3H",
+  "seq": "1D P (1S) X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2H.3H",
+  "seq": "1D P (2C) X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2S.3S",
+  "seq": "1D P (2C) X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.2S.3S",
+  "seq": "1H P (2C) X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.2S.3S",
+  "seq": "1H P (2D) X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.2H.3H",
+  "seq": "1S P (2C) X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.2H.3H",
+  "seq": "1S P (2D) X 2H",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 20",
+  "forcing": "INV",
+  "meaning": "Fit 4e et main forte : invitation",
+  "meaning_en": "4-card fit and a strong hand: invitational",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1H.3H.4H",
+  "seq": "1C P (1D) X 1H 3H",
+  "call": "4H",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1S.3S.4S",
+  "seq": "1C P (1D) X 1S 3S",
+  "call": "4S",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1S.3S.4S",
+  "seq": "1C P (1H) X 1S 3S",
+  "call": "4S",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.2H.3H.4H",
+  "seq": "1C P (1S) X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1S.3S.4S",
+  "seq": "1D P (1H) X 1S 3S",
+  "call": "4S",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.2H.3H.4H",
+  "seq": "1D P (1S) X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2H.3H.4H",
+  "seq": "1D P (2C) X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2S.3S.4S",
+  "seq": "1D P (2C) X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.2S.3S.4S",
+  "seq": "1H P (2C) X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.2S.3S.4S",
+  "seq": "1H P (2D) X 2S 3S",
+  "call": "4S",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.2H.3H.4H",
+  "seq": "1S P (2C) X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.2H.3H.4H",
+  "seq": "1S P (2D) X 2H 3H",
+  "call": "4H",
+  "cond": "hcp >= 3",
+  "forcing": "SO",
+  "meaning": "Accepte l'invitation",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1H.3H.P",
+  "seq": "1C P (1D) X 1H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1S.3S.P",
+  "seq": "1C P (1D) X 1S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1S.3S.P",
+  "seq": "1C P (1H) X 1S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.2H.3H.P",
+  "seq": "1C P (1S) X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1S.3S.P",
+  "seq": "1D P (1H) X 1S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.2H.3H.P",
+  "seq": "1D P (1S) X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2H.3H.P",
+  "seq": "1D P (2C) X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2S.3S.P",
+  "seq": "1D P (2C) X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.2S.3S.P",
+  "seq": "1H P (2C) X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.2S.3S.P",
+  "seq": "1H P (2D) X 2S 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.2H.3H.P",
+  "seq": "1S P (2C) X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.2H.3H.P",
+  "seq": "1S P (2D) X 2H 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Refuse l'invitation",
+  "meaning_en": "Declines the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.(2D).2S",
+  "seq": "1C (1D) P X (2D)",
+  "call": "2S",
+  "cond": "S >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.(2D).2H",
+  "seq": "1C (1D) P X (2D)",
+  "call": "2H",
+  "cond": "H >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.(3D).3S",
+  "seq": "1C (1D) P X (3D)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.(3D).3H",
+  "seq": "1C (1D) P X (3D)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.(2H).2S",
+  "seq": "1C (1H) P X (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.(3H).3S",
+  "seq": "1C (1H) P X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.(2S).3H",
+  "seq": "1C (1S) P X (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.(2H).2S",
+  "seq": "1D (1H) P X (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.(3H).3S",
+  "seq": "1D (1H) P X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.(2S).3H",
+  "seq": "1D (1S) P X (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.(3C).3S",
+  "seq": "1D (2C) P X (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.(3C).3H",
+  "seq": "1D (2C) P X (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.(3C).3S",
+  "seq": "1H (2C) P X (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.(3D).3S",
+  "seq": "1H (2D) P X (3D)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.(3C).3H",
+  "seq": "1S (2C) P X (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.(3D).3H",
+  "seq": "1S (2D) P X (3D)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.(3H).3S",
+  "seq": "1C (2H) P X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.(3H).3S",
+  "seq": "1D (2H) P X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1S.(2D).2S",
+  "seq": "1C (1D) P X 1S (2D)",
+  "call": "2S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1H.(2D).2H",
+  "seq": "1C (1D) P X 1H (2D)",
+  "call": "2H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1S.(2H).2S",
+  "seq": "1C (1H) P X 1S (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.2H.(2S).3H",
+  "seq": "1C (1S) P X 2H (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1S.(2H).2S",
+  "seq": "1D (1H) P X 1S (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.2H.(2S).3H",
+  "seq": "1D (1S) P X 2H (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2S.(3C).3S",
+  "seq": "1D (2C) P X 2S (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2H.(3C).3H",
+  "seq": "1D (2C) P X 2H (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.2S.(3C).3S",
+  "seq": "1H (2C) P X 2S (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.2S.(3D).3S",
+  "seq": "1H (2D) P X 2S (3D)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.2H.(3C).3H",
+  "seq": "1S (2C) P X 2H (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.2H.(3D).3H",
+  "seq": "1S (2D) P X 2H (3D)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.2S.(3H).3S",
+  "seq": "1C (2H) P X 2S (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.2S.(3H).3S",
+  "seq": "1D (2H) P X 2S (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.(2D).2S",
+  "seq": "1C P (1D) X (2D)",
+  "call": "2S",
+  "cond": "S >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.(2D).2H",
+  "seq": "1C P (1D) X (2D)",
+  "call": "2H",
+  "cond": "H >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.(3D).3S",
+  "seq": "1C P (1D) X (3D)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.(3D).3H",
+  "seq": "1C P (1D) X (3D)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.(2H).2S",
+  "seq": "1C P (1H) X (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.(3H).3S",
+  "seq": "1C P (1H) X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.(2S).3H",
+  "seq": "1C P (1S) X (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.(2H).2S",
+  "seq": "1D P (1H) X (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hcp >= 4",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.(3H).3S",
+  "seq": "1D P (1H) X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.(2S).3H",
+  "seq": "1D P (1S) X (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.(3C).3S",
+  "seq": "1D P (2C) X (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.(3C).3H",
+  "seq": "1D P (2C) X (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.(3C).3S",
+  "seq": "1H P (2C) X (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.(3D).3S",
+  "seq": "1H P (2D) X (3D)",
+  "call": "3S",
+  "cond": "S >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.(3C).3H",
+  "seq": "1S P (2C) X (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.(3D).3H",
+  "seq": "1S P (2D) X (3D)",
+  "call": "3H",
+  "cond": "H >= 4 and hcp >= 8",
+  "forcing": "NF",
+  "meaning": "Réponse au contre malgré la surenchère : majeure 4e",
+  "meaning_en": "Answer to the double over the raise: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1S.(2D).2S",
+  "seq": "1C P (1D) X 1S (2D)",
+  "call": "2S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1H.(2D).2H",
+  "seq": "1C P (1D) X 1H (2D)",
+  "call": "2H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1S.(2H).2S",
+  "seq": "1C P (1H) X 1S (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.2H.(2S).3H",
+  "seq": "1C P (1S) X 2H (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1S.(2H).2S",
+  "seq": "1D P (1H) X 1S (2H)",
+  "call": "2S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.2H.(2S).3H",
+  "seq": "1D P (1S) X 2H (2S)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2S.(3C).3S",
+  "seq": "1D P (2C) X 2S (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2H.(3C).3H",
+  "seq": "1D P (2C) X 2H (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.2S.(3C).3S",
+  "seq": "1H P (2C) X 2S (3C)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.2S.(3D).3S",
+  "seq": "1H P (2D) X 2S (3D)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.2H.(3C).3H",
+  "seq": "1S P (2C) X 2H (3C)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.2H.(3D).3H",
+  "seq": "1S P (2D) X 2H (3D)",
+  "call": "3H",
+  "cond": "H >= 4 and hld >= 17",
+  "forcing": "NF",
+  "meaning": "Fit 4e : on dispute la partielle",
+  "meaning_en": "4-card fit: competing for the partscore",
+  "status": "infere"
+ },
+ {
   "id": "ouv.1C.P.1D.X",
   "seq": "1C P (1D)",
   "call": "X",
@@ -26008,7 +28019,10 @@
  },
  {
   "id": "ouv.1C.P.1D.X.pen",
-  "seq": "1C P (1D) X",
+  "seq": [
+   "1C P (1D) X",
+   "1C P (1D) X (XX)"
+  ],
   "call": "P",
   "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26018,7 +28032,10 @@
  },
  {
   "id": "ouv.1C.P.1H.X.pen",
-  "seq": "1C P (1H) X",
+  "seq": [
+   "1C P (1H) X",
+   "1C P (1H) X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26028,7 +28045,10 @@
  },
  {
   "id": "ouv.1C.P.1S.X.pen",
-  "seq": "1C P (1S) X",
+  "seq": [
+   "1C P (1S) X",
+   "1C P (1S) X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26038,7 +28058,10 @@
  },
  {
   "id": "ouv.1D.P.1H.X.pen",
-  "seq": "1D P (1H) X",
+  "seq": [
+   "1D P (1H) X",
+   "1D P (1H) X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26048,7 +28071,10 @@
  },
  {
   "id": "ouv.1D.P.1S.X.pen",
-  "seq": "1D P (1S) X",
+  "seq": [
+   "1D P (1S) X",
+   "1D P (1S) X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26058,7 +28084,10 @@
  },
  {
   "id": "ouv.1D.P.2C.X.pen",
-  "seq": "1D P (2C) X",
+  "seq": [
+   "1D P (2C) X",
+   "1D P (2C) X (XX)"
+  ],
   "call": "P",
   "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26068,7 +28097,10 @@
  },
  {
   "id": "ouv.1H.P.1S.X.pen",
-  "seq": "1H P (1S) X",
+  "seq": [
+   "1H P (1S) X",
+   "1H P (1S) X (XX)"
+  ],
   "call": "P",
   "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26078,7 +28110,10 @@
  },
  {
   "id": "ouv.1H.P.2C.X.pen",
-  "seq": "1H P (2C) X",
+  "seq": [
+   "1H P (2C) X",
+   "1H P (2C) X (XX)"
+  ],
   "call": "P",
   "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26088,7 +28123,10 @@
  },
  {
   "id": "ouv.1H.P.2D.X.pen",
-  "seq": "1H P (2D) X",
+  "seq": [
+   "1H P (2D) X",
+   "1H P (2D) X (XX)"
+  ],
   "call": "P",
   "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26098,7 +28136,10 @@
  },
  {
   "id": "ouv.1S.P.2C.X.pen",
-  "seq": "1S P (2C) X",
+  "seq": [
+   "1S P (2C) X",
+   "1S P (2C) X (XX)"
+  ],
   "call": "P",
   "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26108,7 +28149,10 @@
  },
  {
   "id": "ouv.1S.P.2D.X.pen",
-  "seq": "1S P (2D) X",
+  "seq": [
+   "1S P (2D) X",
+   "1S P (2D) X (XX)"
+  ],
   "call": "P",
   "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26118,7 +28162,10 @@
  },
  {
   "id": "ouv.1S.P.2H.X.pen",
-  "seq": "1S P (2H) X",
+  "seq": [
+   "1S P (2H) X",
+   "1S P (2H) X (XX)"
+  ],
   "call": "P",
   "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
   "forcing": "NF",
@@ -26128,7 +28175,10 @@
  },
  {
   "id": "ouv.1C.P.1D.X.1S",
-  "seq": "1C P (1D) X",
+  "seq": [
+   "1C P (1D) X",
+   "1C P (1D) X (XX)"
+  ],
   "call": "1S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -26138,7 +28188,10 @@
  },
  {
   "id": "ouv.1C.P.1D.X.1H",
-  "seq": "1C P (1D) X",
+  "seq": [
+   "1C P (1D) X",
+   "1C P (1D) X (XX)"
+  ],
   "call": "1H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -26148,7 +28201,10 @@
  },
  {
   "id": "ouv.1C.P.1H.X.1S",
-  "seq": "1C P (1H) X",
+  "seq": [
+   "1C P (1H) X",
+   "1C P (1H) X (XX)"
+  ],
   "call": "1S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -26158,7 +28214,10 @@
  },
  {
   "id": "ouv.1C.P.1S.X.2H",
-  "seq": "1C P (1S) X",
+  "seq": [
+   "1C P (1S) X",
+   "1C P (1S) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -26168,7 +28227,10 @@
  },
  {
   "id": "ouv.1D.P.1H.X.1S",
-  "seq": "1D P (1H) X",
+  "seq": [
+   "1D P (1H) X",
+   "1D P (1H) X (XX)"
+  ],
   "call": "1S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -26178,7 +28240,10 @@
  },
  {
   "id": "ouv.1D.P.1S.X.2H",
-  "seq": "1D P (1S) X",
+  "seq": [
+   "1D P (1S) X",
+   "1D P (1S) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -26188,7 +28253,10 @@
  },
  {
   "id": "ouv.1D.P.2C.X.2S",
-  "seq": "1D P (2C) X",
+  "seq": [
+   "1D P (2C) X",
+   "1D P (2C) X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -26198,7 +28266,10 @@
  },
  {
   "id": "ouv.1D.P.2C.X.2H",
-  "seq": "1D P (2C) X",
+  "seq": [
+   "1D P (2C) X",
+   "1D P (2C) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -26208,7 +28279,10 @@
  },
  {
   "id": "ouv.1H.P.2C.X.2S",
-  "seq": "1H P (2C) X",
+  "seq": [
+   "1H P (2C) X",
+   "1H P (2C) X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -26218,7 +28292,10 @@
  },
  {
   "id": "ouv.1H.P.2D.X.2S",
-  "seq": "1H P (2D) X",
+  "seq": [
+   "1H P (2D) X",
+   "1H P (2D) X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 4 and S >= max(S, H)",
   "forcing": "NF",
@@ -26228,7 +28305,10 @@
  },
  {
   "id": "ouv.1S.P.2C.X.2H",
-  "seq": "1S P (2C) X",
+  "seq": [
+   "1S P (2C) X",
+   "1S P (2C) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -26238,7 +28318,10 @@
  },
  {
   "id": "ouv.1S.P.2D.X.2H",
-  "seq": "1S P (2D) X",
+  "seq": [
+   "1S P (2D) X",
+   "1S P (2D) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 4 and H >= max(S, H)",
   "forcing": "NF",
@@ -26248,7 +28331,10 @@
  },
  {
   "id": "ouv.1C.P.1D.X.1NT",
-  "seq": "1C P (1D) X",
+  "seq": [
+   "1C P (1D) X",
+   "1C P (1D) X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('D') and hcp >= 5",
   "forcing": "NF",
@@ -26258,7 +28344,10 @@
  },
  {
   "id": "ouv.1C.P.1H.X.1NT",
-  "seq": "1C P (1H) X",
+  "seq": [
+   "1C P (1H) X",
+   "1C P (1H) X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('H') and hcp >= 5",
   "forcing": "NF",
@@ -26268,7 +28357,10 @@
  },
  {
   "id": "ouv.1C.P.1S.X.1NT",
-  "seq": "1C P (1S) X",
+  "seq": [
+   "1C P (1S) X",
+   "1C P (1S) X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('S') and hcp >= 5",
   "forcing": "NF",
@@ -26278,7 +28370,10 @@
  },
  {
   "id": "ouv.1D.P.1H.X.1NT",
-  "seq": "1D P (1H) X",
+  "seq": [
+   "1D P (1H) X",
+   "1D P (1H) X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('H') and hcp >= 5",
   "forcing": "NF",
@@ -26288,7 +28383,10 @@
  },
  {
   "id": "ouv.1D.P.1S.X.1NT",
-  "seq": "1D P (1S) X",
+  "seq": [
+   "1D P (1S) X",
+   "1D P (1S) X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('S') and hcp >= 5",
   "forcing": "NF",
@@ -26298,7 +28396,10 @@
  },
  {
   "id": "ouv.1H.P.1S.X.1NT",
-  "seq": "1H P (1S) X",
+  "seq": [
+   "1H P (1S) X",
+   "1H P (1S) X (XX)"
+  ],
   "call": "1NT",
   "cond": "stop('S') and hcp >= 5",
   "forcing": "NF",
@@ -26308,7 +28409,10 @@
  },
  {
   "id": "ouv.1C.P.1D.X.fitC",
-  "seq": "1C P (1D) X",
+  "seq": [
+   "1C P (1D) X",
+   "1C P (1D) X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -26318,7 +28422,10 @@
  },
  {
   "id": "ouv.1C.P.1H.X.fitC",
-  "seq": "1C P (1H) X",
+  "seq": [
+   "1C P (1H) X",
+   "1C P (1H) X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -26328,7 +28435,10 @@
  },
  {
   "id": "ouv.1C.P.1S.X.fitC",
-  "seq": "1C P (1S) X",
+  "seq": [
+   "1C P (1S) X",
+   "1C P (1S) X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 3",
   "forcing": "NF",
@@ -26338,7 +28448,10 @@
  },
  {
   "id": "ouv.1D.P.1H.X.fitD",
-  "seq": "1D P (1H) X",
+  "seq": [
+   "1D P (1H) X",
+   "1D P (1H) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -26348,7 +28461,10 @@
  },
  {
   "id": "ouv.1D.P.1S.X.fitD",
-  "seq": "1D P (1S) X",
+  "seq": [
+   "1D P (1S) X",
+   "1D P (1S) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -26358,7 +28474,10 @@
  },
  {
   "id": "ouv.1D.P.2C.X.fitD",
-  "seq": "1D P (2C) X",
+  "seq": [
+   "1D P (2C) X",
+   "1D P (2C) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 3",
   "forcing": "NF",
@@ -26368,7 +28487,10 @@
  },
  {
   "id": "ouv.1H.P.1S.X.fitH",
-  "seq": "1H P (1S) X",
+  "seq": [
+   "1H P (1S) X",
+   "1H P (1S) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -26378,7 +28500,10 @@
  },
  {
   "id": "ouv.1H.P.2C.X.fitH",
-  "seq": "1H P (2C) X",
+  "seq": [
+   "1H P (2C) X",
+   "1H P (2C) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -26388,7 +28513,10 @@
  },
  {
   "id": "ouv.1H.P.2D.X.fitH",
-  "seq": "1H P (2D) X",
+  "seq": [
+   "1H P (2D) X",
+   "1H P (2D) X (XX)"
+  ],
   "call": "2H",
   "cond": "H >= 3",
   "forcing": "NF",
@@ -26398,7 +28526,10 @@
  },
  {
   "id": "ouv.1S.P.2C.X.fitS",
-  "seq": "1S P (2C) X",
+  "seq": [
+   "1S P (2C) X",
+   "1S P (2C) X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 3",
   "forcing": "NF",
@@ -26408,7 +28539,10 @@
  },
  {
   "id": "ouv.1S.P.2D.X.fitS",
-  "seq": "1S P (2D) X",
+  "seq": [
+   "1S P (2D) X",
+   "1S P (2D) X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 3",
   "forcing": "NF",
@@ -26418,7 +28552,10 @@
  },
  {
   "id": "ouv.1S.P.2H.X.fitS",
-  "seq": "1S P (2H) X",
+  "seq": [
+   "1S P (2H) X",
+   "1S P (2H) X (XX)"
+  ],
   "call": "2S",
   "cond": "S >= 3",
   "forcing": "NF",
@@ -26428,7 +28565,10 @@
  },
  {
   "id": "ouv.1C.P.1H.X.m2D",
-  "seq": "1C P (1H) X",
+  "seq": [
+   "1C P (1H) X",
+   "1C P (1H) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -26438,7 +28578,10 @@
  },
  {
   "id": "ouv.1C.P.1S.X.m2D",
-  "seq": "1C P (1S) X",
+  "seq": [
+   "1C P (1S) X",
+   "1C P (1S) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -26448,7 +28591,10 @@
  },
  {
   "id": "ouv.1D.P.1H.X.m2C",
-  "seq": "1D P (1H) X",
+  "seq": [
+   "1D P (1H) X",
+   "1D P (1H) X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -26458,7 +28604,10 @@
  },
  {
   "id": "ouv.1D.P.1S.X.m2C",
-  "seq": "1D P (1S) X",
+  "seq": [
+   "1D P (1S) X",
+   "1D P (1S) X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -26468,7 +28617,10 @@
  },
  {
   "id": "ouv.1H.P.1S.X.m2D",
-  "seq": "1H P (1S) X",
+  "seq": [
+   "1H P (1S) X",
+   "1H P (1S) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -26478,7 +28630,10 @@
  },
  {
   "id": "ouv.1H.P.1S.X.m2C",
-  "seq": "1H P (1S) X",
+  "seq": [
+   "1H P (1S) X",
+   "1H P (1S) X (XX)"
+  ],
   "call": "2C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -26488,7 +28643,10 @@
  },
  {
   "id": "ouv.1H.P.2C.X.m2D",
-  "seq": "1H P (2C) X",
+  "seq": [
+   "1H P (2C) X",
+   "1H P (2C) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -26498,7 +28656,10 @@
  },
  {
   "id": "ouv.1H.P.2D.X.m3C",
-  "seq": "1H P (2D) X",
+  "seq": [
+   "1H P (2D) X",
+   "1H P (2D) X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -26508,7 +28669,10 @@
  },
  {
   "id": "ouv.1S.P.2C.X.m2D",
-  "seq": "1S P (2C) X",
+  "seq": [
+   "1S P (2C) X",
+   "1S P (2C) X (XX)"
+  ],
   "call": "2D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -26518,7 +28682,10 @@
  },
  {
   "id": "ouv.1S.P.2D.X.m3C",
-  "seq": "1S P (2D) X",
+  "seq": [
+   "1S P (2D) X",
+   "1S P (2D) X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -26528,7 +28695,10 @@
  },
  {
   "id": "ouv.1S.P.2H.X.m3D",
-  "seq": "1S P (2H) X",
+  "seq": [
+   "1S P (2H) X",
+   "1S P (2H) X (XX)"
+  ],
   "call": "3D",
   "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
   "forcing": "NF",
@@ -26538,7 +28708,10 @@
  },
  {
   "id": "ouv.1S.P.2H.X.m3C",
-  "seq": "1S P (2H) X",
+  "seq": [
+   "1S P (2H) X",
+   "1S P (2H) X (XX)"
+  ],
   "call": "3C",
   "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
   "forcing": "NF",
@@ -26548,7 +28721,10 @@
  },
  {
   "id": "ouv.1C.P.1D.X.defC",
-  "seq": "1C P (1D) X",
+  "seq": [
+   "1C P (1D) X",
+   "1C P (1D) X (XX)"
+  ],
   "call": "2C",
   "cond": "true",
   "forcing": "NF",
@@ -26558,7 +28734,10 @@
  },
  {
   "id": "ouv.1C.P.1H.X.defC",
-  "seq": "1C P (1H) X",
+  "seq": [
+   "1C P (1H) X",
+   "1C P (1H) X (XX)"
+  ],
   "call": "2C",
   "cond": "true",
   "forcing": "NF",
@@ -26568,7 +28747,10 @@
  },
  {
   "id": "ouv.1C.P.1S.X.defC",
-  "seq": "1C P (1S) X",
+  "seq": [
+   "1C P (1S) X",
+   "1C P (1S) X (XX)"
+  ],
   "call": "2C",
   "cond": "true",
   "forcing": "NF",
@@ -26578,7 +28760,10 @@
  },
  {
   "id": "ouv.1D.P.1H.X.defD",
-  "seq": "1D P (1H) X",
+  "seq": [
+   "1D P (1H) X",
+   "1D P (1H) X (XX)"
+  ],
   "call": "2D",
   "cond": "true",
   "forcing": "NF",
@@ -26588,7 +28773,10 @@
  },
  {
   "id": "ouv.1D.P.1S.X.defD",
-  "seq": "1D P (1S) X",
+  "seq": [
+   "1D P (1S) X",
+   "1D P (1S) X (XX)"
+  ],
   "call": "2D",
   "cond": "true",
   "forcing": "NF",
@@ -26598,7 +28786,10 @@
  },
  {
   "id": "ouv.1D.P.2C.X.defD",
-  "seq": "1D P (2C) X",
+  "seq": [
+   "1D P (2C) X",
+   "1D P (2C) X (XX)"
+  ],
   "call": "2D",
   "cond": "true",
   "forcing": "NF",
@@ -26608,7 +28799,10 @@
  },
  {
   "id": "ouv.1H.P.1S.X.defH",
-  "seq": "1H P (1S) X",
+  "seq": [
+   "1H P (1S) X",
+   "1H P (1S) X (XX)"
+  ],
   "call": "2H",
   "cond": "true",
   "forcing": "NF",
@@ -26618,7 +28812,10 @@
  },
  {
   "id": "ouv.1H.P.2C.X.defH",
-  "seq": "1H P (2C) X",
+  "seq": [
+   "1H P (2C) X",
+   "1H P (2C) X (XX)"
+  ],
   "call": "2H",
   "cond": "true",
   "forcing": "NF",
@@ -26628,7 +28825,10 @@
  },
  {
   "id": "ouv.1H.P.2D.X.defH",
-  "seq": "1H P (2D) X",
+  "seq": [
+   "1H P (2D) X",
+   "1H P (2D) X (XX)"
+  ],
   "call": "2H",
   "cond": "true",
   "forcing": "NF",
@@ -26638,7 +28838,10 @@
  },
  {
   "id": "ouv.1S.P.2C.X.defS",
-  "seq": "1S P (2C) X",
+  "seq": [
+   "1S P (2C) X",
+   "1S P (2C) X (XX)"
+  ],
   "call": "2S",
   "cond": "true",
   "forcing": "NF",
@@ -26648,7 +28851,10 @@
  },
  {
   "id": "ouv.1S.P.2D.X.defS",
-  "seq": "1S P (2D) X",
+  "seq": [
+   "1S P (2D) X",
+   "1S P (2D) X (XX)"
+  ],
   "call": "2S",
   "cond": "true",
   "forcing": "NF",
@@ -26658,7 +28864,10 @@
  },
  {
   "id": "ouv.1S.P.2H.X.defS",
-  "seq": "1S P (2H) X",
+  "seq": [
+   "1S P (2H) X",
+   "1S P (2H) X (XX)"
+  ],
   "call": "2S",
   "cond": "true",
   "forcing": "NF",

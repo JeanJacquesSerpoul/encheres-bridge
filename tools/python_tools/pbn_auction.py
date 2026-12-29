@@ -226,17 +226,11 @@ def generate_auction(rules, hands, dealer, options=(), lang="FR", opps_pass=Fals
     for i in range(60):
         seat = (start + i) % 4
         pair = seat % 2
-        seq = []
-        for who, c in history:       # séquence vue par la paire qui parle
-            if who % 2 == pair:
-                seq.append(c)
-            elif c != "P":
-                seq.append(f"({c})")
         opener = next((w % 2 for w, c in history if c != "P"), None)  # paire qui a ouvert
         forced = opps_pass and opener is not None and pair != opener
         ctx = sr.context(ruled, seat)
-        r = None if forced else sr.choose(rules, " ".join(seq), parsed[SEATS[seat]], options, trump[pair],
-                                          vuln[pair], vuln[1 - pair], (seat - start) % 4 + 1, ctx)
+        r = None if forced else sr.choose_after(rules, ruled, seat, parsed[SEATS[seat]], options, trump[pair],
+                                                vuln[pair], vuln[1 - pair], (seat - start) % 4 + 1, ctx)
         note = None
         if forced:
             note = MSG[lang]["opp_pass"]

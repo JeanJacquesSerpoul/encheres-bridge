@@ -115,8 +115,8 @@ Deux lots sont joués, chacun avec son total :
   donnes de la graine 77001. Ne pas y régler de seuil : un gain qui n'existe
   que sur le banc est un sur-ajustement.
 
-**Gains factices.** Quand l'adversaire contre un Stayman ou un Texas et que
-l'ouvreur passe faute de règle, les anciennes règles jouent leur enchère
+**Gains factices.** Quand l'adversaire contre une enchère forcing et qu'aucune
+règle n'y répond, le partenaire passe : les anciennes règles jouent leur enchère
 conventionnelle contrée et chutent lourdement. C'est un trou chez elles, pas un
 mérite des nouvelles. Le bilan isole ces donnes (« dont … IMP ») ; seul le reste
 compte. `PAR_MATCH_OUT=<fichier>` liste toutes les donnes enchéries autrement,

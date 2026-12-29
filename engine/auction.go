@@ -27,7 +27,10 @@ type SeatCall struct {
 	Why    fallback // why there is no rule
 	Denied *Rule    // illegalBy: the rule whose call was illegal
 	Seq    []string // the sequence the pair saw, in rule notation
-	Trace  []traceStep
+	// Undoubled: no rule covers Seq, and the rule was found by leaving out the
+	// opponents' doubles of the pair's forcing calls (see undoubled).
+	Undoubled bool
+	Trace     []traceStep
 }
 
 // Engine bids one deal, each pair with its rule set (N/S = 0, E/W = 1): the
@@ -78,6 +81,42 @@ func pairSequence(history []SeatCall, seat int) []string {
 		}
 	}
 	return seq
+}
+
+// undoubled is pairSequence without the opponents' doubles of a forcing bid of
+// the pair (Stayman, a transfer, a fourth suit...), and whether there was one.
+// The bid still asks its question: where no rule says what the double changes,
+// the pair carries on as if the opponent had passed.
+func undoubled(history []SeatCall, seat int) ([]string, bool) {
+	var kept []SeatCall
+	var last *SeatCall // the last bid
+	found := false
+	for i := range history {
+		c := &history[i]
+		if c.Call.IsBid() {
+			last = c
+		}
+		if c.Call.Kind == KindDouble && sideOf(c.Seat) != sideOf(seat) &&
+			last.Rule != nil && contextForcing[last.Rule.Forcing] {
+			found = true
+			continue
+		}
+		kept = append(kept, *c)
+	}
+	return pairSequence(kept, seat), found
+}
+
+// chooseAfter is the rule the seat follows after history: the first that covers the
+// sequence its pair sees, else, after a doubled forcing bid, the first that
+// covers the sequence without that double.
+func (rs *RuleSet) chooseAfter(history []SeatCall, seat int, f *features, options map[string]bool, trump string) (r *Rule, without bool) {
+	if r = rs.choose(pairSequence(history, seat), f, options, trump); r != nil {
+		return r, false
+	}
+	if seq, doubled := undoubled(history, seat); doubled {
+		r = rs.choose(seq, f, options, trump)
+	}
+	return r, r != nil
 }
 
 // legalCall reports whether seat may make call after history.
@@ -202,7 +241,8 @@ func (e *Engine) Run() []SeatCall {
 		seq := pairSequence(history, seat)
 		sc := SeatCall{Seat: seat, Call: passCall, Seq: seq}
 		setContext(feats[seat], history, seat)
-		r := e.rules[sideOf(seat)].choose(seq, feats[seat], e.options, trump[sideOf(seat)])
+		r, without := e.rules[sideOf(seat)].chooseAfter(history, seat, feats[seat], e.options, trump[sideOf(seat)])
+		sc.Undoubled = without
 		switch {
 		case r == nil:
 			sc.Why = noRule

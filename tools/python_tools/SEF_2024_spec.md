@@ -174,6 +174,7 @@ pour chaque règle r dans l'ordre du fichier :
 renvoyer « séquence non codée »
 ```
 
+- **Enchère forcing contrée** : si aucune règle ne couvre la séquence, on recommence une fois sans les contres adverses `(X)` qui portent sur une enchère de la paire dont la règle est `F1`, `FM`, `REL`, `ASK` ou `TO` : le partenaire répond comme si l'adversaire avait passé. Une règle écrite pour la séquence contrée garde donc toujours la priorité, et le contre d'une enchère non forcing n'est jamais ignoré (la passe y est un choix possible). `undoubled` et `choose_after` dans `sef_rules.py`, `undoubled` et `chooseAfter` dans le moteur Go.
 - Le résultat est la **règle** trouvée : l'application utilise `call`, affiche `meaning` si `alert` est vrai, et met à jour l'atout si `trump` est présent.
 - **Séquence non codée** : aucune règle ne s'applique. L'application doit le signaler (et, par exemple, laisser l'utilisateur choisir) ; ce n'est pas une passe.
 - Les règles ne vérifient pas la légalité : une enchère renvoyée qui ne serait pas supérieure à la précédente est un défaut des règles et doit être signalée.

@@ -50,8 +50,8 @@ type matchResult struct {
 
 // passedOut is the rule of the final contract when it is a forcing bid that
 // the old rules' pair let play doubled: a Stayman or a transfer doubled for
-// the lead, that its opener passes because no rule covers the double. ""
-// otherwise.
+// the lead, that its opener passes because no rule answers it, doubled or not
+// (undoubled). "" otherwise.
 func passedOut(calls []SeatCall, was int) string {
 	contract, declarer, doubled := finalContract(calls)
 	if declarer < 0 || !contract.IsBid() || !doubled || sideOf(declarer) != was {
@@ -258,12 +258,12 @@ func TestMatchSeesWhoGains(t *testing.T) {
 }
 
 // TestMatchFlagsPassedForcingBid: a doubled Stayman that opener passes for want
-// of a rule is reported as a hole, whichever side holds the new rules.
+// of a rule is reported as a hole, whichever side holds the new rules. The
+// rules have no answer at all: with one, the engine ignores the double.
 func TestMatchFlagsPassedForcingBid(t *testing.T) {
 	const system = `
 - {id: open, seq: "", call: 1NT, cond: "seat == 1", forcing: NF, meaning: x, meaning_en: x, status: infere}
 - {id: stayman, seq: "1NT", call: 2C, cond: "true", forcing: F1, meaning: x, meaning_en: x, status: infere}
-- {id: answer, seq: "1NT 2C", call: 2D, cond: "true", forcing: NF, meaning: x, meaning_en: x, status: infere}
 `
 	load := func(text string) *RuleSet {
 		rs, err := LoadRules([]byte(text))

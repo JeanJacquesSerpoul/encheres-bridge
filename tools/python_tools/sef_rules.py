@@ -332,6 +332,30 @@ def context(history, seat):
     return {'lvl': lvl, 'p_suit': p_suit, 'p_len': p_len, 'p_forcing': p_forcing}
 
 
+def pair_sequence(history, seat):
+    """Séquence vue par la paire de `seat` : ses appels, et ceux des adversaires entre parenthèses, passes omises.
+    history : liste de (siège, appel, règle ou None), dans l'ordre."""
+    seq = []
+    for who, call, _r in history:
+        if who % 2 == seat % 2:
+            seq.append(call)
+        elif call != 'P':
+            seq.append('(%s)' % call)
+    return ' '.join(seq)
+
+
+def undoubled(history, seat):
+    """L'enchère sans les contres adverses d'une enchère forcing de la paire (§ 6 de la spécification)."""
+    kept, last = [], None
+    for who, call, r in history:
+        if call[0].isdigit():
+            last = r
+        if call == 'X' and who % 2 != seat % 2 and last and last['forcing'] in CTX_FORCING:
+            continue
+        kept.append((who, call, r))
+    return kept
+
+
 def seq_level(seq):
     """Palier le plus élevé d'une séquence, quand l'historique complet manque."""
     lv = [int(a[0]) for t in seq.split() for a in t.strip('()').split('|') if a[:1].isdigit()]
@@ -353,6 +377,17 @@ def choose(rules, seq, hand, options=(), trump=None, vul=False, opp_vul=False, s
         if rule_matches(r, seq, trump) and eval(r['_code'], {'__builtins__': {}}, env):
             return r
     return None
+
+
+def choose_after(rules, history, seat, hand, *args):
+    """Règle suivie par `seat` après history : la séquence vue par sa paire, sinon, après une enchère forcing
+    contrée, la même séquence sans ce contre. args : ceux de choose, après la main."""
+    r = choose(rules, pair_sequence(history, seat), hand, *args)
+    if r is None:
+        kept = undoubled(history, seat)
+        if len(kept) < len(history):
+            r = choose(rules, pair_sequence(kept, seat), hand, *args)
+    return r
 
 
 # ---------------------------------------------------------------- simulation

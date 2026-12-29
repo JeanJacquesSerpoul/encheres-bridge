@@ -8346,6 +8346,15 @@
   meaning: "Soutien fort : 18+ H, 4 atouts"
   meaning_en: "Strong raise: 18+ HCP, 4-card support"
   status: infere
+- id: "dblF.{o}.{c}.fit.3NT"
+  for: [{o: "1C", c: "1D", s: "D", os: "C"}, {o: "1D", c: "2C", s: "C", os: "D"}, {o: "1H", c: "2C", s: "C", os: "H"}, {o: "1H", c: "2D", s: "D", os: "H"}, {o: "1S", c: "2C", s: "C", os: "S"}, {o: "1S", c: "2D", s: "D", os: "S"}]
+  seq: ["({o}) X {c} 3{s}", "({o}) P X {c} 3{s}"]
+  call: "3NT"
+  cond: "hcp >= 6 and stop('{os}')"
+  forcing: SO
+  meaning: "Accepte : 3SA avec l'arrêt"
+  meaning_en: "Accepts: 3NT with the stopper"
+  status: infere
 - id: "dblF.{o}.{c}.{j}.4{t}"
   for: [{o: "1C", c: "1D", j: "1S", t: "S"}, {o: "1C", c: "1D", j: "1H", t: "H"}, {o: "1C", c: "1H", j: "1S", t: "S"}, {o: "1C", c: "1S", j: "2H", t: "H"}, {o: "1D", c: "1H", j: "1S", t: "S"}, {o: "1D", c: "1S", j: "2H", t: "H"}, {o: "1D", c: "2C", j: "2S", t: "S"}, {o: "1D", c: "2C", j: "2H", t: "H"}, {o: "1H", c: "2C", j: "2S", t: "S"}, {o: "1H", c: "2D", j: "2S", t: "S"}, {o: "1S", c: "2C", j: "2H", t: "H"}, {o: "1S", c: "2D", j: "2H", t: "H"}, {o: "2H", c: "3C", j: "3S", t: "S"}, {o: "2H", c: "3D", j: "3S", t: "S"}, {o: "2S", c: "3C", j: "3H", t: "H"}, {o: "2S", c: "3D", j: "3H", t: "H"}]
   seq: ["({o}) X {c} {j}", "({o}) P X {c} {j}"]
@@ -8704,7 +8713,7 @@
   alert: true
 - id: "ouv.{x}.{y}.P.X.pen"
   for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}, {x: "1D", y: "2C", ys: "C"}, {x: "1H", y: "2C", ys: "C"}, {x: "1H", y: "2D", ys: "D"}, {x: "1S", y: "2C", ys: "C"}, {x: "1S", y: "2D", ys: "D"}, {x: "1S", y: "2H", ys: "H"}, {x: "1C", y: "2H", ys: "H"}, {x: "1C", y: "2S", ys: "S"}, {x: "1D", y: "2H", ys: "H"}, {x: "1D", y: "2S", ys: "S"}, {x: "1H", y: "2S", ys: "S"}]
-  seq: "{x} ({y}) P X"
+  seq: ["{x} ({y}) P X", "{x} ({y}) P X (XX)"]
   call: "P"
   cond: "{ys} >= 5 and top('{ys}') >= 1 and hcp >= 5"
   forcing: NF
@@ -8713,7 +8722,7 @@
   status: infere
 - id: "ouv.{x}.{y}.P.X.{j}"
   for: [{x: "1C", y: "1D", j: "1S", t: "S"}, {x: "1C", y: "1D", j: "1H", t: "H"}, {x: "1C", y: "1H", j: "1S", t: "S"}, {x: "1C", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "1H", j: "1S", t: "S"}, {x: "1D", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2S", t: "S"}, {x: "1D", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2C", j: "2H", t: "H"}, {x: "1S", y: "2D", j: "2H", t: "H"}, {x: "1C", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2S", j: "3H", t: "H"}, {x: "1D", y: "2H", j: "2S", t: "S"}, {x: "1D", y: "2S", j: "3H", t: "H"}]
-  seq: "{x} ({y}) P X"
+  seq: ["{x} ({y}) P X", "{x} ({y}) P X (XX)"]
   call: "{j}"
   cond: "{t} >= 4 and {t} >= max(S, H)"
   forcing: NF
@@ -8722,7 +8731,7 @@
   status: infere
 - id: "ouv.{x}.{y}.P.X.1NT"
   for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}]
-  seq: "{x} ({y}) P X"
+  seq: ["{x} ({y}) P X", "{x} ({y}) P X (XX)"]
   call: "1NT"
   cond: "stop('{ys}') and hcp >= 5"
   forcing: NF
@@ -8731,7 +8740,7 @@
   status: infere
 - id: "ouv.{x}.{y}.P.X.fit{t}"
   for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2H", j: "3C", t: "C"}, {x: "1C", y: "2S", j: "3C", t: "C"}, {x: "1D", y: "2H", j: "3D", t: "D"}, {x: "1D", y: "2S", j: "3D", t: "D"}, {x: "1H", y: "2S", j: "3H", t: "H"}]
-  seq: "{x} ({y}) P X"
+  seq: ["{x} ({y}) P X", "{x} ({y}) P X (XX)"]
   call: "{j}"
   cond: "{t} >= 3"
   forcing: NF
@@ -8740,7 +8749,7 @@
   status: infere
 - id: "ouv.{x}.{y}.P.X.m{j}"
   for: [{x: "1C", y: "1H", j: "2D", t: "D"}, {x: "1C", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "1H", j: "2C", t: "C"}, {x: "1D", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2C", j: "2D", t: "D"}, {x: "1S", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2H", j: "3D", t: "D"}, {x: "1S", y: "2H", j: "3C", t: "C"}, {x: "1C", y: "2H", j: "3D", t: "D"}, {x: "1C", y: "2S", j: "3D", t: "D"}, {x: "1D", y: "2H", j: "3C", t: "C"}, {x: "1D", y: "2S", j: "3C", t: "C"}, {x: "1H", y: "2S", j: "3D", t: "D"}, {x: "1H", y: "2S", j: "3C", t: "C"}]
-  seq: "{x} ({y}) P X"
+  seq: ["{x} ({y}) P X", "{x} ({y}) P X (XX)"]
   call: "{j}"
   cond: "{t} >= 5 or ({t} >= 4 and {t} == max(S, H, D, C))"
   forcing: NF
@@ -8749,7 +8758,7 @@
   status: infere
 - id: "ouv.{x}.{y}.P.X.def{t}"
   for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2H", j: "3C", t: "C"}, {x: "1C", y: "2S", j: "3C", t: "C"}, {x: "1D", y: "2H", j: "3D", t: "D"}, {x: "1D", y: "2S", j: "3D", t: "D"}, {x: "1H", y: "2S", j: "3H", t: "H"}]
-  seq: "{x} ({y}) P X"
+  seq: ["{x} ({y}) P X", "{x} ({y}) P X (XX)"]
   call: "{j}"
   cond: "true"
   forcing: NF
@@ -8766,6 +8775,116 @@
   meaning: "Passe"
   meaning_en: "Pass"
   status: infere
+# --- l'ouvreur fort après la réponse à son contre
+# en: the strong opener after the answer to his double
+- id: "ouv.{x}.{y}.P.X.{j}.4{t}"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H"}, {x: "1C", y: "1D", j: "1S", t: "S"}, {x: "1C", y: "1H", j: "1S", t: "S"}, {x: "1C", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "1H", j: "1S", t: "S"}, {x: "1D", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2C", j: "2H", t: "H"}, {x: "1S", y: "2D", j: "2H", t: "H"}, {x: "1C", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2S", j: "3H", t: "H"}, {x: "1D", y: "2H", j: "2S", t: "S"}, {x: "1D", y: "2S", j: "3H", t: "H"}]
+  seq: "{x} ({y}) P X {j}"
+  call: "4{t}"
+  cond: "{t} >= 4 and hld >= 22"
+  forcing: SO
+  meaning: "Fit 4e et main très forte : manche"
+  meaning_en: "4-card fit and a very strong hand: game"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.{j}.3{t}"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H", r: "3H"}, {x: "1C", y: "1D", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1D", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2D", j: "2S", t: "S", r: "3S"}, {x: "1S", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1S", y: "2D", j: "2H", t: "H", r: "3H"}, {x: "1C", y: "2H", j: "2S", t: "S", r: "3S"}, {x: "1D", y: "2H", j: "2S", t: "S", r: "3S"}]
+  seq: "{x} ({y}) P X {j}"
+  call: "3{t}"
+  cond: "{t} >= 4 and hld >= 20"
+  forcing: INV
+  meaning: "Fit 4e et main forte : invitation"
+  meaning_en: "4-card fit and a strong hand: invitational"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.{j}.3{t}.4{t}"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H", r: "3H"}, {x: "1C", y: "1D", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1D", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2D", j: "2S", t: "S", r: "3S"}, {x: "1S", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1S", y: "2D", j: "2H", t: "H", r: "3H"}, {x: "1C", y: "2H", j: "2S", t: "S", r: "3S"}, {x: "1D", y: "2H", j: "2S", t: "S", r: "3S"}]
+  seq: "{x} ({y}) P X {j} 3{t}"
+  call: "4{t}"
+  cond: "hcp >= 5"
+  forcing: SO
+  meaning: "Accepte l'invitation"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.{j}.3{t}.P"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H", r: "3H"}, {x: "1C", y: "1D", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1D", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2D", j: "2S", t: "S", r: "3S"}, {x: "1S", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1S", y: "2D", j: "2H", t: "H", r: "3H"}, {x: "1C", y: "2H", j: "2S", t: "S", r: "3S"}, {x: "1D", y: "2H", j: "2S", t: "S", r: "3S"}]
+  seq: "{x} ({y}) P X {j} 3{t}"
+  call: "P"
+  cond: "true"
+  forcing: NF
+  meaning: "Refuse l'invitation"
+  meaning_en: "Declines the invitation"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.{j}.4{t}"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H"}, {x: "1C", y: "1D", j: "1S", t: "S"}, {x: "1C", y: "1H", j: "1S", t: "S"}, {x: "1C", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "1H", j: "1S", t: "S"}, {x: "1D", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2C", j: "2H", t: "H"}, {x: "1S", y: "2D", j: "2H", t: "H"}]
+  seq: "{x} P ({y}) X {j}"
+  call: "4{t}"
+  cond: "{t} >= 4 and hld >= 22"
+  forcing: SO
+  meaning: "Fit 4e et main très forte : manche"
+  meaning_en: "4-card fit and a very strong hand: game"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.{j}.3{t}"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H", r: "3H"}, {x: "1C", y: "1D", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1D", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2D", j: "2S", t: "S", r: "3S"}, {x: "1S", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1S", y: "2D", j: "2H", t: "H", r: "3H"}]
+  seq: "{x} P ({y}) X {j}"
+  call: "3{t}"
+  cond: "{t} >= 4 and hld >= 20"
+  forcing: INV
+  meaning: "Fit 4e et main forte : invitation"
+  meaning_en: "4-card fit and a strong hand: invitational"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.{j}.3{t}.4{t}"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H", r: "3H"}, {x: "1C", y: "1D", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1D", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2D", j: "2S", t: "S", r: "3S"}, {x: "1S", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1S", y: "2D", j: "2H", t: "H", r: "3H"}]
+  seq: "{x} P ({y}) X {j} 3{t}"
+  call: "4{t}"
+  cond: "hcp >= 3"
+  forcing: SO
+  meaning: "Accepte l'invitation"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.{j}.3{t}.P"
+  for: [{x: "1C", y: "1D", j: "1H", t: "H", r: "3H"}, {x: "1C", y: "1D", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1C", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "1H", j: "1S", t: "S", r: "3S"}, {x: "1D", y: "1S", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1D", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2C", j: "2S", t: "S", r: "3S"}, {x: "1H", y: "2D", j: "2S", t: "S", r: "3S"}, {x: "1S", y: "2C", j: "2H", t: "H", r: "3H"}, {x: "1S", y: "2D", j: "2H", t: "H", r: "3H"}]
+  seq: "{x} P ({y}) X {j} 3{t}"
+  call: "P"
+  cond: "true"
+  forcing: NF
+  meaning: "Refuse l'invitation"
+  meaning_en: "Declines the invitation"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.({z}).{k}"
+  for: [{x: "1C", y: "1D", z: "2D", k: "2S", s: "S", m: 4}, {x: "1C", y: "1D", z: "2D", k: "2H", s: "H", m: 4}, {x: "1C", y: "1D", z: "3D", k: "3S", s: "S", m: 8}, {x: "1C", y: "1D", z: "3D", k: "3H", s: "H", m: 8}, {x: "1C", y: "1H", z: "2H", k: "2S", s: "S", m: 4}, {x: "1C", y: "1H", z: "3H", k: "3S", s: "S", m: 8}, {x: "1C", y: "1S", z: "2S", k: "3H", s: "H", m: 8}, {x: "1D", y: "1H", z: "2H", k: "2S", s: "S", m: 4}, {x: "1D", y: "1H", z: "3H", k: "3S", s: "S", m: 8}, {x: "1D", y: "1S", z: "2S", k: "3H", s: "H", m: 8}, {x: "1D", y: "2C", z: "3C", k: "3S", s: "S", m: 8}, {x: "1D", y: "2C", z: "3C", k: "3H", s: "H", m: 8}, {x: "1H", y: "2C", z: "3C", k: "3S", s: "S", m: 8}, {x: "1H", y: "2D", z: "3D", k: "3S", s: "S", m: 8}, {x: "1S", y: "2C", z: "3C", k: "3H", s: "H", m: 8}, {x: "1S", y: "2D", z: "3D", k: "3H", s: "H", m: 8}, {x: "1C", y: "2H", z: "3H", k: "3S", s: "S", m: 8}, {x: "1D", y: "2H", z: "3H", k: "3S", s: "S", m: 8}]
+  seq: "{x} ({y}) P X ({z})"
+  call: "{k}"
+  cond: "{s} >= 4 and hcp >= {m}"
+  forcing: NF
+  meaning: "Réponse au contre malgré la surenchère : majeure 4e"
+  meaning_en: "Answer to the double over the raise: 4-card major"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.{j}.({z}).{k}"
+  for: [{x: "1C", y: "1D", z: "2D", j: "1S", k: "2S", s: "S"}, {x: "1C", y: "1D", z: "2D", j: "1H", k: "2H", s: "H"}, {x: "1C", y: "1H", z: "2H", j: "1S", k: "2S", s: "S"}, {x: "1C", y: "1S", z: "2S", j: "2H", k: "3H", s: "H"}, {x: "1D", y: "1H", z: "2H", j: "1S", k: "2S", s: "S"}, {x: "1D", y: "1S", z: "2S", j: "2H", k: "3H", s: "H"}, {x: "1D", y: "2C", z: "3C", j: "2S", k: "3S", s: "S"}, {x: "1D", y: "2C", z: "3C", j: "2H", k: "3H", s: "H"}, {x: "1H", y: "2C", z: "3C", j: "2S", k: "3S", s: "S"}, {x: "1H", y: "2D", z: "3D", j: "2S", k: "3S", s: "S"}, {x: "1S", y: "2C", z: "3C", j: "2H", k: "3H", s: "H"}, {x: "1S", y: "2D", z: "3D", j: "2H", k: "3H", s: "H"}, {x: "1C", y: "2H", z: "3H", j: "2S", k: "3S", s: "S"}, {x: "1D", y: "2H", z: "3H", j: "2S", k: "3S", s: "S"}]
+  seq: "{x} ({y}) P X {j} ({z})"
+  call: "{k}"
+  cond: "{s} >= 4 and hld >= 17"
+  forcing: NF
+  meaning: "Fit 4e : on dispute la partielle"
+  meaning_en: "4-card fit: competing for the partscore"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.({z}).{k}"
+  for: [{x: "1C", y: "1D", z: "2D", k: "2S", s: "S", m: 4}, {x: "1C", y: "1D", z: "2D", k: "2H", s: "H", m: 4}, {x: "1C", y: "1D", z: "3D", k: "3S", s: "S", m: 8}, {x: "1C", y: "1D", z: "3D", k: "3H", s: "H", m: 8}, {x: "1C", y: "1H", z: "2H", k: "2S", s: "S", m: 4}, {x: "1C", y: "1H", z: "3H", k: "3S", s: "S", m: 8}, {x: "1C", y: "1S", z: "2S", k: "3H", s: "H", m: 8}, {x: "1D", y: "1H", z: "2H", k: "2S", s: "S", m: 4}, {x: "1D", y: "1H", z: "3H", k: "3S", s: "S", m: 8}, {x: "1D", y: "1S", z: "2S", k: "3H", s: "H", m: 8}, {x: "1D", y: "2C", z: "3C", k: "3S", s: "S", m: 8}, {x: "1D", y: "2C", z: "3C", k: "3H", s: "H", m: 8}, {x: "1H", y: "2C", z: "3C", k: "3S", s: "S", m: 8}, {x: "1H", y: "2D", z: "3D", k: "3S", s: "S", m: 8}, {x: "1S", y: "2C", z: "3C", k: "3H", s: "H", m: 8}, {x: "1S", y: "2D", z: "3D", k: "3H", s: "H", m: 8}]
+  seq: "{x} P ({y}) X ({z})"
+  call: "{k}"
+  cond: "{s} >= 4 and hcp >= {m}"
+  forcing: NF
+  meaning: "Réponse au contre malgré la surenchère : majeure 4e"
+  meaning_en: "Answer to the double over the raise: 4-card major"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.{j}.({z}).{k}"
+  for: [{x: "1C", y: "1D", z: "2D", j: "1S", k: "2S", s: "S"}, {x: "1C", y: "1D", z: "2D", j: "1H", k: "2H", s: "H"}, {x: "1C", y: "1H", z: "2H", j: "1S", k: "2S", s: "S"}, {x: "1C", y: "1S", z: "2S", j: "2H", k: "3H", s: "H"}, {x: "1D", y: "1H", z: "2H", j: "1S", k: "2S", s: "S"}, {x: "1D", y: "1S", z: "2S", j: "2H", k: "3H", s: "H"}, {x: "1D", y: "2C", z: "3C", j: "2S", k: "3S", s: "S"}, {x: "1D", y: "2C", z: "3C", j: "2H", k: "3H", s: "H"}, {x: "1H", y: "2C", z: "3C", j: "2S", k: "3S", s: "S"}, {x: "1H", y: "2D", z: "3D", j: "2S", k: "3S", s: "S"}, {x: "1S", y: "2C", z: "3C", j: "2H", k: "3H", s: "H"}, {x: "1S", y: "2D", z: "3D", j: "2H", k: "3H", s: "H"}]
+  seq: "{x} P ({y}) X {j} ({z})"
+  call: "{k}"
+  cond: "{s} >= 4 and hld >= 17"
+  forcing: NF
+  meaning: "Fit 4e : on dispute la partielle"
+  meaning_en: "4-card fit: competing for the partscore"
+  status: infere
 # --- l'ouvreur fort quand le partenaire a passé et que l'adversaire réveille
 # en: the strong opener when partner has passed and the opponents balance
 - id: "ouv.{x}.P.{y}.X"
@@ -8780,7 +8899,7 @@
   alert: true
 - id: "ouv.{x}.P.{y}.X.pen"
   for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1D", y: "2C", ys: "C"}, {x: "1H", y: "1S", ys: "S"}, {x: "1H", y: "2C", ys: "C"}, {x: "1H", y: "2D", ys: "D"}, {x: "1S", y: "2C", ys: "C"}, {x: "1S", y: "2D", ys: "D"}, {x: "1S", y: "2H", ys: "H"}]
-  seq: "{x} P ({y}) X"
+  seq: ["{x} P ({y}) X", "{x} P ({y}) X (XX)"]
   call: "P"
   cond: "{ys} >= 5 and top('{ys}') >= 1 and hcp >= 5"
   forcing: NF
@@ -8789,7 +8908,7 @@
   status: infere
 - id: "ouv.{x}.P.{y}.X.{j}"
   for: [{x: "1C", y: "1D", j: "1S", t: "S"}, {x: "1C", y: "1D", j: "1H", t: "H"}, {x: "1C", y: "1H", j: "1S", t: "S"}, {x: "1C", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "1H", j: "1S", t: "S"}, {x: "1D", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2S", t: "S"}, {x: "1D", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2C", j: "2H", t: "H"}, {x: "1S", y: "2D", j: "2H", t: "H"}]
-  seq: "{x} P ({y}) X"
+  seq: ["{x} P ({y}) X", "{x} P ({y}) X (XX)"]
   call: "{j}"
   cond: "{t} >= 4 and {t} >= max(S, H)"
   forcing: NF
@@ -8798,7 +8917,7 @@
   status: infere
 - id: "ouv.{x}.P.{y}.X.1NT"
   for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}]
-  seq: "{x} P ({y}) X"
+  seq: ["{x} P ({y}) X", "{x} P ({y}) X (XX)"]
   call: "1NT"
   cond: "stop('{ys}') and hcp >= 5"
   forcing: NF
@@ -8807,7 +8926,7 @@
   status: infere
 - id: "ouv.{x}.P.{y}.X.fit{t}"
   for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}]
-  seq: "{x} P ({y}) X"
+  seq: ["{x} P ({y}) X", "{x} P ({y}) X (XX)"]
   call: "{j}"
   cond: "{t} >= 3"
   forcing: NF
@@ -8816,7 +8935,7 @@
   status: infere
 - id: "ouv.{x}.P.{y}.X.m{j}"
   for: [{x: "1C", y: "1H", j: "2D", t: "D"}, {x: "1C", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "1H", j: "2C", t: "C"}, {x: "1D", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2C", j: "2D", t: "D"}, {x: "1S", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2H", j: "3D", t: "D"}, {x: "1S", y: "2H", j: "3C", t: "C"}]
-  seq: "{x} P ({y}) X"
+  seq: ["{x} P ({y}) X", "{x} P ({y}) X (XX)"]
   call: "{j}"
   cond: "{t} >= 5 or ({t} >= 4 and {t} == max(S, H, D, C))"
   forcing: NF
@@ -8825,7 +8944,7 @@
   status: infere
 - id: "ouv.{x}.P.{y}.X.def{t}"
   for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}]
-  seq: "{x} P ({y}) X"
+  seq: ["{x} P ({y}) X", "{x} P ({y}) X (XX)"]
   call: "{j}"
   cond: "true"
   forcing: NF

@@ -903,13 +903,13 @@ Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 3-5-3-2. | Final contrac
 [Deal "W:Q9.J4.AQT9753.Q8 T7543.KT.8642.72 62.982.K.AT96543 AKJ8.AQ7653.J.KJ"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "2S"]
+[Contract "4S"]
 [Result ""]
 [Auction "W"]
 Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 19H (19 HL), 4-6-1-2. | 5+ hearts, 12+ HCP. Here 19 HCP (19 HL), 4-6-1-2.}
 2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 11H (14 HL), 2-2-7-2. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 11 HCP (14 HL), 2-2-7-2.} Pass {Passe. Ici 3H (3 HL), 5-2-4-2. | Pass. Here 3 HCP (3 HL), 5-2-4-2.} Pass {Passe. Ici 7H (6 HL), 2-3-1-7. | Pass. Here 7 HCP (6 HL), 2-3-1-7.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (19 HL), 4-6-1-2. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (19 HL), 4-6-1-2.}
-Pass 2S {Réponse au contre : majeure 4e. Ici 3H (3 HL), 5-2-4-2. | Answer to the double: 4-card major. Here 3 HCP (3 HL), 5-2-4-2.} Pass Pass
-Pass
+Pass 2S {Réponse au contre : majeure 4e. Ici 3H (3 HL), 5-2-4-2. | Answer to the double: 4-card major. Here 3 HCP (3 HL), 5-2-4-2.} Pass 4S {Fit 4e et main très forte : manche. Ici 19H (19 HL), 4-6-1-2. | 4-card fit and a very strong hand: game. Here 19 HCP (19 HL), 4-6-1-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 3H (3 HL), 5-2-4-2. | Final contract reached (default). Here 3 HCP (3 HL), 5-2-4-2.} Pass
 
 [Event "Entrainement Interventions - Donne 53"]
 [Board "53"]
@@ -4558,12 +4558,13 @@ Pass Pass
 [Deal "W:QJ4.J8654.642.43 AT87.KT73.85.JT8 K932.AQ92.JT.AKQ 65..AKQ973.97652"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "1H"]
+[Contract "3H"]
 [Result ""]
 [Auction "W"]
 Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 19H (19 HL), 4-4-2-3. | Longest minor (3-3: 1♣). Here 19 HCP (19 HL), 4-4-2-3.} 1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (11 HL), 2-0-6-5. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (11 HL), 2-0-6-5.}
 Pass {Passe. Ici 4H (4 HL), 3-5-3-2. | Pass. Here 4 HCP (4 HL), 3-5-3-2.} Pass {Passe. Ici 8H (8 HL), 4-4-2-3. | Pass. Here 8 HCP (8 HL), 4-4-2-3.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (19 HL), 4-4-2-3. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (19 HL), 4-4-2-3.} Pass
-1H {Réponse au contre : majeure 4e. Ici 4H (4 HL), 3-5-3-2. | Answer to the double: 4-card major. Here 4 HCP (4 HL), 3-5-3-2.} Pass Pass Pass
+1H {Réponse au contre : majeure 4e. Ici 4H (4 HL), 3-5-3-2. | Answer to the double: 4-card major. Here 4 HCP (4 HL), 3-5-3-2.} Pass 3H {Fit 4e et main forte : invitation. Ici 19H (19 HL), 4-4-2-3. | 4-card fit and a strong hand: invitational. Here 19 HCP (19 HL), 4-4-2-3.} Pass
+Pass {Refuse l'invitation. Ici 4H (4 HL), 3-5-3-2. | Declines the invitation. Here 4 HCP (4 HL), 3-5-3-2.} Pass
 
 [Event "Entrainement Interventions - Donne 261"]
 [Board "261"]
@@ -5209,12 +5210,13 @@ Pass {Minimum : passe. Ici 8H (8 HL), 4-3-3-3. | Minimum: pass. Here 8 HCP (8 HL
 [Deal "N:J2.QJ72.954.Q985 K.AKT5.AQJT6.KT4 AQ8654..K73.7632 T973.98643.82.AJ"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "3H"]
+[Contract "4H"]
 [Result ""]
 [Auction "N"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 20H (20 HL), 1-4-5-3. | Longest minor (4-4: 1♦). Here 20 HCP (20 HL), 1-4-5-3.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 9H (11 HL), 6-0-3-4. | Weak jump overcall: 6 cards, 6-10 HCP. Here 9 HCP (11 HL), 6-0-3-4.} Pass {Passe. Ici 5H (4 HL), 4-5-2-2. | Pass. Here 5 HCP (4 HL), 4-5-2-2.}
 Pass X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 20H (20 HL), 1-4-5-3. | Reopening double: short in their suit, or 18+ HCP. Here 20 HCP (20 HL), 1-4-5-3.} Pass 3H {Réponse au contre : majeure 4e. Ici 5H (4 HL), 4-5-2-2. | Answer to the double: 4-card major. Here 5 HCP (4 HL), 4-5-2-2.}
-Pass Pass Pass
+Pass 4H {Fit 4e et main très forte : manche. Ici 20H (20 HL), 1-4-5-3. | 4-card fit and a very strong hand: game. Here 20 HCP (20 HL), 1-4-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 5H (4 HL), 4-5-2-2. | Final contract reached (default). Here 5 HCP (4 HL), 4-5-2-2.}
+Pass
 
 [Event "Entrainement Interventions - Donne 298"]
 [Board "298"]

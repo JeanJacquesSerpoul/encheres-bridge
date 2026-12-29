@@ -467,12 +467,12 @@ Pass Pass
 [Deal "W:AQ94.J9.8.AKQJ65 KJ72.K852.Q6.973 T653.T643.AT742. 8.AQ7.KJ953.T842"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "1S"]
+[Contract "4S"]
 [Result ""]
 [Auction "W"]
 1C {Ouverture adverse de 1T. | Opponent opens 1C.} Pass Pass 1D {Reveil : 5 cartes a Carreau (KJ953), 11 HL. | Balancing: 5 diamonds (KJ953), 11 HL.}
 X {Contre d'appel de l'ouvreur fort : 17+ H. Ici 17H (19 HL), 4-2-1-6. | Takeout double by a strong opener: 17+ HCP. Here 17 HCP (19 HL), 4-2-1-6.} Pass 1S {Réponse au contre : majeure 4e. Ici 4H (4 HL), 4-4-5-0. | Answer to the double: 4-card major. Here 4 HCP (4 HL), 4-4-5-0.} Pass
-Pass Pass
+4S {Fit 4e et main très forte : manche. Ici 17H (19 HL), 4-2-1-6. | 4-card fit and a very strong hand: game. Here 17 HCP (19 HL), 4-2-1-6.} Pass Pass {Contrat final atteint (défaut). Ici 4H (4 HL), 4-4-5-0. | Final contract reached (default). Here 4 HCP (4 HL), 4-4-5-0.} Pass
 
 [Event "Entrainement Reveils - Donne 27"]
 [Board "27"]

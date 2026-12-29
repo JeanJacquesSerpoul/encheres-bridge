@@ -10120,6 +10120,115 @@
   meaning: "3SA : l'arrêt et 11+ H en face de la belle mineure"
   meaning_en: "3NT: the stopper and 11+ HCP opposite the good minor"
   status: choix
+# --- défense contre un 2 faible soutenu (2♥ - 3♥, 2♠ - 3♠) : position directe et réveil
+# en: defence against a raised weak two (2♥ - 3♥, 2♠ - 3♠): direct and balancing seats
+- id: "d2s.{o}.{c}"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S", c: "3S", s: "S", n: 5}, {o: "2S", y: "3S", ys: "S", M: "H", c: "4H", s: "H", n: 6}]
+  seq: "({o}) P ({y})"
+  call: "{c}"
+  cond: "{s} == max(S, H, D, C) and {s} >= {n} and top('{s}') >= 2 and hcp >= 12"
+  forcing: NF
+  meaning: "Belle couleur de {n} cartes au moins"
+  meaning_en: "Good suit of {n}+ cards"
+  status: infere
+- id: "d2s.{o}.X"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S"}, {o: "2S", y: "3S", ys: "S", M: "H"}]
+  seq: "({o}) P ({y})"
+  call: "X"
+  cond: "{ys} <= 2 and (({M} >= 4 and hcp >= 13) or ({M} >= 3 and hcp >= 15))"
+  forcing: TO
+  meaning: "Contre d'appel, court dans leur couleur"
+  meaning_en: "Takeout double, short in their suit"
+  status: infere
+- id: "d2s.{o}.3NT"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S"}, {o: "2S", y: "3S", ys: "S", M: "H"}]
+  seq: "({o}) P ({y})"
+  call: "3NT"
+  cond: "hcp >= 16 and stop('{ys}') and (balanced or semibalanced or max(C, D) >= 6)"
+  forcing: SO
+  meaning: "3SA naturel, arrêt"
+  meaning_en: "Natural 3NT, stopper"
+  status: infere
+- id: "d2s.{o}.{c}"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S", c: "4C", s: "C", n: 6}, {o: "2H", y: "3H", ys: "H", M: "S", c: "4D", s: "D", n: 6}, {o: "2S", y: "3S", ys: "S", M: "H", c: "4C", s: "C", n: 6}, {o: "2S", y: "3S", ys: "S", M: "H", c: "4D", s: "D", n: 6}]
+  seq: "({o}) P ({y})"
+  call: "{c}"
+  cond: "{s} == max(S, H, D, C) and {s} >= {n} and top('{s}') >= 2 and hcp >= 12"
+  forcing: NF
+  meaning: "Belle couleur de {n} cartes au moins"
+  meaning_en: "Good suit of {n}+ cards"
+  status: infere
+- id: "d2s.{o}.X.fort"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S"}, {o: "2S", y: "3S", ys: "S", M: "H"}]
+  seq: "({o}) P ({y})"
+  call: "X"
+  cond: "hcp >= 18"
+  forcing: TO
+  meaning: "Contre, main très forte"
+  meaning_en: "Double, very strong hand"
+  status: infere
+- id: "d2s.{o}.rev.{c}"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S", c: "3S", s: "S", n: 5}, {o: "2S", y: "3S", ys: "S", M: "H", c: "4H", s: "H", n: 6}]
+  seq: "({o}) P ({y}) P"
+  call: "{c}"
+  cond: "{s} == max(S, H, D, C) and {s} >= {n} and top('{s}') >= 1 and hcp >= 10"
+  forcing: NF
+  meaning: "Réveil : belle couleur de {n} cartes au moins"
+  meaning_en: "Balancing: good suit of {n}+ cards"
+  status: infere
+- id: "d2s.{o}.rev.3NT"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S"}, {o: "2S", y: "3S", ys: "S", M: "H"}]
+  seq: "({o}) P ({y}) P"
+  call: "3NT"
+  cond: "hcp >= 14 and stop('{ys}') and (balanced or semibalanced or max(C, D) >= 6)"
+  forcing: SO
+  meaning: "Réveil : 3SA naturel, arrêt"
+  meaning_en: "Balancing: natural 3NT, stopper"
+  status: infere
+- id: "d2s.{o}.rev.{c}"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S", c: "4C", s: "C", n: 6}, {o: "2H", y: "3H", ys: "H", M: "S", c: "4D", s: "D", n: 6}, {o: "2S", y: "3S", ys: "S", M: "H", c: "4C", s: "C", n: 6}, {o: "2S", y: "3S", ys: "S", M: "H", c: "4D", s: "D", n: 6}]
+  seq: "({o}) P ({y}) P"
+  call: "{c}"
+  cond: "{s} == max(S, H, D, C) and {s} >= {n} and top('{s}') >= 1 and hcp >= 10"
+  forcing: NF
+  meaning: "Réveil : belle couleur de {n} cartes au moins"
+  meaning_en: "Balancing: good suit of {n}+ cards"
+  status: infere
+- id: "d2s.{o}.rev.X.fort"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S"}, {o: "2S", y: "3S", ys: "S", M: "H"}]
+  seq: "({o}) P ({y}) P"
+  call: "X"
+  cond: "hcp >= 18"
+  forcing: TO
+  meaning: "Réveil : contre, main très forte"
+  meaning_en: "Balancing: double, very strong hand"
+  status: infere
+- id: "d2s.{o}.X.{r}.{n}"
+  for: [{o: "2H", y: "3H", n: 1, r: "4S", t: "S >= 5 or (S >= 4 and hcp >= 7)"}, {o: "2H", y: "3H", n: 2, r: "3NT", t: "stop('H') and hcp >= 7"}, {o: "2H", y: "3H", n: 3, r: "3S", t: "S >= 4"}, {o: "2H", y: "3H", n: 4, r: "4D", t: "D >= 5 and D >= C"}, {o: "2H", y: "3H", n: 5, r: "4C", t: "C >= 5"}, {o: "2H", y: "3H", n: 6, r: "3S", t: "true"}, {o: "2S", y: "3S", n: 7, r: "4H", t: "H >= 5 or (H >= 4 and hcp >= 7)"}, {o: "2S", y: "3S", n: 8, r: "3NT", t: "stop('S') and hcp >= 7"}, {o: "2S", y: "3S", n: 9, r: "4D", t: "D >= 5 and D >= C"}, {o: "2S", y: "3S", n: 10, r: "4C", t: "C >= 5"}, {o: "2S", y: "3S", n: 11, r: "4H", t: "H >= 4"}, {o: "2S", y: "3S", n: 12, r: "4D", t: "D > C"}, {o: "2S", y: "3S", n: 13, r: "4C", t: "true"}]
+  seq: ["({o}) P ({y}) X", "({o}) P ({y}) P X"]
+  call: "{r}"
+  cond: "{t}"
+  forcing: NF
+  meaning: "Réponse au contre : le plein de sa main"
+  meaning_en: "Answer to the double: the full value of the hand"
+  status: infere
+- id: "d2s.2H.3S.4S"
+  seq: ["(2H) P (3H) 3S", "(2H) P (3H) P 3S"]
+  call: "4S"
+  cond: "S >= 3 and hld >= 8"
+  forcing: SO
+  meaning: "Fit : manche"
+  meaning_en: "Fit: game"
+  status: infere
+- id: "d2s.{o}.{m}.5{m}"
+  for: [{o: "2H", y: "3H", ys: "H", M: "S", m: "C"}, {o: "2H", y: "3H", ys: "H", M: "S", m: "D"}, {o: "2S", y: "3S", ys: "S", M: "H", m: "C"}, {o: "2S", y: "3S", ys: "S", M: "H", m: "D"}]
+  seq: ["({o}) P ({y}) 4{m}", "({o}) P ({y}) P 4{m}"]
+  call: "5{m}"
+  cond: "{m} >= 3 and hld >= 9"
+  forcing: SO
+  meaning: "Fit : manche en mineure"
+  meaning_en: "Fit: game in the minor"
+  status: infere
 # --- réveil sur l'ouverture adverse de 1SA : les interventions de la position directe
 # en: balancing over the opponents' 1NT: the direct-seat overcalls
 - id: "rev1NT.2C"

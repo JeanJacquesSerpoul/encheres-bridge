@@ -262,9 +262,11 @@ func benchCategories(b *benchDeal, level int, strain Strain, side, result int) [
 	return cats
 }
 
-func loadBench(t *testing.T) []benchDeal {
+func loadBench(t *testing.T) []benchDeal { return loadDeals(t, parBenchData) }
+
+func loadDeals(t *testing.T, path string) []benchDeal {
 	t.Helper()
-	f, err := os.Open(parBenchData)
+	f, err := os.Open(path)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -278,7 +280,7 @@ func loadBench(t *testing.T) []benchDeal {
 	for sc.Scan() {
 		var b benchDeal
 		if err := json.Unmarshal(sc.Bytes(), &b); err != nil {
-			t.Fatalf("%s: %v", parBenchData, err)
+			t.Fatalf("%s: %v", path, err)
 		}
 		deals = append(deals, b)
 	}
@@ -291,8 +293,17 @@ func loadBench(t *testing.T) []benchDeal {
 // replay bids one bench deal and scores the contract against the par.
 func replay(t *testing.T, b *benchDeal) benchResult {
 	t.Helper()
-	d := mustParsePBN(t, fmt.Sprintf("[Dealer %q]\n[Vulnerable %q]\n[Deal %q]\n", b.Dealer, b.Vul, b.Deal))
-	calls := NewEngine(d).Run()
+	d := b.parse(t)
+	return scoreAuction(b, d, NewEngine(d).Run())
+}
+
+func (b *benchDeal) parse(t *testing.T) *Deal {
+	t.Helper()
+	return mustParsePBN(t, fmt.Sprintf("[Dealer %q]\n[Vulnerable %q]\n[Deal %q]\n", b.Dealer, b.Vul, b.Deal))
+}
+
+// scoreAuction scores the contract an auction ends in against the par.
+func scoreAuction(b *benchDeal, d *Deal, calls []SeatCall) benchResult {
 	contract, declarer, doubled := finalContract(calls)
 	r := benchResult{Board: b.ID, PBN: b.Deal, Auction: formatAuction(calls),
 		Declarer: declarer, Doubled: doubled, ParScore: b.Par.Score}
@@ -412,6 +423,7 @@ func testParBenchmark(t *testing.T, s *testSystem, deals []benchDeal) {
 	case got.TotalIMP > want.TotalIMP:
 		t.Fatalf("l'écart au par augmente : %d → %d IMP (+%d)\nréférence : %s\nactuel : %s\n"+
 			"pour voir les donnes qui changent : PAR_BENCH_OUT=… sur les deux versions, puis tools/par/compare.js ;\n"+
+			"l'écart au par compte comme une perte ce qu'on prend à l'adversaire : tools/par/match.sh dit si les règles gagnent en tête-à-tête ;\n"+
 			"une dégradation voulue se valide avec PAR_BENCH_UPDATE=1 go test -run TestParBenchmark/%s ./engine (visible dans le diff de la PR)",
 			want.TotalIMP, got.TotalIMP, got.TotalIMP-want.TotalIMP, describe(want), describe(got), s.ID)
 	case got.TotalIMP < want.TotalIMP:

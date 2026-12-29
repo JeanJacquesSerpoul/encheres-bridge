@@ -30,10 +30,12 @@ type SeatCall struct {
 	Trace  []traceStep
 }
 
-// Engine bids one deal with a rule set.
+// Engine bids one deal, each pair with its rule set (N/S = 0, E/W = 1): the
+// same one for both, except in a match between two versions of the rules
+// (par_match_test.go).
 type Engine struct {
 	deal    *Deal
-	rules   *RuleSet
+	rules   [2]*RuleSet
 	options map[string]bool
 }
 
@@ -44,7 +46,7 @@ func NewEngine(deal *Deal) *Engine {
 	if rs == nil {
 		rs = &RuleSet{}
 	}
-	return &Engine{deal: deal, rules: rs, options: map[string]bool{}}
+	return &Engine{deal: deal, rules: [2]*RuleSet{rs, rs}, options: map[string]bool{}}
 }
 
 func sideOf(seat int) int { return seat % 2 }
@@ -200,7 +202,7 @@ func (e *Engine) Run() []SeatCall {
 		seq := pairSequence(history, seat)
 		sc := SeatCall{Seat: seat, Call: passCall, Seq: seq}
 		setContext(feats[seat], history, seat)
-		r := e.rules.choose(seq, feats[seat], e.options, trump[sideOf(seat)])
+		r := e.rules[sideOf(seat)].choose(seq, feats[seat], e.options, trump[sideOf(seat)])
 		switch {
 		case r == nil:
 			sc.Why = noRule

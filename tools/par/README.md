@@ -33,7 +33,7 @@ du moteur. Le banc les garde une fois pour toutes :
 contient 12 000 donnes (graines 20260906, 42, 7 et 20261001), leurs tables et leur par.
 [`TestParBenchmark`](../../engine/par_bench_test.go) rejoue les enchères avec
 le moteur courant, note chaque contrat et fait le total des écarts au par en
-IMP. Le tout prend moins d'une seconde, sans solveur.
+IMP. Le tout prend une vingtaine de secondes, sans solveur.
 
 **La règle** : le moteur est déterministe, le total est exact, et le test
 échoue dès qu'il dépasse la référence
@@ -86,6 +86,48 @@ PAR_BENCH_UPDATE=1 go test -run TestParBenchmark ./engine
 Garder des graines qui n'ont servi à aucun réglage : un seuil calibré sur une
 partie du banc y gagne mécaniquement, et seules les autres graines disent si
 le gain est réel.
+
+## Match entre deux versions des règles
+
+L'écart au par est une distance : il compte comme une perte tout ce qui éloigne
+du par, y compris ce qu'un camp **prend** à l'autre. Contrer une surenchère
+adverse trop haute rapporte 500 au lieu de 100, mais le par, lui, suppose que
+l'adversaire ne l'aurait pas faite : le total monte. Pour savoir si une
+modification fait gagner, on joue un **match par quatre** :
+
+```bash
+tools/par/match.sh                 # rules.yaml courant contre celui de main, système sef
+tools/par/match.sh main~5 new      # contre une autre révision, pour un autre système
+```
+
+[`TestParMatch`](../../engine/par_match_test.go) joue chaque donne à deux
+tables : les nouvelles règles en NS contre les anciennes, puis en EO. La
+différence des deux marques, convertie en IMP, est comptée du point de vue des
+nouvelles règles : positif, elles battent les anciennes. Le résultat est donné
+avec son erreur type (un bilan inférieur à deux erreurs types ne prouve rien) et
+détaillé par règle : celle de l'enchère où les deux tables se séparent.
+
+Deux lots sont joués, chacun avec son total :
+
+- **le banc**, sur lequel les règles sont réglées ;
+- **les donnes de contrôle**
+  ([`par_holdout.jsonl.gz`](../../engine/testdata/par_holdout.jsonl.gz)), 2 000
+  donnes de la graine 77001. Ne pas y régler de seuil : un gain qui n'existe
+  que sur le banc est un sur-ajustement.
+
+**Gains factices.** Quand l'adversaire contre un Stayman ou un Texas et que
+l'ouvreur passe faute de règle, les anciennes règles jouent leur enchère
+conventionnelle contrée et chutent lourdement. C'est un trou chez elles, pas un
+mérite des nouvelles. Le bilan isole ces donnes (« dont … IMP ») ; seul le reste
+compte. `PAR_MATCH_OUT=<fichier>` liste toutes les donnes enchéries autrement,
+avec dans `gap` l'enchère forcing ainsi abandonnée.
+
+Ce que le match ne dit pas : la levée est comptée en double-mort, et
+l'adversaire garde les anciennes règles, sans s'adapter aux nouvelles. Seules
+les règles sont comparées ; une modification du code Go s'applique aux deux
+tables. Le match n'est pas une assertion : le banc de non-régression reste le
+garde-fou de la CI, et un bilan positif est l'argument pour accepter une hausse
+de l'écart au par.
 
 ## Comparer deux révisions du moteur
 

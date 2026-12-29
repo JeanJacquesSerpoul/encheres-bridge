@@ -60,7 +60,9 @@ regen_args=("$stem")
 echo "== Tests"
 if ! (cd "$root" && go test ./...); then
     echo >&2
-    echo "Les tests échouent. Si seul l'écart au par a augmenté et que c'est voulu :" >&2
+    echo "Les tests échouent. Si seul l'écart au par a augmenté, comparer en tête-à-tête" >&2
+    echo "avec les règles de main :  tools/par/match.sh main $stem" >&2
+    echo "et, si la hausse est voulue :" >&2
     echo "  ./update-system.sh -a $stem" >&2
     exit 1
 fi

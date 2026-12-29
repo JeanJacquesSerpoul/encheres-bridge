@@ -1,6 +1,6 @@
 # engine_bids — moteur d'enchères SEF 2024
 
-Règles d'enchères du système SEF 2024 (plus de 4 000 règles après expansion), deux moteurs qui les appliquent (Python et JavaScript), et un programme qui lit un fichier PBN et sort les enchères d'une donne en JSON.
+Règles d'enchères du système SEF 2024 (plus de 5 000 règles après expansion), deux moteurs qui les appliquent (Python et JavaScript), et un programme qui lit un fichier PBN et sort les enchères d'une donne en JSON.
 
 ## Fichiers
 

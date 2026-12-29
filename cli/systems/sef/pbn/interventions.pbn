@@ -1540,12 +1540,12 @@ Pass {Contrat final atteint (défaut). Ici 1H (1 HL), 4-2-4-3. | Final contract 
 [Deal "W:76.7654.K632.QT4 AJ98.AQJT3.QT8.5 KQ2.K2.AJ974.982 T543.98.5.AKJ763"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "2S"]
+[Contract "4S"]
 [Result ""]
 [Auction "W"]
 Pass 1H {5+ cœurs, 12+ H. Ici 14H (15 HL), 4-5-3-1. | 5+ hearts, 12+ HCP. Here 14 HCP (15 HL), 4-5-3-1.} 2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 13H (14 HL), 3-2-5-3. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 13 HCP (14 HL), 3-2-5-3.} X {Contre Spoutnik. Ici 8H (10 HL), 4-2-1-6. | Sputnik double. Here 8 HCP (10 HL), 4-2-1-6.}
-Pass 2S {Majeure 4e promise par le contre. Ici 14H (15 HL), 4-5-3-1. | The 4-card major the double showed. Here 14 HCP (15 HL), 4-5-3-1.} Pass Pass {Minimum : passe. Ici 8H (10 HL), 4-2-1-6. | Minimum: pass. Here 8 HCP (10 HL), 4-2-1-6.}
-Pass
+Pass 3S {Majeure 4e promise par le contre, fort : saut. Ici 14H (15 HL), 4-5-3-1. | The 4-card major the double showed, strong: jump. Here 14 HCP (15 HL), 4-5-3-1.} Pass 4S {Accepte l'invitation. Ici 8H (10 HL), 4-2-1-6. | Accepts the invitation. Here 8 HCP (10 HL), 4-2-1-6.}
+Pass Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 4-5-3-1. | Final contract reached (default). Here 14 HCP (15 HL), 4-5-3-1.} Pass
 
 [Event "Entrainement Interventions - Donne 89"]
 [Board "89"]
@@ -1700,11 +1700,11 @@ Pass Pass
 [Deal "N:54.KT983.KT3.KT8 QJ96.2.AQ8542.AJ 83.AQ7654.J6.Q75 AKT72.J.97.96432"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "2S"]
+[Contract "4S"]
 [Result ""]
 [Auction "N"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (15 HL), 4-1-6-2. | Longest minor (4-4: 1♦). Here 14 HCP (15 HL), 4-1-6-2.} 2H {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 9H (11 HL), 2-6-2-3. | Weak jump overcall: 6 cards, 6-10 HCP. Here 9 HCP (11 HL), 2-6-2-3.} X {Contre Spoutnik. Ici 8H (8 HL), 5-1-2-5. | Sputnik double. Here 8 HCP (8 HL), 5-1-2-5.}
-Pass 2S {Majeure 4e promise par le contre. Ici 14H (15 HL), 4-1-6-2. | The 4-card major the double showed. Here 14 HCP (15 HL), 4-1-6-2.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 5-1-2-5. | Minimum: pass. Here 8 HCP (8 HL), 5-1-2-5.}
+Pass 4S {Majeure 4e promise par le contre, très fort : manche. Ici 14H (15 HL), 4-1-6-2. | The 4-card major the double showed, very strong: game. Here 14 HCP (15 HL), 4-1-6-2.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 5-1-2-5. | Final contract reached (default). Here 8 HCP (8 HL), 5-1-2-5.}
 Pass
 
 [Event "Entrainement Interventions - Donne 98"]
@@ -2943,12 +2943,12 @@ Pass Pass
 [Deal "W:A982.T63.Q2.8754 KQT7.AQ92.J.KJ32 .J84.AKT9643.QT9 J6543.K75.875.A6"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2S"]
+[Contract "4S"]
 [Result ""]
 [Auction "W"]
 Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 16H (15 HL), 4-4-1-4. | Longest minor (3-3: 1♣). Here 16 HCP (15 HL), 4-4-1-4.} 1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 10H (13 HL), 0-3-7-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 10 HCP (13 HL), 0-3-7-3.} 1S {Couleur nouvelle : naturelle, forcing. Ici 8H (8 HL), 5-3-3-2. | New suit: natural, forcing. Here 8 HCP (8 HL), 5-3-3-2.}
-Pass 2S {Soutien : 4 cartes. Ici 16H (15 HL), 4-4-1-4. | Raise: 4-card support. Here 16 HCP (15 HL), 4-4-1-4.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 5-3-3-2. | Minimum: pass. Here 8 HCP (8 HL), 5-3-3-2.}
-Pass
+Pass 3S {Fit 4e, fort : soutien à saut. Ici 16H (15 HL), 4-4-1-4. | 4-card fit, strong: jump raise. Here 16 HCP (15 HL), 4-4-1-4.} Pass 4S {Accepte l'invitation. Ici 8H (8 HL), 5-3-3-2. | Accepts the invitation. Here 8 HCP (8 HL), 5-3-3-2.}
+Pass Pass {Contrat final atteint (défaut). Ici 16H (15 HL), 4-4-1-4. | Final contract reached (default). Here 16 HCP (15 HL), 4-4-1-4.} Pass
 
 [Event "Entrainement Interventions - Donne 169"]
 [Board "169"]
@@ -3297,11 +3297,12 @@ Pass
 [Deal "W:T862.A7.K7.AQ974 7.KJT652.AQ4.K63 AKQ3.Q943.T965.5 J954.8.J832.JT82"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "1S"]
+[Contract "4S"]
 [Result ""]
 [Auction "W"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (14 HL), 4-2-2-5. | Longest minor (3-3: 1♣). Here 13 HCP (14 HL), 4-2-2-5.} 1H {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (15 HL), 1-6-3-3. | Overcall: 5 cards and opening values. Here 13 HCP (15 HL), 1-6-3-3.} X {Contre Spoutnik. Ici 11H (11 HL), 4-4-4-1. | Sputnik double. Here 11 HCP (11 HL), 4-4-4-1.} Pass
-1S {Majeure 4e promise par le contre. Ici 13H (14 HL), 4-2-2-5. | The 4-card major the double showed. Here 13 HCP (14 HL), 4-2-2-5.} Pass Pass Pass
+3S {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 4-2-2-5. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 4-2-2-5.} Pass 4S {Accepte l'invitation. Ici 11H (11 HL), 4-4-4-1. | Accepts the invitation. Here 11 HCP (11 HL), 4-4-4-1.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 4-2-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 4-2-2-5.} Pass
 
 [Event "Entrainement Interventions - Donne 189"]
 [Board "189"]
@@ -3314,11 +3315,11 @@ Pass
 [Deal "N:K96.97.T9643.742 8.AK42.KQJ52.KT6 Q75432.QT.A7.A53 AJT.J8653.8.QJ98"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "2H"]
+[Contract "4H"]
 [Result ""]
 [Auction "N"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 16H (17 HL), 1-4-5-3. | Longest minor (4-4: 1♦). Here 16 HCP (17 HL), 1-4-5-3.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 12H (12 HL), 6-2-2-3. | Overcall: 5 cards and opening values. Here 12 HCP (12 HL), 6-2-2-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 9H (9 HL), 3-5-1-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 9 HCP (9 HL), 3-5-1-4.}
-Pass 2H {Majeure 4e promise par le contre. Ici 16H (17 HL), 1-4-5-3. | The 4-card major the double showed. Here 16 HCP (17 HL), 1-4-5-3.} Pass Pass {Minimum : passe. Ici 9H (9 HL), 3-5-1-4. | Minimum: pass. Here 9 HCP (9 HL), 3-5-1-4.}
+Pass 4H {Majeure 4e promise par le contre, très fort : manche. Ici 16H (17 HL), 1-4-5-3. | The 4-card major the double showed, very strong: game. Here 16 HCP (17 HL), 1-4-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 9H (9 HL), 3-5-1-4. | Final contract reached (default). Here 9 HCP (9 HL), 3-5-1-4.}
 Pass
 
 [Event "Entrainement Interventions - Donne 190"]
@@ -3491,11 +3492,11 @@ Pass Pass {Contrat final atteint (défaut). Ici 9H (9 HL), 3-4-4-2. | Final cont
 [Deal "S:J953.T2.J9763.87 K62.AQ5.AQ54.KT6 T7.K873.K.AQ9432 AQ84.J964.T82.J5"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "2D"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (18 HL), 3-3-4-3. | Longest minor (4-4: 1♦). Here 18 HCP (18 HL), 3-3-4-3.} 2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 12H (13 HL), 2-4-1-6. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 12 HCP (13 HL), 2-4-1-6.} X {Contre Spoutnik. Ici 8H (8 HL), 4-4-3-2. | Sputnik double. Here 8 HCP (8 HL), 4-4-3-2.}
-Pass 2D {Répète sa couleur. Ici 18H (18 HL), 3-3-4-3. | Rebids his suit. Here 18 HCP (18 HL), 3-3-4-3.} Pass Pass {Minimum : passe. Ici 8H (8 HL), 4-4-3-2. | Minimum: pass. Here 8 HCP (8 HL), 4-4-3-2.}
+Pass 3NT {18-19 H régulier, arrêt. Ici 18H (18 HL), 3-3-4-3. | 18-19 HCP balanced, stopper. Here 18 HCP (18 HL), 3-3-4-3.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 4-4-3-2. | Final contract reached (default). Here 8 HCP (8 HL), 4-4-3-2.}
 Pass
 
 [Event "Entrainement Interventions - Donne 200"]
@@ -3815,8 +3816,7 @@ Pass Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 4-0-5-4. | Final co
 [Result ""]
 [Auction "N"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 17H (19 HL), 4-1-2-6. | Longest minor (3-3: 1♣). Here 17 HCP (19 HL), 4-1-2-6.} 1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 3-3-5-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 3-3-5-2.} 1S {Couleur nouvelle : naturelle, forcing. Ici 11H (11 HL), 4-4-1-4. | New suit: natural, forcing. Here 11 HCP (11 HL), 4-4-1-4.} Pass
-2S {Soutien : 4 cartes. Ici 17H (19 HL), 4-1-2-6. | Raise: 4-card support. Here 17 HCP (19 HL), 4-1-2-6.} Pass 4S {Fit trouvé : manche. Ici 11H (11 HL), 4-4-1-4. | Fit found: game. Here 11 HCP (11 HL), 4-4-1-4.} Pass
-Pass {Contrat final atteint (défaut). Ici 17H (19 HL), 4-1-2-6. | Final contract reached (default). Here 17 HCP (19 HL), 4-1-2-6.} Pass
+4S {Fit 4e, très fort : manche. Ici 17H (19 HL), 4-1-2-6. | 4-card fit, very strong: game. Here 17 HCP (19 HL), 4-1-2-6.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-4-1-4. | Final contract reached (default). Here 11 HCP (11 HL), 4-4-1-4.} Pass
 
 [Event "Entrainement Interventions - Donne 218"]
 [Board "218"]
@@ -3985,14 +3985,13 @@ Pass {Passe. Ici 12H (12 HL), 3-4-4-2. | Pass. Here 12 HCP (12 HL), 3-4-4-2.}
 [Vulnerable "EW"]
 [Deal "S:AKT62.T3.6542.Q5 J8.A9765.QJT9.T7 74.J842.K873.863 Q953.KQ.A.AKJ942"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2H"]
+[Declarer "E"]
+[Contract "3C"]
 [Result ""]
 [Auction "S"]
 Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 19H (19 HL), 4-2-1-6. | Longest minor (3-3: 1♣). Here 19 HCP (19 HL), 4-2-1-6.}
-1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 5-2-4-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 5-2-4-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 2-5-4-2. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 2-5-4-2.} Pass 2C {Répète sa couleur. Ici 19H (19 HL), 4-2-1-6. | Rebids his suit. Here 19 HCP (19 HL), 4-2-1-6.}
-Pass 2H {Répète les cœurs : 5-6 cartes, 10 H max. Ici 8H (8 HL), 2-5-4-2. | Rebids the hearts: 5-6 cards, 10 HCP max. Here 8 HCP (8 HL), 2-5-4-2.} Pass Pass {Passe : 2♥ est une conclusion. Ici 19H (19 HL), 4-2-1-6. | Pass: 2♥ is a signoff. Here 19 HCP (19 HL), 4-2-1-6.}
-Pass
+1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 5-2-4-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 5-2-4-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 2-5-4-2. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 2-5-4-2.} Pass 3C {Couleur 6e, fort : saut. Ici 19H (19 HL), 4-2-1-6. | Six-card suit, strong: jump. Here 19 HCP (19 HL), 4-2-1-6.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 228"]
 [Board "228"]
@@ -4339,12 +4338,12 @@ Pass
 [Deal "S:943.863.973.8654 AT7.AT.AQ42.KJ72 J62.KQ954.J85.AQ KQ85.J72.KT6.T93"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "2D"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (18 HL), 3-2-4-4. | Longest minor (4-4: 1♦). Here 18 HCP (18 HL), 3-2-4-4.} 1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 13H (13 HL), 3-5-3-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 13 HCP (13 HL), 3-5-3-2.} X {Contre Spoutnik. Ici 9H (9 HL), 4-3-3-3. | Sputnik double. Here 9 HCP (9 HL), 4-3-3-3.}
-Pass 2D {Répète sa couleur. Ici 18H (18 HL), 3-2-4-4. | Rebids his suit. Here 18 HCP (18 HL), 3-2-4-4.} Pass Pass {Minimum : passe. Ici 9H (9 HL), 4-3-3-3. | Minimum: pass. Here 9 HCP (9 HL), 4-3-3-3.}
-Pass
+Pass 2NT {18-19 H régulier, arrêt. Ici 18H (18 HL), 3-2-4-4. | 18-19 HCP balanced, stopper. Here 18 HCP (18 HL), 3-2-4-4.} Pass 3NT {Accepte : 3SA. Ici 9H (9 HL), 4-3-3-3. | Accepts: 3NT. Here 9 HCP (9 HL), 4-3-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 18H (18 HL), 3-2-4-4. | Final contract reached (default). Here 18 HCP (18 HL), 3-2-4-4.} Pass
 
 [Event "Entrainement Interventions - Donne 248"]
 [Board "248"]
@@ -4674,12 +4673,12 @@ Pass Pass {Passe. Ici 12H (12 HL), 3-3-5-2. | Pass. Here 12 HCP (12 HL), 3-3-5-2
 [Deal "E:Q642.AJ953.Q.Q43 KJ93.T862.K643.J T7.74.AJ9752.876 A85.KQ.T8.AKT952"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "2C"]
+[Contract "3C"]
 [Result ""]
 [Auction "E"]
 Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 16H (17 HL), 3-2-2-6. | Longest minor (3-3: 1♣). Here 16 HCP (17 HL), 3-2-2-6.}
-1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 11H (11 HL), 4-5-1-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 11 HCP (11 HL), 4-5-1-3.} X {Contre Spoutnik. Ici 8H (7 HL), 4-4-4-1. | Sputnik double. Here 8 HCP (7 HL), 4-4-4-1.} Pass 2C {Répète sa couleur. Ici 16H (17 HL), 3-2-2-6. | Rebids his suit. Here 16 HCP (17 HL), 3-2-2-6.}
-Pass Pass {Minimum : passe. Ici 8H (7 HL), 4-4-4-1. | Minimum: pass. Here 8 HCP (7 HL), 4-4-4-1.} Pass
+1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 11H (11 HL), 4-5-1-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 11 HCP (11 HL), 4-5-1-3.} X {Contre Spoutnik. Ici 8H (7 HL), 4-4-4-1. | Sputnik double. Here 8 HCP (7 HL), 4-4-4-1.} Pass 3C {Couleur 6e, fort : saut. Ici 16H (17 HL), 3-2-2-6. | Six-card suit, strong: jump. Here 16 HCP (17 HL), 3-2-2-6.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 267"]
 [Board "267"]
@@ -4692,12 +4691,13 @@ Pass Pass {Minimum : passe. Ici 8H (7 HL), 4-4-4-1. | Minimum: pass. Here 8 HCP 
 [Deal "S:A3.62.KQJ7632.J5 KJT8.Q97.95.Q874 976542.T854.T.A2 Q.AKJ3.A84.KT963"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "2C"]
+[Contract "3C"]
 [Result ""]
 [Auction "S"]
 Pass Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 17H (16 HL), 1-4-3-5. | Longest minor (3-3: 1♣). Here 17 HCP (16 HL), 1-4-3-5.}
-1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 11H (14 HL), 2-2-7-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 11 HCP (14 HL), 2-2-7-2.} 1S {Couleur nouvelle : naturelle, forcing. Ici 8H (8 HL), 4-3-2-4. | New suit: natural, forcing. Here 8 HCP (8 HL), 4-3-2-4.} Pass 2C {Répète sa couleur. Ici 17H (16 HL), 1-4-3-5. | Rebids his suit. Here 17 HCP (16 HL), 1-4-3-5.}
-Pass Pass {Minimum : passe. Ici 8H (8 HL), 4-3-2-4. | Minimum: pass. Here 8 HCP (8 HL), 4-3-2-4.} Pass
+1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 11H (14 HL), 2-2-7-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 11 HCP (14 HL), 2-2-7-2.} 1S {Couleur nouvelle : naturelle, forcing. Ici 8H (8 HL), 4-3-2-4. | New suit: natural, forcing. Here 8 HCP (8 HL), 4-3-2-4.} Pass 2H {Bicolore cher : 17+ H, forcing. Ici 17H (16 HL), 1-4-3-5. | Reverse: 17+ HCP, forcing. Here 17 HCP (16 HL), 1-4-3-5.}
+Pass 3C {Retour à la première couleur. Ici 8H (8 HL), 4-3-2-4. | Preference for the first suit. Here 8 HCP (8 HL), 4-3-2-4.} Pass Pass
+Pass
 
 [Event "Entrainement Interventions - Donne 268"]
 [Board "268"]
@@ -5600,9 +5600,8 @@ Pass {Contrat final atteint (défaut). Ici 9H (8 HL), 3-5-4-1. | Final contract 
 [Result ""]
 [Auction "E"]
 Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 12H (14 HL), 4-1-6-2. | Longest minor (4-4: 1♦). Here 12 HCP (14 HL), 4-1-6-2.} 1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (14 HL), 2-7-1-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (14 HL), 2-7-1-3.}
-1S {Couleur nouvelle : naturelle, forcing. Ici 10H (10 HL), 5-2-2-4. | New suit: natural, forcing. Here 10 HCP (10 HL), 5-2-2-4.} Pass 2S {Soutien : 4 cartes. Ici 12H (14 HL), 4-1-6-2. | Raise: 4-card support. Here 12 HCP (14 HL), 4-1-6-2.} Pass
-3S {Fit trouvé : invitation. Ici 10H (10 HL), 5-2-2-4. | Fit found: invitation. Here 10 HCP (10 HL), 5-2-2-4.} Pass 4S {Accepte l'invitation. Ici 12H (14 HL), 4-1-6-2. | Accepts the invitation. Here 12 HCP (14 HL), 4-1-6-2.} Pass
-Pass {Contrat final atteint (défaut). Ici 10H (10 HL), 5-2-2-4. | Final contract reached (default). Here 10 HCP (10 HL), 5-2-2-4.} Pass
+1S {Couleur nouvelle : naturelle, forcing. Ici 10H (10 HL), 5-2-2-4. | New suit: natural, forcing. Here 10 HCP (10 HL), 5-2-2-4.} Pass 3S {Fit 4e, fort : soutien à saut. Ici 12H (14 HL), 4-1-6-2. | 4-card fit, strong: jump raise. Here 12 HCP (14 HL), 4-1-6-2.} Pass
+4S {Accepte l'invitation. Ici 10H (10 HL), 5-2-2-4. | Accepts the invitation. Here 10 HCP (10 HL), 5-2-2-4.} Pass Pass {Contrat final atteint (défaut). Ici 12H (14 HL), 4-1-6-2. | Final contract reached (default). Here 12 HCP (14 HL), 4-1-6-2.} Pass
 
 [Event "Entrainement Interventions - Donne 319"]
 [Board "319"]

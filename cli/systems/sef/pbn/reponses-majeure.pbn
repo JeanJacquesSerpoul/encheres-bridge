@@ -2703,13 +2703,13 @@ Pass {Contrat final atteint (défaut). Ici 16H (17 HL), 4-5-2-2. | Final contrac
 [Vulnerable "None"]
 [Deal "W:J94.KT95.J76.T95 T5.AQ874.AQT5.82 Q87.J6.9842.KQ63 AK632.32.K3.AJ74"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2H"]
+[Declarer "S"]
+[Contract "3NT"]
 [Result ""]
 [Auction "W"]
 Pass 1H {5+ cœurs, 12+ H. Ici 12H (13 HL), 2-5-4-2. | 5+ hearts, 12+ HCP. Here 12 HCP (13 HL), 2-5-4-2.} Pass 1S {4+ piques, 5+ H. Ici 15H (16 HL), 5-2-2-4. | 4+ spades, 5+ HCP. Here 15 HCP (16 HL), 5-2-2-4.}
-Pass 2D {Bicolore, 4+ cartes. Ici 12H (13 HL), 2-5-4-2. | Two-suiter, 4+ cards. Here 12 HCP (13 HL), 2-5-4-2.} Pass 2H {Préférence pour la première couleur. Ici 15H (16 HL), 5-2-2-4. | Preference for the first suit. Here 15 HCP (16 HL), 5-2-2-4.}
-Pass Pass {Minimum : passe. Ici 12H (13 HL), 2-5-4-2. | Minimum: pass. Here 12 HCP (13 HL), 2-5-4-2.} Pass
+Pass 2D {Bicolore, 4+ cartes. Ici 12H (13 HL), 2-5-4-2. | Two-suiter, 4+ cards. Here 12 HCP (13 HL), 2-5-4-2.} Pass 3NT {Manche à SA : 12+ HL et l'arrêt dans la 4e couleur. Ici 15H (16 HL), 5-2-2-4. | Game in notrump: 12+ HL and a stopper in the fourth suit. Here 15 HCP (16 HL), 5-2-2-4.}
+Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 2-5-4-2. | Final contract reached (default). Here 12 HCP (13 HL), 2-5-4-2.} Pass
 
 [Event "Entrainement Reponses sur une ouverture majeure - Donne 153"]
 [Board "153"]
@@ -3060,12 +3060,13 @@ Pass
 [Deal "W:T87.82.K9732.T94 95.AQT943.AQT4.7 643.765.86.AKQ82 AKQJ2.KJ.J5.J653"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "2H"]
+[Contract "4H"]
 [Result ""]
 [Auction "W"]
 Pass 1H {5+ cœurs, 12+ H. Ici 12H (14 HL), 2-6-4-1. | 5+ hearts, 12+ HCP. Here 12 HCP (14 HL), 2-6-4-1.} Pass 1S {4+ piques, 5+ H. Ici 16H (16 HL), 5-2-2-4. | 4+ spades, 5+ HCP. Here 16 HCP (16 HL), 5-2-2-4.}
-Pass 2D {Bicolore, 4+ cartes. Ici 12H (14 HL), 2-6-4-1. | Two-suiter, 4+ cards. Here 12 HCP (14 HL), 2-6-4-1.} Pass 2H {Préférence pour la première couleur. Ici 16H (16 HL), 5-2-2-4. | Preference for the first suit. Here 16 HCP (16 HL), 5-2-2-4.}
-Pass Pass {Minimum : passe. Ici 12H (14 HL), 2-6-4-1. | Minimum: pass. Here 12 HCP (14 HL), 2-6-4-1.} Pass
+Pass 2D {Bicolore, 4+ cartes. Ici 12H (14 HL), 2-6-4-1. | Two-suiter, 4+ cards. Here 12 HCP (14 HL), 2-6-4-1.} Pass 3NT {Manche à SA : 12+ HL et l'arrêt dans la 4e couleur. Ici 16H (16 HL), 5-2-2-4. | Game in notrump: 12+ HL and a stopper in the fourth suit. Here 16 HCP (16 HL), 5-2-2-4.}
+Pass 4H {Majeure 6e, 4e couleur et courte : la manche à la couleur plutôt que 3SA. Ici 12H (14 HL), 2-6-4-1. | Six-card major, a side four-card suit and a shortness: game in the suit rather than 3NT. Here 12 HCP (14 HL), 2-6-4-1.} Pass Pass {Contrat final atteint (défaut). Ici 16H (16 HL), 5-2-2-4. | Final contract reached (default). Here 16 HCP (16 HL), 5-2-2-4.}
+Pass
 
 [Event "Entrainement Reponses sur une ouverture majeure - Donne 173"]
 [Board "173"]

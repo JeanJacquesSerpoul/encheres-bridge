@@ -2789,46 +2789,6 @@
   "status": "sef"
  },
  {
-  "id": "1C.r.4H",
-  "seq": "1C",
-  "call": "4H",
-  "cond": "H >= 7 and hcp <= 10",
-  "forcing": "SO",
-  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
-  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
-  "status": "sef"
- },
- {
-  "id": "1C.r.4S",
-  "seq": "1C",
-  "call": "4S",
-  "cond": "S >= 7 and hcp <= 10",
-  "forcing": "SO",
-  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
-  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
-  "status": "sef"
- },
- {
-  "id": "1D.r.4H",
-  "seq": "1D",
-  "call": "4H",
-  "cond": "H >= 7 and hcp <= 10",
-  "forcing": "SO",
-  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
-  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
-  "status": "sef"
- },
- {
-  "id": "1D.r.4S",
-  "seq": "1D",
-  "call": "4S",
-  "cond": "S >= 7 and hcp <= 10",
-  "forcing": "SO",
-  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
-  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
-  "status": "sef"
- },
- {
   "id": "1C.r.3H",
   "seq": "1C",
   "call": "3H",
@@ -2866,6 +2826,46 @@
   "forcing": "NF",
   "meaning": "Barrage : 7 cartes avec 2 gros honneurs",
   "meaning_en": "Preempt: 7 cards with 2 high honors",
+  "status": "sef"
+ },
+ {
+  "id": "1C.r.4H",
+  "seq": "1C",
+  "call": "4H",
+  "cond": "H >= 7 and hcp <= 10",
+  "forcing": "SO",
+  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
+  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
+  "status": "sef"
+ },
+ {
+  "id": "1C.r.4S",
+  "seq": "1C",
+  "call": "4S",
+  "cond": "S >= 7 and hcp <= 10",
+  "forcing": "SO",
+  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
+  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
+  "status": "sef"
+ },
+ {
+  "id": "1D.r.4H",
+  "seq": "1D",
+  "call": "4H",
+  "cond": "H >= 7 and hcp <= 10",
+  "forcing": "SO",
+  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
+  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
+  "status": "sef"
+ },
+ {
+  "id": "1D.r.4S",
+  "seq": "1D",
+  "call": "4S",
+  "cond": "S >= 7 and hcp <= 10",
+  "forcing": "SO",
+  "meaning": "Naturel, 7-8 cartes, semi-barrage, 10 H max",
+  "meaning_en": "Natural, 7-8 cards, semi-preempt, 10 HCP max",
   "status": "sef"
  },
  {
@@ -20588,6 +20588,1280 @@
   "status": "infere"
  },
  {
+  "id": "dblF.1C.1D.3NT",
+  "seq": [
+   "(1C) X 1D",
+   "(1C) P X 1D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('C') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1H.3NT",
+  "seq": [
+   "(1C) X 1H",
+   "(1C) P X 1H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('C') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1S.3NT",
+  "seq": [
+   "(1C) X 1S",
+   "(1C) P X 1S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('C') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1H.3NT",
+  "seq": [
+   "(1D) X 1H",
+   "(1D) P X 1H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('D') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1S.3NT",
+  "seq": [
+   "(1D) X 1S",
+   "(1D) P X 1S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('D') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.3NT",
+  "seq": [
+   "(1D) X 2C",
+   "(1D) P X 2C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('D') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.1S.3NT",
+  "seq": [
+   "(1H) X 1S",
+   "(1H) P X 1S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('H') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.3NT",
+  "seq": [
+   "(1H) X 2C",
+   "(1H) P X 2C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('H') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.3NT",
+  "seq": [
+   "(1H) X 2D",
+   "(1H) P X 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('H') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.3NT",
+  "seq": [
+   "(1S) X 2C",
+   "(1S) P X 2C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('S') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.3NT",
+  "seq": [
+   "(1S) X 2D",
+   "(1S) P X 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('S') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2H.3NT",
+  "seq": [
+   "(1S) X 2H",
+   "(1S) P X 2H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 20 and stop('S') and (balanced or semibalanced)",
+  "forcing": "SO",
+  "meaning": "Contreur très fort : 20+ H, régulier, arrêt",
+  "meaning_en": "Very strong doubler: 20+ HCP, balanced, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.1S",
+  "seq": [
+   "(1C) X 1D",
+   "(1C) P X 1D"
+  ],
+  "call": "1S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.1H",
+  "seq": [
+   "(1C) X 1D",
+   "(1C) P X 1D"
+  ],
+  "call": "1H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1H.1S",
+  "seq": [
+   "(1C) X 1H",
+   "(1C) P X 1H"
+  ],
+  "call": "1S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1H.2D",
+  "seq": [
+   "(1C) X 1H",
+   "(1C) P X 1H"
+  ],
+  "call": "2D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1S.2H",
+  "seq": [
+   "(1C) X 1S",
+   "(1C) P X 1S"
+  ],
+  "call": "2H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1S.2D",
+  "seq": [
+   "(1C) X 1S",
+   "(1C) P X 1S"
+  ],
+  "call": "2D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1H.1S",
+  "seq": [
+   "(1D) X 1H",
+   "(1D) P X 1H"
+  ],
+  "call": "1S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1H.2C",
+  "seq": [
+   "(1D) X 1H",
+   "(1D) P X 1H"
+  ],
+  "call": "2C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1S.2H",
+  "seq": [
+   "(1D) X 1S",
+   "(1D) P X 1S"
+  ],
+  "call": "2H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1S.2C",
+  "seq": [
+   "(1D) X 1S",
+   "(1D) P X 1S"
+  ],
+  "call": "2C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.2S",
+  "seq": [
+   "(1D) X 2C",
+   "(1D) P X 2C"
+  ],
+  "call": "2S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.2H",
+  "seq": [
+   "(1D) X 2C",
+   "(1D) P X 2C"
+  ],
+  "call": "2H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.1S.2D",
+  "seq": [
+   "(1H) X 1S",
+   "(1H) P X 1S"
+  ],
+  "call": "2D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.1S.2C",
+  "seq": [
+   "(1H) X 1S",
+   "(1H) P X 1S"
+  ],
+  "call": "2C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.2S",
+  "seq": [
+   "(1H) X 2C",
+   "(1H) P X 2C"
+  ],
+  "call": "2S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.2D",
+  "seq": [
+   "(1H) X 2C",
+   "(1H) P X 2C"
+  ],
+  "call": "2D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.2S",
+  "seq": [
+   "(1H) X 2D",
+   "(1H) P X 2D"
+  ],
+  "call": "2S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.3C",
+  "seq": [
+   "(1H) X 2D",
+   "(1H) P X 2D"
+  ],
+  "call": "3C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.2H",
+  "seq": [
+   "(1S) X 2C",
+   "(1S) P X 2C"
+  ],
+  "call": "2H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.2D",
+  "seq": [
+   "(1S) X 2C",
+   "(1S) P X 2C"
+  ],
+  "call": "2D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.2H",
+  "seq": [
+   "(1S) X 2D",
+   "(1S) P X 2D"
+  ],
+  "call": "2H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.3C",
+  "seq": [
+   "(1S) X 2D",
+   "(1S) P X 2D"
+  ],
+  "call": "3C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2H.3D",
+  "seq": [
+   "(1S) X 2H",
+   "(1S) P X 2H"
+  ],
+  "call": "3D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2H.3C",
+  "seq": [
+   "(1S) X 2H",
+   "(1S) P X 2H"
+  ],
+  "call": "3C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.2S.3D",
+  "seq": [
+   "(2H) X 2S",
+   "(2H) P X 2S"
+  ],
+  "call": "3D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.2S.3C",
+  "seq": [
+   "(2H) X 2S",
+   "(2H) P X 2S"
+  ],
+  "call": "3C",
+  "cond": "C >= 5 and C == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3C.3S",
+  "seq": [
+   "(2H) X 3C",
+   "(2H) P X 3C"
+  ],
+  "call": "3S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3C.3D",
+  "seq": [
+   "(2H) X 3C",
+   "(2H) P X 3C"
+  ],
+  "call": "3D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3D.3S",
+  "seq": [
+   "(2H) X 3D",
+   "(2H) P X 3D"
+  ],
+  "call": "3S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3C.3H",
+  "seq": [
+   "(2S) X 3C",
+   "(2S) P X 3C"
+  ],
+  "call": "3H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3C.3D",
+  "seq": [
+   "(2S) X 3C",
+   "(2S) P X 3C"
+  ],
+  "call": "3D",
+  "cond": "D >= 5 and D == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3D.3H",
+  "seq": [
+   "(2S) X 3D",
+   "(2S) P X 3D"
+  ],
+  "call": "3H",
+  "cond": "H >= 5 and H == max(S, H, D, C) and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Contre puis couleur : 18+ H, 5+ cartes",
+  "meaning_en": "Double then a suit: 18+ HCP, 5+ cards",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.fit",
+  "seq": [
+   "(1C) X 1D",
+   "(1C) P X 1D"
+  ],
+  "call": "3D",
+  "cond": "D >= 4 and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Soutien fort : 18+ H, 4 atouts",
+  "meaning_en": "Strong raise: 18+ HCP, 4-card support",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.fit",
+  "seq": [
+   "(1D) X 2C",
+   "(1D) P X 2C"
+  ],
+  "call": "3C",
+  "cond": "C >= 4 and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Soutien fort : 18+ H, 4 atouts",
+  "meaning_en": "Strong raise: 18+ HCP, 4-card support",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.fit",
+  "seq": [
+   "(1H) X 2C",
+   "(1H) P X 2C"
+  ],
+  "call": "3C",
+  "cond": "C >= 4 and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Soutien fort : 18+ H, 4 atouts",
+  "meaning_en": "Strong raise: 18+ HCP, 4-card support",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.fit",
+  "seq": [
+   "(1H) X 2D",
+   "(1H) P X 2D"
+  ],
+  "call": "3D",
+  "cond": "D >= 4 and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Soutien fort : 18+ H, 4 atouts",
+  "meaning_en": "Strong raise: 18+ HCP, 4-card support",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.fit",
+  "seq": [
+   "(1S) X 2C",
+   "(1S) P X 2C"
+  ],
+  "call": "3C",
+  "cond": "C >= 4 and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Soutien fort : 18+ H, 4 atouts",
+  "meaning_en": "Strong raise: 18+ HCP, 4-card support",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.fit",
+  "seq": [
+   "(1S) X 2D",
+   "(1S) P X 2D"
+  ],
+  "call": "3D",
+  "cond": "D >= 4 and hcp >= 18",
+  "forcing": "INV",
+  "meaning": "Soutien fort : 18+ H, 4 atouts",
+  "meaning_en": "Strong raise: 18+ HCP, 4-card support",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.1S.4S",
+  "seq": [
+   "(1C) X 1D 1S",
+   "(1C) P X 1D 1S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.1H.4H",
+  "seq": [
+   "(1C) X 1D 1H",
+   "(1C) P X 1D 1H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1H.1S.4S",
+  "seq": [
+   "(1C) X 1H 1S",
+   "(1C) P X 1H 1S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1S.2H.4H",
+  "seq": [
+   "(1C) X 1S 2H",
+   "(1C) P X 1S 2H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1H.1S.4S",
+  "seq": [
+   "(1D) X 1H 1S",
+   "(1D) P X 1H 1S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1S.2H.4H",
+  "seq": [
+   "(1D) X 1S 2H",
+   "(1D) P X 1S 2H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.2S.4S",
+  "seq": [
+   "(1D) X 2C 2S",
+   "(1D) P X 2C 2S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.2H.4H",
+  "seq": [
+   "(1D) X 2C 2H",
+   "(1D) P X 2C 2H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.2S.4S",
+  "seq": [
+   "(1H) X 2C 2S",
+   "(1H) P X 2C 2S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.2S.4S",
+  "seq": [
+   "(1H) X 2D 2S",
+   "(1H) P X 2D 2S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.2H.4H",
+  "seq": [
+   "(1S) X 2C 2H",
+   "(1S) P X 2C 2H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.2H.4H",
+  "seq": [
+   "(1S) X 2D 2H",
+   "(1S) P X 2D 2H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3C.3S.4S",
+  "seq": [
+   "(2H) X 3C 3S",
+   "(2H) P X 3C 3S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3D.3S.4S",
+  "seq": [
+   "(2H) X 3D 3S",
+   "(2H) P X 3D 3S"
+  ],
+  "call": "4S",
+  "cond": "S >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3C.3H.4H",
+  "seq": [
+   "(2S) X 3C 3H",
+   "(2S) P X 3C 3H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3D.3H.4H",
+  "seq": [
+   "(2S) X 3D 3H",
+   "(2S) P X 3D 3H"
+  ],
+  "call": "4H",
+  "cond": "H >= 3 and hcp >= 5",
+  "forcing": "SO",
+  "meaning": "Fit et quelques points : manche",
+  "meaning_en": "Fit and a few points: game",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.1S.3NT",
+  "seq": [
+   "(1C) X 1D 1S",
+   "(1C) P X 1D 1S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1D.1H.3NT",
+  "seq": [
+   "(1C) X 1D 1H",
+   "(1C) P X 1D 1H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1H.1S.3NT",
+  "seq": [
+   "(1C) X 1H 1S",
+   "(1C) P X 1H 1S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1H.2D.3NT",
+  "seq": [
+   "(1C) X 1H 2D",
+   "(1C) P X 1H 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1S.2H.3NT",
+  "seq": [
+   "(1C) X 1S 2H",
+   "(1C) P X 1S 2H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1C.1S.2D.3NT",
+  "seq": [
+   "(1C) X 1S 2D",
+   "(1C) P X 1S 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('C')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1H.1S.3NT",
+  "seq": [
+   "(1D) X 1H 1S",
+   "(1D) P X 1H 1S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1H.2C.3NT",
+  "seq": [
+   "(1D) X 1H 2C",
+   "(1D) P X 1H 2C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1S.2H.3NT",
+  "seq": [
+   "(1D) X 1S 2H",
+   "(1D) P X 1S 2H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.1S.2C.3NT",
+  "seq": [
+   "(1D) X 1S 2C",
+   "(1D) P X 1S 2C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.2S.3NT",
+  "seq": [
+   "(1D) X 2C 2S",
+   "(1D) P X 2C 2S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1D.2C.2H.3NT",
+  "seq": [
+   "(1D) X 2C 2H",
+   "(1D) P X 2C 2H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('D')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.1S.2D.3NT",
+  "seq": [
+   "(1H) X 1S 2D",
+   "(1H) P X 1S 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.1S.2C.3NT",
+  "seq": [
+   "(1H) X 1S 2C",
+   "(1H) P X 1S 2C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.2S.3NT",
+  "seq": [
+   "(1H) X 2C 2S",
+   "(1H) P X 2C 2S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2C.2D.3NT",
+  "seq": [
+   "(1H) X 2C 2D",
+   "(1H) P X 2C 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.2S.3NT",
+  "seq": [
+   "(1H) X 2D 2S",
+   "(1H) P X 2D 2S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1H.2D.3C.3NT",
+  "seq": [
+   "(1H) X 2D 3C",
+   "(1H) P X 2D 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.2H.3NT",
+  "seq": [
+   "(1S) X 2C 2H",
+   "(1S) P X 2C 2H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2C.2D.3NT",
+  "seq": [
+   "(1S) X 2C 2D",
+   "(1S) P X 2C 2D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.2H.3NT",
+  "seq": [
+   "(1S) X 2D 2H",
+   "(1S) P X 2D 2H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2D.3C.3NT",
+  "seq": [
+   "(1S) X 2D 3C",
+   "(1S) P X 2D 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2H.3D.3NT",
+  "seq": [
+   "(1S) X 2H 3D",
+   "(1S) P X 2H 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.1S.2H.3C.3NT",
+  "seq": [
+   "(1S) X 2H 3C",
+   "(1S) P X 2H 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.2S.3D.3NT",
+  "seq": [
+   "(2H) X 2S 3D",
+   "(2H) P X 2S 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.2S.3C.3NT",
+  "seq": [
+   "(2H) X 2S 3C",
+   "(2H) P X 2S 3C"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3C.3S.3NT",
+  "seq": [
+   "(2H) X 3C 3S",
+   "(2H) P X 3C 3S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3C.3D.3NT",
+  "seq": [
+   "(2H) X 3C 3D",
+   "(2H) P X 3C 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2H.3D.3S.3NT",
+  "seq": [
+   "(2H) X 3D 3S",
+   "(2H) P X 3D 3S"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('H')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3C.3H.3NT",
+  "seq": [
+   "(2S) X 3C 3H",
+   "(2S) P X 3C 3H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3C.3D.3NT",
+  "seq": [
+   "(2S) X 3C 3D",
+   "(2S) P X 3C 3D"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
+  "id": "dblF.2S.3D.3H.3NT",
+  "seq": [
+   "(2S) X 3D 3H",
+   "(2S) P X 3D 3H"
+  ],
+  "call": "3NT",
+  "cond": "hcp >= 6 and stop('S')",
+  "forcing": "SO",
+  "meaning": "6+ H et l'arrêt : manche à SA",
+  "meaning_en": "6+ HCP and the stopper: game in notrump",
+  "status": "infere"
+ },
+ {
   "id": "ovR.1C.1D.cue.min",
   "seq": "(1C) 1D 2C",
   "call": "2D",
@@ -23334,6 +24608,1103 @@
   "status": "infere"
  },
  {
+  "id": "ouv.1C.1D.P.X",
+  "seq": "1C (1D) P",
+  "call": "X",
+  "cond": "(D <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.1H.P.X",
+  "seq": "1C (1H) P",
+  "call": "X",
+  "cond": "(H <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.1S.P.X",
+  "seq": "1C (1S) P",
+  "call": "X",
+  "cond": "(S <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.1H.P.X",
+  "seq": "1D (1H) P",
+  "call": "X",
+  "cond": "(H <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.1S.P.X",
+  "seq": "1D (1S) P",
+  "call": "X",
+  "cond": "(S <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.1S.P.X",
+  "seq": "1H (1S) P",
+  "call": "X",
+  "cond": "(S <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.2C.P.X",
+  "seq": "1D (2C) P",
+  "call": "X",
+  "cond": "(C <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.2C.P.X",
+  "seq": "1H (2C) P",
+  "call": "X",
+  "cond": "(C <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.2D.P.X",
+  "seq": "1H (2D) P",
+  "call": "X",
+  "cond": "(D <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1S.2C.P.X",
+  "seq": "1S (2C) P",
+  "call": "X",
+  "cond": "(C <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1S.2D.P.X",
+  "seq": "1S (2D) P",
+  "call": "X",
+  "cond": "(D <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1S.2H.P.X",
+  "seq": "1S (2H) P",
+  "call": "X",
+  "cond": "(H <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.2H.P.X",
+  "seq": "1C (2H) P",
+  "call": "X",
+  "cond": "(H <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.2S.P.X",
+  "seq": "1C (2S) P",
+  "call": "X",
+  "cond": "(S <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.2H.P.X",
+  "seq": "1D (2H) P",
+  "call": "X",
+  "cond": "(H <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.2S.P.X",
+  "seq": "1D (2S) P",
+  "call": "X",
+  "cond": "(S <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.2S.P.X",
+  "seq": "1H (2S) P",
+  "call": "X",
+  "cond": "(S <= 2 and hcp >= 13) or hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre de réouverture : court dans leur couleur, ou 18+ H",
+  "meaning_en": "Reopening double: short in their suit, or 18+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.1D.P.X.pen",
+  "seq": "1C (1D) P X",
+  "call": "P",
+  "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.pen",
+  "seq": "1C (1H) P X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.pen",
+  "seq": "1C (1S) P X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.pen",
+  "seq": "1D (1H) P X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.pen",
+  "seq": "1D (1S) P X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.1S.P.X.pen",
+  "seq": "1H (1S) P X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.pen",
+  "seq": "1D (2C) P X",
+  "call": "P",
+  "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.pen",
+  "seq": "1H (2C) P X",
+  "call": "P",
+  "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.pen",
+  "seq": "1H (2D) P X",
+  "call": "P",
+  "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.pen",
+  "seq": "1S (2C) P X",
+  "call": "P",
+  "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.pen",
+  "seq": "1S (2D) P X",
+  "call": "P",
+  "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2H.P.X.pen",
+  "seq": "1S (2H) P X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.pen",
+  "seq": "1C (2H) P X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2S.P.X.pen",
+  "seq": "1C (2S) P X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.pen",
+  "seq": "1D (2H) P X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2S.P.X.pen",
+  "seq": "1D (2S) P X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2S.P.X.pen",
+  "seq": "1H (2S) P X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1S",
+  "seq": "1C (1D) P X",
+  "call": "1S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1H",
+  "seq": "1C (1D) P X",
+  "call": "1H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1S",
+  "seq": "1C (1H) P X",
+  "call": "1S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.2H",
+  "seq": "1C (1S) P X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1S",
+  "seq": "1D (1H) P X",
+  "call": "1S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.2H",
+  "seq": "1D (1S) P X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2S",
+  "seq": "1D (2C) P X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.2H",
+  "seq": "1D (2C) P X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.2S",
+  "seq": "1H (2C) P X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.2S",
+  "seq": "1H (2D) P X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.2H",
+  "seq": "1S (2C) P X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.2H",
+  "seq": "1S (2D) P X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.2S",
+  "seq": "1C (2H) P X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2S.P.X.3H",
+  "seq": "1C (2S) P X",
+  "call": "3H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.2S",
+  "seq": "1D (2H) P X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2S.P.X.3H",
+  "seq": "1D (2S) P X",
+  "call": "3H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.1NT",
+  "seq": "1C (1D) P X",
+  "call": "1NT",
+  "cond": "stop('D') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.1NT",
+  "seq": "1C (1H) P X",
+  "call": "1NT",
+  "cond": "stop('H') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.1NT",
+  "seq": "1C (1S) P X",
+  "call": "1NT",
+  "cond": "stop('S') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.1NT",
+  "seq": "1D (1H) P X",
+  "call": "1NT",
+  "cond": "stop('H') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.1NT",
+  "seq": "1D (1S) P X",
+  "call": "1NT",
+  "cond": "stop('S') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.1S.P.X.1NT",
+  "seq": "1H (1S) P X",
+  "call": "1NT",
+  "cond": "stop('S') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.fitC",
+  "seq": "1C (1D) P X",
+  "call": "2C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.fitC",
+  "seq": "1C (1H) P X",
+  "call": "2C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.fitC",
+  "seq": "1C (1S) P X",
+  "call": "2C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.fitD",
+  "seq": "1D (1H) P X",
+  "call": "2D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.fitD",
+  "seq": "1D (1S) P X",
+  "call": "2D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.1S.P.X.fitH",
+  "seq": "1H (1S) P X",
+  "call": "2H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.fitD",
+  "seq": "1D (2C) P X",
+  "call": "2D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.fitH",
+  "seq": "1H (2C) P X",
+  "call": "2H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.fitH",
+  "seq": "1H (2D) P X",
+  "call": "2H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.fitS",
+  "seq": "1S (2C) P X",
+  "call": "2S",
+  "cond": "S >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.fitS",
+  "seq": "1S (2D) P X",
+  "call": "2S",
+  "cond": "S >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2H.P.X.fitS",
+  "seq": "1S (2H) P X",
+  "call": "2S",
+  "cond": "S >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.fitC",
+  "seq": "1C (2H) P X",
+  "call": "3C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2S.P.X.fitC",
+  "seq": "1C (2S) P X",
+  "call": "3C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.fitD",
+  "seq": "1D (2H) P X",
+  "call": "3D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2S.P.X.fitD",
+  "seq": "1D (2S) P X",
+  "call": "3D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2S.P.X.fitH",
+  "seq": "1H (2S) P X",
+  "call": "3H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.m2D",
+  "seq": "1C (1H) P X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.m2D",
+  "seq": "1C (1S) P X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.m2C",
+  "seq": "1D (1H) P X",
+  "call": "2C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.m2C",
+  "seq": "1D (1S) P X",
+  "call": "2C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.1S.P.X.m2D",
+  "seq": "1H (1S) P X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.1S.P.X.m2C",
+  "seq": "1H (1S) P X",
+  "call": "2C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.m2D",
+  "seq": "1H (2C) P X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.m3C",
+  "seq": "1H (2D) P X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.m2D",
+  "seq": "1S (2C) P X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.m3C",
+  "seq": "1S (2D) P X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2H.P.X.m3D",
+  "seq": "1S (2H) P X",
+  "call": "3D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2H.P.X.m3C",
+  "seq": "1S (2H) P X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.m3D",
+  "seq": "1C (2H) P X",
+  "call": "3D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2S.P.X.m3D",
+  "seq": "1C (2S) P X",
+  "call": "3D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.m3C",
+  "seq": "1D (2H) P X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2S.P.X.m3C",
+  "seq": "1D (2S) P X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2S.P.X.m3D",
+  "seq": "1H (2S) P X",
+  "call": "3D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2S.P.X.m3C",
+  "seq": "1H (2S) P X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1D.P.X.defC",
+  "seq": "1C (1D) P X",
+  "call": "2C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1H.P.X.defC",
+  "seq": "1C (1H) P X",
+  "call": "2C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.1S.P.X.defC",
+  "seq": "1C (1S) P X",
+  "call": "2C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1H.P.X.defD",
+  "seq": "1D (1H) P X",
+  "call": "2D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.1S.P.X.defD",
+  "seq": "1D (1S) P X",
+  "call": "2D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.1S.P.X.defH",
+  "seq": "1H (1S) P X",
+  "call": "2H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2C.P.X.defD",
+  "seq": "1D (2C) P X",
+  "call": "2D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2C.P.X.defH",
+  "seq": "1H (2C) P X",
+  "call": "2H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2D.P.X.defH",
+  "seq": "1H (2D) P X",
+  "call": "2H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2C.P.X.defS",
+  "seq": "1S (2C) P X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2D.P.X.defS",
+  "seq": "1S (2D) P X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.2H.P.X.defS",
+  "seq": "1S (2H) P X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2H.P.X.defC",
+  "seq": "1C (2H) P X",
+  "call": "3C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.2S.P.X.defC",
+  "seq": "1C (2S) P X",
+  "call": "3C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2H.P.X.defD",
+  "seq": "1D (2H) P X",
+  "call": "3D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.2S.P.X.defD",
+  "seq": "1D (2S) P X",
+  "call": "3D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.2S.P.X.defH",
+  "seq": "1H (2S) P X",
+  "call": "3H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
   "id": "ouv.1C.1D.P.pass",
   "seq": "1C (1D) P",
   "call": "P",
@@ -23501,6 +25872,798 @@
   "forcing": "NF",
   "meaning": "Passe",
   "meaning_en": "Pass",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X",
+  "seq": "1C P (1D)",
+  "call": "X",
+  "cond": "hcp >= 17 and D <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.P.1H.X",
+  "seq": "1C P (1H)",
+  "call": "X",
+  "cond": "hcp >= 17 and H <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.P.1S.X",
+  "seq": "1C P (1S)",
+  "call": "X",
+  "cond": "hcp >= 17 and S <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.P.1H.X",
+  "seq": "1D P (1H)",
+  "call": "X",
+  "cond": "hcp >= 17 and H <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.P.1S.X",
+  "seq": "1D P (1S)",
+  "call": "X",
+  "cond": "hcp >= 17 and S <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1D.P.2C.X",
+  "seq": "1D P (2C)",
+  "call": "X",
+  "cond": "hcp >= 17 and C <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.P.1S.X",
+  "seq": "1H P (1S)",
+  "call": "X",
+  "cond": "hcp >= 17 and S <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.P.2C.X",
+  "seq": "1H P (2C)",
+  "call": "X",
+  "cond": "hcp >= 17 and C <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1H.P.2D.X",
+  "seq": "1H P (2D)",
+  "call": "X",
+  "cond": "hcp >= 17 and D <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1S.P.2C.X",
+  "seq": "1S P (2C)",
+  "call": "X",
+  "cond": "hcp >= 17 and C <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1S.P.2D.X",
+  "seq": "1S P (2D)",
+  "call": "X",
+  "cond": "hcp >= 17 and D <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1S.P.2H.X",
+  "seq": "1S P (2H)",
+  "call": "X",
+  "cond": "hcp >= 17 and H <= 3",
+  "forcing": "TO",
+  "meaning": "Contre d'appel de l'ouvreur fort : 17+ H",
+  "meaning_en": "Takeout double by a strong opener: 17+ HCP",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "ouv.1C.P.1D.X.pen",
+  "seq": "1C P (1D) X",
+  "call": "P",
+  "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.pen",
+  "seq": "1C P (1H) X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.pen",
+  "seq": "1C P (1S) X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.pen",
+  "seq": "1D P (1H) X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.pen",
+  "seq": "1D P (1S) X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.pen",
+  "seq": "1D P (2C) X",
+  "call": "P",
+  "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.1S.X.pen",
+  "seq": "1H P (1S) X",
+  "call": "P",
+  "cond": "S >= 5 and top('S') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.pen",
+  "seq": "1H P (2C) X",
+  "call": "P",
+  "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.pen",
+  "seq": "1H P (2D) X",
+  "call": "P",
+  "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.pen",
+  "seq": "1S P (2C) X",
+  "call": "P",
+  "cond": "C >= 5 and top('C') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.pen",
+  "seq": "1S P (2D) X",
+  "call": "P",
+  "cond": "D >= 5 and top('D') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2H.X.pen",
+  "seq": "1S P (2H) X",
+  "call": "P",
+  "cond": "H >= 5 and top('H') >= 1 and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Transforme le contre en punitif",
+  "meaning_en": "Converts the double to penalties",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1S",
+  "seq": "1C P (1D) X",
+  "call": "1S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1H",
+  "seq": "1C P (1D) X",
+  "call": "1H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1S",
+  "seq": "1C P (1H) X",
+  "call": "1S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.2H",
+  "seq": "1C P (1S) X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1S",
+  "seq": "1D P (1H) X",
+  "call": "1S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.2H",
+  "seq": "1D P (1S) X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2S",
+  "seq": "1D P (2C) X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.2H",
+  "seq": "1D P (2C) X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.2S",
+  "seq": "1H P (2C) X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.2S",
+  "seq": "1H P (2D) X",
+  "call": "2S",
+  "cond": "S >= 4 and S >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.2H",
+  "seq": "1S P (2C) X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.2H",
+  "seq": "1S P (2D) X",
+  "call": "2H",
+  "cond": "H >= 4 and H >= max(S, H)",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : majeure 4e",
+  "meaning_en": "Answer to the double: 4-card major",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.1NT",
+  "seq": "1C P (1D) X",
+  "call": "1NT",
+  "cond": "stop('D') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.1NT",
+  "seq": "1C P (1H) X",
+  "call": "1NT",
+  "cond": "stop('H') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.1NT",
+  "seq": "1C P (1S) X",
+  "call": "1NT",
+  "cond": "stop('S') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.1NT",
+  "seq": "1D P (1H) X",
+  "call": "1NT",
+  "cond": "stop('H') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.1NT",
+  "seq": "1D P (1S) X",
+  "call": "1NT",
+  "cond": "stop('S') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.1S.X.1NT",
+  "seq": "1H P (1S) X",
+  "call": "1NT",
+  "cond": "stop('S') and hcp >= 5",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : l'arrêt, 5+ H",
+  "meaning_en": "Answer to the double: stopper, 5+ HCP",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.fitC",
+  "seq": "1C P (1D) X",
+  "call": "2C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.fitC",
+  "seq": "1C P (1H) X",
+  "call": "2C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.fitC",
+  "seq": "1C P (1S) X",
+  "call": "2C",
+  "cond": "C >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.fitD",
+  "seq": "1D P (1H) X",
+  "call": "2D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.fitD",
+  "seq": "1D P (1S) X",
+  "call": "2D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.fitD",
+  "seq": "1D P (2C) X",
+  "call": "2D",
+  "cond": "D >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.1S.X.fitH",
+  "seq": "1H P (1S) X",
+  "call": "2H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.fitH",
+  "seq": "1H P (2C) X",
+  "call": "2H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.fitH",
+  "seq": "1H P (2D) X",
+  "call": "2H",
+  "cond": "H >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.fitS",
+  "seq": "1S P (2C) X",
+  "call": "2S",
+  "cond": "S >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.fitS",
+  "seq": "1S P (2D) X",
+  "call": "2S",
+  "cond": "S >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2H.X.fitS",
+  "seq": "1S P (2H) X",
+  "call": "2S",
+  "cond": "S >= 3",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : retour à la couleur d'ouverture",
+  "meaning_en": "Answer to the double: back to the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.m2D",
+  "seq": "1C P (1H) X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.m2D",
+  "seq": "1C P (1S) X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.m2C",
+  "seq": "1D P (1H) X",
+  "call": "2C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.m2C",
+  "seq": "1D P (1S) X",
+  "call": "2C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.1S.X.m2D",
+  "seq": "1H P (1S) X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.1S.X.m2C",
+  "seq": "1H P (1S) X",
+  "call": "2C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.m2D",
+  "seq": "1H P (2C) X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.m3C",
+  "seq": "1H P (2D) X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.m2D",
+  "seq": "1S P (2C) X",
+  "call": "2D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.m3C",
+  "seq": "1S P (2D) X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2H.X.m3D",
+  "seq": "1S P (2H) X",
+  "call": "3D",
+  "cond": "D >= 5 or (D >= 4 and D == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2H.X.m3C",
+  "seq": "1S P (2H) X",
+  "call": "3C",
+  "cond": "C >= 5 or (C >= 4 and C == max(S, H, D, C))",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : mineure 4e ou plus",
+  "meaning_en": "Answer to the double: 4+ card minor",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1D.X.defC",
+  "seq": "1C P (1D) X",
+  "call": "2C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1H.X.defC",
+  "seq": "1C P (1H) X",
+  "call": "2C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1C.P.1S.X.defC",
+  "seq": "1C P (1S) X",
+  "call": "2C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1H.X.defD",
+  "seq": "1D P (1H) X",
+  "call": "2D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.1S.X.defD",
+  "seq": "1D P (1S) X",
+  "call": "2D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1D.P.2C.X.defD",
+  "seq": "1D P (2C) X",
+  "call": "2D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.1S.X.defH",
+  "seq": "1H P (1S) X",
+  "call": "2H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2C.X.defH",
+  "seq": "1H P (2C) X",
+  "call": "2H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1H.P.2D.X.defH",
+  "seq": "1H P (2D) X",
+  "call": "2H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2C.X.defS",
+  "seq": "1S P (2C) X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2D.X.defS",
+  "seq": "1S P (2D) X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
+  "status": "infere"
+ },
+ {
+  "id": "ouv.1S.P.2H.X.defS",
+  "seq": "1S P (2H) X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Réponse au contre : par défaut, la couleur d'ouverture",
+  "meaning_en": "Answer to the double: by default, the opening suit",
   "status": "infere"
  },
  {
@@ -32773,6 +35936,94 @@
   "status": "infere"
  },
  {
+  "id": "o.1C.3H.bw",
+  "seq": "1C 3H",
+  "call": "4NT",
+  "cond": "H >= 1 and hcp >= 18 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Ouverture très forte face au barrage : Blackwood",
+  "meaning_en": "Very strong opening opposite the preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "o.1C.3S.bw",
+  "seq": "1C 3S",
+  "call": "4NT",
+  "cond": "S >= 1 and hcp >= 18 and (true)",
+  "forcing": "ASK",
+  "meaning": "Ouverture très forte face au barrage : Blackwood",
+  "meaning_en": "Very strong opening opposite the preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "o.1D.3H.bw",
+  "seq": "1D 3H",
+  "call": "4NT",
+  "cond": "H >= 1 and hcp >= 18 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
+  "forcing": "ASK",
+  "meaning": "Ouverture très forte face au barrage : Blackwood",
+  "meaning_en": "Very strong opening opposite the preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "H"
+ },
+ {
+  "id": "o.1D.3S.bw",
+  "seq": "1D 3S",
+  "call": "4NT",
+  "cond": "S >= 1 and hcp >= 18 and (true)",
+  "forcing": "ASK",
+  "meaning": "Ouverture très forte face au barrage : Blackwood",
+  "meaning_en": "Very strong opening opposite the preempt: Blackwood",
+  "status": "infere",
+  "alert": true,
+  "trump": "S"
+ },
+ {
+  "id": "o.1C.3H.4H",
+  "seq": "1C 3H",
+  "call": "4H",
+  "cond": "H >= 1 and hcp >= 14",
+  "forcing": "SO",
+  "meaning": "Manche face au barrage (7 cartes, 2 gros honneurs)",
+  "meaning_en": "Game opposite the preempt (7 cards, 2 high honors)",
+  "status": "infere"
+ },
+ {
+  "id": "o.1C.3S.4S",
+  "seq": "1C 3S",
+  "call": "4S",
+  "cond": "S >= 1 and hcp >= 14",
+  "forcing": "SO",
+  "meaning": "Manche face au barrage (7 cartes, 2 gros honneurs)",
+  "meaning_en": "Game opposite the preempt (7 cards, 2 high honors)",
+  "status": "infere"
+ },
+ {
+  "id": "o.1D.3H.4H",
+  "seq": "1D 3H",
+  "call": "4H",
+  "cond": "H >= 1 and hcp >= 14",
+  "forcing": "SO",
+  "meaning": "Manche face au barrage (7 cartes, 2 gros honneurs)",
+  "meaning_en": "Game opposite the preempt (7 cards, 2 high honors)",
+  "status": "infere"
+ },
+ {
+  "id": "o.1D.3S.4S",
+  "seq": "1D 3S",
+  "call": "4S",
+  "cond": "S >= 1 and hcp >= 14",
+  "forcing": "SO",
+  "meaning": "Manche face au barrage (7 cartes, 2 gros honneurs)",
+  "meaning_en": "Game opposite the preempt (7 cards, 2 high honors)",
+  "status": "infere"
+ },
+ {
   "id": "pre.1C 4C.pass",
   "seq": "1C 4C",
   "call": "P",
@@ -33914,6 +37165,58 @@
   "forcing": "INV",
   "meaning": "Préférence à saut : 9-11 HL, invitation",
   "meaning_en": "Jump preference: 9-11 HL, invitational",
+  "status": "infere"
+ },
+ {
+  "id": "eco.1D.1H.2C.3NT",
+  "seq": [
+   "1D 1H 2C",
+   "1D 1H (1S) 2C"
+  ],
+  "call": "3NT",
+  "cond": "hl >= 12 and stop('S')",
+  "forcing": "SO",
+  "meaning": "Manche à SA : 12+ HL et l'arrêt dans la 4e couleur",
+  "meaning_en": "Game in notrump: 12+ HL and a stopper in the fourth suit",
+  "status": "infere"
+ },
+ {
+  "id": "eco.1D.1S.2C.3NT",
+  "seq": [
+   "1D 1S 2C",
+   "1D 1S (X) 2C"
+  ],
+  "call": "3NT",
+  "cond": "hl >= 12 and stop('H')",
+  "forcing": "SO",
+  "meaning": "Manche à SA : 12+ HL et l'arrêt dans la 4e couleur",
+  "meaning_en": "Game in notrump: 12+ HL and a stopper in the fourth suit",
+  "status": "infere"
+ },
+ {
+  "id": "eco.1H.1S.2C.3NT",
+  "seq": [
+   "1H 1S 2C",
+   "1H 1S (X) 2C"
+  ],
+  "call": "3NT",
+  "cond": "hl >= 12 and stop('D')",
+  "forcing": "SO",
+  "meaning": "Manche à SA : 12+ HL et l'arrêt dans la 4e couleur",
+  "meaning_en": "Game in notrump: 12+ HL and a stopper in the fourth suit",
+  "status": "infere"
+ },
+ {
+  "id": "eco.1H.1S.2D.3NT",
+  "seq": [
+   "1H 1S 2D",
+   "1H 1S (2C) 2D"
+  ],
+  "call": "3NT",
+  "cond": "hl >= 12 and stop('C')",
+  "forcing": "SO",
+  "meaning": "Manche à SA : 12+ HL et l'arrêt dans la 4e couleur",
+  "meaning_en": "Game in notrump: 12+ HL and a stopper in the fourth suit",
   "status": "infere"
  },
  {
@@ -40754,6 +44057,26 @@
   "forcing": "SO",
   "meaning": "Manche à SA",
   "meaning_en": "Game in NT",
+  "status": "infere"
+ },
+ {
+  "id": "2H.2NT.x.3NT.court",
+  "seq": "2H 2NT 3C|3D",
+  "call": "3NT",
+  "cond": "H == 0",
+  "forcing": "SO",
+  "meaning": "Chicane dans la majeure : 3SA plutôt que le retour à la majeure",
+  "meaning_en": "Void in the major: 3NT rather than back to the major",
+  "status": "infere"
+ },
+ {
+  "id": "2S.2NT.x.3NT.court",
+  "seq": "2S 2NT 3C|3D|3H",
+  "call": "3NT",
+  "cond": "S == 0",
+  "forcing": "SO",
+  "meaning": "Chicane dans la majeure : 3SA plutôt que le retour à la majeure",
+  "meaning_en": "Void in the major: 3NT rather than back to the major",
   "status": "infere"
  },
  {

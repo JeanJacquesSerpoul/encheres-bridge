@@ -1366,15 +1366,6 @@
   meaning: "6+ trèfles, 16+ HL : proposition de chelem"
   meaning_en: "6+ clubs, 16+ HL: slam try"
   status: sef
-- id: "1{m}.r.4{M}"
-  for: [{m: C, M: H}, {m: C, M: S}, {m: D, M: H}, {m: D, M: S}]
-  seq: "1{m}"
-  call: "4{M}"
-  cond: "{M} >= 7 and hcp <= 10"
-  forcing: SO
-  meaning: "Naturel, 7-8 cartes, semi-barrage, 10 H max"
-  meaning_en: "Natural, 7-8 cards, semi-preempt, 10 HCP max"
-  status: sef
 - id: "1{m}.r.3{M}"
   for: [{m: C, M: H}, {m: C, M: S}, {m: D, M: H}, {m: D, M: S}]
   seq: "1{m}"
@@ -1383,6 +1374,15 @@
   forcing: NF
   meaning: "Barrage : 7 cartes avec 2 gros honneurs"
   meaning_en: "Preempt: 7 cards with 2 high honors"
+  status: sef
+- id: "1{m}.r.4{M}"
+  for: [{m: C, M: H}, {m: C, M: S}, {m: D, M: H}, {m: D, M: S}]
+  seq: "1{m}"
+  call: "4{M}"
+  cond: "{M} >= 7 and hcp <= 10"
+  forcing: SO
+  meaning: "Naturel, 7-8 cartes, semi-barrage, 10 H max"
+  meaning_en: "Natural, 7-8 cards, semi-preempt, 10 HCP max"
   status: sef
 - id: 1C.r.1D.long
   seq: "1C"
@@ -8317,6 +8317,53 @@
   meaning: "Accepte : 3SA"
   meaning_en: "Accepts: 3NT"
   status: infere
+# --- le contreur très fort (18+ H) après une réponse minimum
+# en: the very strong doubler (18+ HCP) after a minimum answer
+- id: "dblF.{o}.{c}.3NT"
+  for: [{o: "1C", c: "1D", os: "C"}, {o: "1C", c: "1H", os: "C"}, {o: "1C", c: "1S", os: "C"}, {o: "1D", c: "1H", os: "D"}, {o: "1D", c: "1S", os: "D"}, {o: "1D", c: "2C", os: "D"}, {o: "1H", c: "1S", os: "H"}, {o: "1H", c: "2C", os: "H"}, {o: "1H", c: "2D", os: "H"}, {o: "1S", c: "2C", os: "S"}, {o: "1S", c: "2D", os: "S"}, {o: "1S", c: "2H", os: "S"}]
+  seq: ["({o}) X {c}", "({o}) P X {c}"]
+  call: "3NT"
+  cond: "hcp >= 20 and stop('{os}') and (balanced or semibalanced)"
+  forcing: SO
+  meaning: "Contreur très fort : 20+ H, régulier, arrêt"
+  meaning_en: "Very strong doubler: 20+ HCP, balanced, stopper"
+  status: infere
+- id: "dblF.{o}.{c}.{j}"
+  for: [{o: "1C", c: "1D", j: "1S", t: "S"}, {o: "1C", c: "1D", j: "1H", t: "H"}, {o: "1C", c: "1H", j: "1S", t: "S"}, {o: "1C", c: "1H", j: "2D", t: "D"}, {o: "1C", c: "1S", j: "2H", t: "H"}, {o: "1C", c: "1S", j: "2D", t: "D"}, {o: "1D", c: "1H", j: "1S", t: "S"}, {o: "1D", c: "1H", j: "2C", t: "C"}, {o: "1D", c: "1S", j: "2H", t: "H"}, {o: "1D", c: "1S", j: "2C", t: "C"}, {o: "1D", c: "2C", j: "2S", t: "S"}, {o: "1D", c: "2C", j: "2H", t: "H"}, {o: "1H", c: "1S", j: "2D", t: "D"}, {o: "1H", c: "1S", j: "2C", t: "C"}, {o: "1H", c: "2C", j: "2S", t: "S"}, {o: "1H", c: "2C", j: "2D", t: "D"}, {o: "1H", c: "2D", j: "2S", t: "S"}, {o: "1H", c: "2D", j: "3C", t: "C"}, {o: "1S", c: "2C", j: "2H", t: "H"}, {o: "1S", c: "2C", j: "2D", t: "D"}, {o: "1S", c: "2D", j: "2H", t: "H"}, {o: "1S", c: "2D", j: "3C", t: "C"}, {o: "1S", c: "2H", j: "3D", t: "D"}, {o: "1S", c: "2H", j: "3C", t: "C"}, {o: "2H", c: "2S", j: "3D", t: "D"}, {o: "2H", c: "2S", j: "3C", t: "C"}, {o: "2H", c: "3C", j: "3S", t: "S"}, {o: "2H", c: "3C", j: "3D", t: "D"}, {o: "2H", c: "3D", j: "3S", t: "S"}, {o: "2S", c: "3C", j: "3H", t: "H"}, {o: "2S", c: "3C", j: "3D", t: "D"}, {o: "2S", c: "3D", j: "3H", t: "H"}]
+  seq: ["({o}) X {c}", "({o}) P X {c}"]
+  call: "{j}"
+  cond: "{t} >= 5 and {t} == max(S, H, D, C) and hcp >= 18"
+  forcing: INV
+  meaning: "Contre puis couleur : 18+ H, 5+ cartes"
+  meaning_en: "Double then a suit: 18+ HCP, 5+ cards"
+  status: infere
+- id: "dblF.{o}.{c}.fit"
+  for: [{o: "1C", c: "1D", s: "D"}, {o: "1D", c: "2C", s: "C"}, {o: "1H", c: "2C", s: "C"}, {o: "1H", c: "2D", s: "D"}, {o: "1S", c: "2C", s: "C"}, {o: "1S", c: "2D", s: "D"}]
+  seq: ["({o}) X {c}", "({o}) P X {c}"]
+  call: "3{s}"
+  cond: "{s} >= 4 and hcp >= 18"
+  forcing: INV
+  meaning: "Soutien fort : 18+ H, 4 atouts"
+  meaning_en: "Strong raise: 18+ HCP, 4-card support"
+  status: infere
+- id: "dblF.{o}.{c}.{j}.4{t}"
+  for: [{o: "1C", c: "1D", j: "1S", t: "S"}, {o: "1C", c: "1D", j: "1H", t: "H"}, {o: "1C", c: "1H", j: "1S", t: "S"}, {o: "1C", c: "1S", j: "2H", t: "H"}, {o: "1D", c: "1H", j: "1S", t: "S"}, {o: "1D", c: "1S", j: "2H", t: "H"}, {o: "1D", c: "2C", j: "2S", t: "S"}, {o: "1D", c: "2C", j: "2H", t: "H"}, {o: "1H", c: "2C", j: "2S", t: "S"}, {o: "1H", c: "2D", j: "2S", t: "S"}, {o: "1S", c: "2C", j: "2H", t: "H"}, {o: "1S", c: "2D", j: "2H", t: "H"}, {o: "2H", c: "3C", j: "3S", t: "S"}, {o: "2H", c: "3D", j: "3S", t: "S"}, {o: "2S", c: "3C", j: "3H", t: "H"}, {o: "2S", c: "3D", j: "3H", t: "H"}]
+  seq: ["({o}) X {c} {j}", "({o}) P X {c} {j}"]
+  call: "4{t}"
+  cond: "{t} >= 3 and hcp >= 5"
+  forcing: SO
+  meaning: "Fit et quelques points : manche"
+  meaning_en: "Fit and a few points: game"
+  status: infere
+- id: "dblF.{o}.{c}.{j}.3NT"
+  for: [{o: "1C", c: "1D", j: "1S", os: "C"}, {o: "1C", c: "1D", j: "1H", os: "C"}, {o: "1C", c: "1H", j: "1S", os: "C"}, {o: "1C", c: "1H", j: "2D", os: "C"}, {o: "1C", c: "1S", j: "2H", os: "C"}, {o: "1C", c: "1S", j: "2D", os: "C"}, {o: "1D", c: "1H", j: "1S", os: "D"}, {o: "1D", c: "1H", j: "2C", os: "D"}, {o: "1D", c: "1S", j: "2H", os: "D"}, {o: "1D", c: "1S", j: "2C", os: "D"}, {o: "1D", c: "2C", j: "2S", os: "D"}, {o: "1D", c: "2C", j: "2H", os: "D"}, {o: "1H", c: "1S", j: "2D", os: "H"}, {o: "1H", c: "1S", j: "2C", os: "H"}, {o: "1H", c: "2C", j: "2S", os: "H"}, {o: "1H", c: "2C", j: "2D", os: "H"}, {o: "1H", c: "2D", j: "2S", os: "H"}, {o: "1H", c: "2D", j: "3C", os: "H"}, {o: "1S", c: "2C", j: "2H", os: "S"}, {o: "1S", c: "2C", j: "2D", os: "S"}, {o: "1S", c: "2D", j: "2H", os: "S"}, {o: "1S", c: "2D", j: "3C", os: "S"}, {o: "1S", c: "2H", j: "3D", os: "S"}, {o: "1S", c: "2H", j: "3C", os: "S"}, {o: "2H", c: "2S", j: "3D", os: "H"}, {o: "2H", c: "2S", j: "3C", os: "H"}, {o: "2H", c: "3C", j: "3S", os: "H"}, {o: "2H", c: "3C", j: "3D", os: "H"}, {o: "2H", c: "3D", j: "3S", os: "H"}, {o: "2S", c: "3C", j: "3H", os: "S"}, {o: "2S", c: "3C", j: "3D", os: "S"}, {o: "2S", c: "3D", j: "3H", os: "S"}]
+  seq: ["({o}) X {c} {j}", "({o}) P X {c} {j}"]
+  call: "3NT"
+  cond: "hcp >= 6 and stop('{os}')"
+  forcing: SO
+  meaning: "6+ H et l'arrêt : manche à SA"
+  meaning_en: "6+ HCP and the stopper: game in notrump"
+  status: infere
 # --- redemande de l'intervenant (l'avancée a répondu, l'ouvreur de nouveau muet)
 # en: overcaller's rebid (advancer has answered, opener silent again)
 - id: "ovR.{o}.{c}.cue.min"
@@ -8645,6 +8692,70 @@
   meaning: "Répétition : 6 cartes"
   meaning_en: "Rebid: 6 cards"
   status: infere
+- id: "ouv.{x}.{y}.P.X"
+  for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}, {x: "1D", y: "2C", ys: "C"}, {x: "1H", y: "2C", ys: "C"}, {x: "1H", y: "2D", ys: "D"}, {x: "1S", y: "2C", ys: "C"}, {x: "1S", y: "2D", ys: "D"}, {x: "1S", y: "2H", ys: "H"}, {x: "1C", y: "2H", ys: "H"}, {x: "1C", y: "2S", ys: "S"}, {x: "1D", y: "2H", ys: "H"}, {x: "1D", y: "2S", ys: "S"}, {x: "1H", y: "2S", ys: "S"}]
+  seq: "{x} ({y}) P"
+  call: "X"
+  cond: "({ys} <= 2 and hcp >= 13) or hcp >= 18"
+  forcing: TO
+  meaning: "Contre de réouverture : court dans leur couleur, ou 18+ H"
+  meaning_en: "Reopening double: short in their suit, or 18+ HCP"
+  status: infere
+  alert: true
+- id: "ouv.{x}.{y}.P.X.pen"
+  for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}, {x: "1D", y: "2C", ys: "C"}, {x: "1H", y: "2C", ys: "C"}, {x: "1H", y: "2D", ys: "D"}, {x: "1S", y: "2C", ys: "C"}, {x: "1S", y: "2D", ys: "D"}, {x: "1S", y: "2H", ys: "H"}, {x: "1C", y: "2H", ys: "H"}, {x: "1C", y: "2S", ys: "S"}, {x: "1D", y: "2H", ys: "H"}, {x: "1D", y: "2S", ys: "S"}, {x: "1H", y: "2S", ys: "S"}]
+  seq: "{x} ({y}) P X"
+  call: "P"
+  cond: "{ys} >= 5 and top('{ys}') >= 1 and hcp >= 5"
+  forcing: NF
+  meaning: "Transforme le contre en punitif"
+  meaning_en: "Converts the double to penalties"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.{j}"
+  for: [{x: "1C", y: "1D", j: "1S", t: "S"}, {x: "1C", y: "1D", j: "1H", t: "H"}, {x: "1C", y: "1H", j: "1S", t: "S"}, {x: "1C", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "1H", j: "1S", t: "S"}, {x: "1D", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2S", t: "S"}, {x: "1D", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2C", j: "2H", t: "H"}, {x: "1S", y: "2D", j: "2H", t: "H"}, {x: "1C", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2S", j: "3H", t: "H"}, {x: "1D", y: "2H", j: "2S", t: "S"}, {x: "1D", y: "2S", j: "3H", t: "H"}]
+  seq: "{x} ({y}) P X"
+  call: "{j}"
+  cond: "{t} >= 4 and {t} >= max(S, H)"
+  forcing: NF
+  meaning: "Réponse au contre : majeure 4e"
+  meaning_en: "Answer to the double: 4-card major"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.1NT"
+  for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}]
+  seq: "{x} ({y}) P X"
+  call: "1NT"
+  cond: "stop('{ys}') and hcp >= 5"
+  forcing: NF
+  meaning: "Réponse au contre : l'arrêt, 5+ H"
+  meaning_en: "Answer to the double: stopper, 5+ HCP"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.fit{t}"
+  for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2H", j: "3C", t: "C"}, {x: "1C", y: "2S", j: "3C", t: "C"}, {x: "1D", y: "2H", j: "3D", t: "D"}, {x: "1D", y: "2S", j: "3D", t: "D"}, {x: "1H", y: "2S", j: "3H", t: "H"}]
+  seq: "{x} ({y}) P X"
+  call: "{j}"
+  cond: "{t} >= 3"
+  forcing: NF
+  meaning: "Réponse au contre : retour à la couleur d'ouverture"
+  meaning_en: "Answer to the double: back to the opening suit"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.m{j}"
+  for: [{x: "1C", y: "1H", j: "2D", t: "D"}, {x: "1C", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "1H", j: "2C", t: "C"}, {x: "1D", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2C", j: "2D", t: "D"}, {x: "1S", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2H", j: "3D", t: "D"}, {x: "1S", y: "2H", j: "3C", t: "C"}, {x: "1C", y: "2H", j: "3D", t: "D"}, {x: "1C", y: "2S", j: "3D", t: "D"}, {x: "1D", y: "2H", j: "3C", t: "C"}, {x: "1D", y: "2S", j: "3C", t: "C"}, {x: "1H", y: "2S", j: "3D", t: "D"}, {x: "1H", y: "2S", j: "3C", t: "C"}]
+  seq: "{x} ({y}) P X"
+  call: "{j}"
+  cond: "{t} >= 5 or ({t} >= 4 and {t} == max(S, H, D, C))"
+  forcing: NF
+  meaning: "Réponse au contre : mineure 4e ou plus"
+  meaning_en: "Answer to the double: 4+ card minor"
+  status: infere
+- id: "ouv.{x}.{y}.P.X.def{t}"
+  for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}, {x: "1C", y: "2H", j: "3C", t: "C"}, {x: "1C", y: "2S", j: "3C", t: "C"}, {x: "1D", y: "2H", j: "3D", t: "D"}, {x: "1D", y: "2S", j: "3D", t: "D"}, {x: "1H", y: "2S", j: "3H", t: "H"}]
+  seq: "{x} ({y}) P X"
+  call: "{j}"
+  cond: "true"
+  forcing: NF
+  meaning: "Réponse au contre : par défaut, la couleur d'ouverture"
+  meaning_en: "Answer to the double: by default, the opening suit"
+  status: infere
 - id: "ouv.{x}.{y}.P.pass"
   for: [{x: 1C, y: 1D}, {x: 1C, y: 1H}, {x: 1C, y: 1S}, {x: 1D, y: 1H}, {x: 1D, y: 1S}, {x: 1H, y: 1S}, {x: 1D, y: 2C}, {x: 1H, y: 2C}, {x: 1H, y: 2D},
         {x: 1S, y: 2C}, {x: 1S, y: 2D}, {x: 1S, y: 2H}, {x: 1C, y: 2H}, {x: 1C, y: 2S}, {x: 1D, y: 2H}, {x: 1D, y: 2S}, {x: 1H, y: 2S}]
@@ -8654,6 +8765,72 @@
   forcing: NF
   meaning: "Passe"
   meaning_en: "Pass"
+  status: infere
+# --- l'ouvreur fort quand le partenaire a passé et que l'adversaire réveille
+# en: the strong opener when partner has passed and the opponents balance
+- id: "ouv.{x}.P.{y}.X"
+  for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1D", y: "2C", ys: "C"}, {x: "1H", y: "1S", ys: "S"}, {x: "1H", y: "2C", ys: "C"}, {x: "1H", y: "2D", ys: "D"}, {x: "1S", y: "2C", ys: "C"}, {x: "1S", y: "2D", ys: "D"}, {x: "1S", y: "2H", ys: "H"}]
+  seq: "{x} P ({y})"
+  call: "X"
+  cond: "hcp >= 17 and {ys} <= 3"
+  forcing: TO
+  meaning: "Contre d'appel de l'ouvreur fort : 17+ H"
+  meaning_en: "Takeout double by a strong opener: 17+ HCP"
+  status: infere
+  alert: true
+- id: "ouv.{x}.P.{y}.X.pen"
+  for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1D", y: "2C", ys: "C"}, {x: "1H", y: "1S", ys: "S"}, {x: "1H", y: "2C", ys: "C"}, {x: "1H", y: "2D", ys: "D"}, {x: "1S", y: "2C", ys: "C"}, {x: "1S", y: "2D", ys: "D"}, {x: "1S", y: "2H", ys: "H"}]
+  seq: "{x} P ({y}) X"
+  call: "P"
+  cond: "{ys} >= 5 and top('{ys}') >= 1 and hcp >= 5"
+  forcing: NF
+  meaning: "Transforme le contre en punitif"
+  meaning_en: "Converts the double to penalties"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.{j}"
+  for: [{x: "1C", y: "1D", j: "1S", t: "S"}, {x: "1C", y: "1D", j: "1H", t: "H"}, {x: "1C", y: "1H", j: "1S", t: "S"}, {x: "1C", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "1H", j: "1S", t: "S"}, {x: "1D", y: "1S", j: "2H", t: "H"}, {x: "1D", y: "2C", j: "2S", t: "S"}, {x: "1D", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2S", t: "S"}, {x: "1H", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2C", j: "2H", t: "H"}, {x: "1S", y: "2D", j: "2H", t: "H"}]
+  seq: "{x} P ({y}) X"
+  call: "{j}"
+  cond: "{t} >= 4 and {t} >= max(S, H)"
+  forcing: NF
+  meaning: "Réponse au contre : majeure 4e"
+  meaning_en: "Answer to the double: 4-card major"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.1NT"
+  for: [{x: "1C", y: "1D", ys: "D"}, {x: "1C", y: "1H", ys: "H"}, {x: "1C", y: "1S", ys: "S"}, {x: "1D", y: "1H", ys: "H"}, {x: "1D", y: "1S", ys: "S"}, {x: "1H", y: "1S", ys: "S"}]
+  seq: "{x} P ({y}) X"
+  call: "1NT"
+  cond: "stop('{ys}') and hcp >= 5"
+  forcing: NF
+  meaning: "Réponse au contre : l'arrêt, 5+ H"
+  meaning_en: "Answer to the double: stopper, 5+ HCP"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.fit{t}"
+  for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}]
+  seq: "{x} P ({y}) X"
+  call: "{j}"
+  cond: "{t} >= 3"
+  forcing: NF
+  meaning: "Réponse au contre : retour à la couleur d'ouverture"
+  meaning_en: "Answer to the double: back to the opening suit"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.m{j}"
+  for: [{x: "1C", y: "1H", j: "2D", t: "D"}, {x: "1C", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "1H", j: "2C", t: "C"}, {x: "1D", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "1S", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2C", t: "C"}, {x: "1H", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2C", j: "2D", t: "D"}, {x: "1S", y: "2D", j: "3C", t: "C"}, {x: "1S", y: "2H", j: "3D", t: "D"}, {x: "1S", y: "2H", j: "3C", t: "C"}]
+  seq: "{x} P ({y}) X"
+  call: "{j}"
+  cond: "{t} >= 5 or ({t} >= 4 and {t} == max(S, H, D, C))"
+  forcing: NF
+  meaning: "Réponse au contre : mineure 4e ou plus"
+  meaning_en: "Answer to the double: 4+ card minor"
+  status: infere
+- id: "ouv.{x}.P.{y}.X.def{t}"
+  for: [{x: "1C", y: "1D", j: "2C", t: "C"}, {x: "1C", y: "1H", j: "2C", t: "C"}, {x: "1C", y: "1S", j: "2C", t: "C"}, {x: "1D", y: "1H", j: "2D", t: "D"}, {x: "1D", y: "1S", j: "2D", t: "D"}, {x: "1D", y: "2C", j: "2D", t: "D"}, {x: "1H", y: "1S", j: "2H", t: "H"}, {x: "1H", y: "2C", j: "2H", t: "H"}, {x: "1H", y: "2D", j: "2H", t: "H"}, {x: "1S", y: "2C", j: "2S", t: "S"}, {x: "1S", y: "2D", j: "2S", t: "S"}, {x: "1S", y: "2H", j: "2S", t: "S"}]
+  seq: "{x} P ({y}) X"
+  call: "{j}"
+  cond: "true"
+  forcing: NF
+  meaning: "Réponse au contre : par défaut, la couleur d'ouverture"
+  meaning_en: "Answer to the double: by default, the opening suit"
   status: infere
 # --- l'ouvreur, après la réponse de son partenaire (l'intervenant de nouveau muet)
 # en: opener, after partner's response (overcaller silent again)
@@ -10498,6 +10675,26 @@
 
 # --- barrages et soutiens terminaux
 # en: preempts and terminal raises
+- id: "o.1{m}.3{M}.bw"
+  for: [{m: C, M: H, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {m: C, M: S, km: "true"}, {m: D, M: H, km: "(keycards('H') >= 2 or (keycards('H') >= 1 and queen('H')))"}, {m: D, M: S, km: "true"}]
+  seq: "1{m} 3{M}"
+  call: 4NT
+  cond: "{M} >= 1 and hcp >= 18 and ({km})"
+  forcing: ASK
+  meaning: "Ouverture très forte face au barrage : Blackwood"
+  meaning_en: "Very strong opening opposite the preempt: Blackwood"
+  status: infere
+  alert: true
+  trump: "{M}"
+- id: "o.1{m}.3{M}.4{M}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} 3{M}"
+  call: "4{M}"
+  cond: "{M} >= 1 and hcp >= 14"
+  forcing: SO
+  meaning: "Manche face au barrage (7 cartes, 2 gros honneurs)"
+  meaning_en: "Game opposite the preempt (7 cards, 2 high honors)"
+  status: infere
 - id: "pre.{s}.pass"
   for: [{s: "1C 4C"}, {s: "1D 4D"}, {s: "1C|1D 3H|3S"}]
   seq: "{s}"
@@ -10858,6 +11055,15 @@
   forcing: INV
   meaning: "Préférence à saut : 9-11 HL, invitation"
   meaning_en: "Jump preference: 9-11 HL, invitational"
+  status: infere
+- id: "eco.{o}.{r}.{x}.3NT"
+  for: [{o: "1D", r: "1H", x: "2C", f: "S", iv: "1S"}, {o: "1D", r: "1S", x: "2C", f: "H", iv: "X"}, {o: "1H", r: "1S", x: "2C", f: "D", iv: "X"}, {o: "1H", r: "1S", x: "2D", f: "C", iv: "2C"}]
+  seq: ["{o} {r} {x}", "{o} {r} ({iv}) {x}"]
+  call: "3NT"
+  cond: "hl >= 12 and stop('{f}')"
+  forcing: SO
+  meaning: "Manche à SA : 12+ HL et l'arrêt dans la 4e couleur"
+  meaning_en: "Game in notrump: 12+ HL and a stopper in the fourth suit"
   status: infere
 - id: "eco.{o}.{r}.{x}.2{rs}"
   for: [{o: 1D, r: 1H, x: 2C, rs: H, xs: C, iv: 1S}, {o: 1D, r: 1S, x: 2C, rs: S, xs: C, iv: X}, {o: 1H, r: 1S, x: 2C, rs: S, xs: C, iv: X}, {o: 1H, r: 1S, x: 2D, rs: S, xs: D, iv: 2C}]
@@ -14628,6 +14834,15 @@
   status: infere
 # L'As ou le Roi annexe (3♣/♦, 3♥ sur 2♠) est forcing : sans manche, on revient à la majeure de l'ouvreur, qui passe.
 # en: The feature bid (3♣/♦, 3♥ over 2♠) is forcing: without a game, back to opener's major, which he passes.
+- id: "2{M}.2NT.x.3NT.court"
+  for: [{M: "H", a: "3C|3D"}, {M: "S", a: "3C|3D|3H"}]
+  seq: "2{M} 2NT {a}"
+  call: "3NT"
+  cond: "{M} == 0"
+  forcing: SO
+  meaning: "Chicane dans la majeure : 3SA plutôt que le retour à la majeure"
+  meaning_en: "Void in the major: 3NT rather than back to the major"
+  status: infere
 - id: "2{M}.2NT.x.3{M}"
   for: [{M: H, a: "3C|3D"}, {M: S, a: "3C|3D|3H"}]
   seq: "2{M} 2NT {a}"

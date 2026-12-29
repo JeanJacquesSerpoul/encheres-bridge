@@ -888,13 +888,13 @@ Pass {Contrat final atteint (defaut). Ici 14H (16 HL), 6-2-2-3. | Final contract
 [Deal "S:AQ874.QJ85.974.9 .976.KQ85.AJT762 T65.KT4.JT62.KQ5 KJ932.A32.A3.843"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "4S"]
+[Contract "4SX"]
 [Result ""]
 [Auction "S"]
 Pass Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 12H (13 HL), 5-3-2-3. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 12 HCP (13 HL), 5-3-2-3.}
 Pass 2C {4+ cartes, 11+ HL. Ici 10H (12 HL), 0-3-4-6. | 4+ cards, 11+ HL. Here 10 HCP (12 HL), 0-3-4-6.} Pass 2D {Ambigu : espoir de manche. Ici 12H (13 HL), 5-3-2-3. | Ambiguous: game interest. Here 12 HCP (13 HL), 5-3-2-3.}
 Pass 4S {Maximum : manche. Ici 10H (12 HL), 0-3-4-6. | Maximum: game. Here 10 HCP (12 HL), 0-3-4-6.} Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 5-3-2-3. | Final contract reached (default). Here 12 HCP (13 HL), 5-3-2-3.}
-Pass
+X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 9H (10 HL), 5-4-3-1. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 9 HCP (10 HL), 5-4-3-1.} Pass Pass Pass
 
 [Event "Entrainement Reponses sur une ouverture majeure - Donne 52"]
 [Board "52"]

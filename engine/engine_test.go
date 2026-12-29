@@ -322,3 +322,24 @@ func TestStrong2DSemiBalancedRebid2NT(t *testing.T) {
 		t.Fatalf("enchères :\n %s\nattendu :\n %s", got, want)
 	}
 }
+
+// TestPenaltyDouble: five trumps headed by a top honour and 10 H double the
+// contract the opponents stop in, never the Stayman they are still talking
+// through.
+func TestPenaltyDouble(t *testing.T) {
+	for _, c := range []struct{ pbn, want string }{
+		{`[Dealer "S"]
+[Vulnerable "None"]
+[Deal "N:KQT983.82.T42.74 A5.65.AQJ86.T652 J4.AKJT3.K753.98 762.Q974.9.AKQJ3"]`,
+			"S:1C W:Passe N:1P E:Passe S:2K W:Passe N:Passe E:X S:Passe W:Passe N:Passe"},
+		{`[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:98.AQT54.AT2.A86 A653.J87.J9843.2 KJT7.63.Q76.JT97 Q42.K92.K5.KQ543"]`,
+			"N:1SA E:Passe S:2T W:Passe"},
+	} {
+		got := formatAuction(NewEngine(mustParsePBN(t, c.pbn)).Run())
+		if !strings.HasPrefix(got, c.want) {
+			t.Errorf("enchères :\n %s\nattendu :\n %s …", got, c.want)
+		}
+	}
+}

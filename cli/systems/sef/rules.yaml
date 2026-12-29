@@ -14882,3 +14882,15 @@
   meaning: "Contrat final atteint (défaut)"
   meaning_en: "Final contract reached (default)"
   status: infere
+
+# --- contre punitif : en dernière position, quand les adversaires s'arrêtent dans notre longue et que rien d'autre n'est prévu
+# en: penalty double: in the pass-out seat, when the opponents stop in our long suit and nothing else is agreed
+- id: "pen.{s}"
+  for: [{s: C}, {s: D}, {s: H}, {s: S}]
+  seq: "** (2{s}|3{s}|4{s}) P"
+  call: X
+  cond: "{s} >= 5 and top('{s}') >= 1 and (hcp >= 10 or (lvl >= 3 and hcp >= 8))"
+  forcing: PEN
+  meaning: "Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3)"
+  meaning_en: "Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level)"
+  status: infere

@@ -318,12 +318,13 @@ Pass {Main passee : 11H, pas d'ouverture. | Passed hand: 11 HCP, no opening.} Pa
 [Deal "N:K84.A3.J9752.Q64 .JT652.T864.AJ72 AJ962.KQ74.Q3.85 QT753.98.AK.KT93"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4S"]
+[Contract "4SX"]
 [Result ""]
 [Auction "N"]
 Pass {Main passee : 10H, pas d'ouverture. | Passed hand: 10 HCP, no opening.} Pass 1S {Ouverture en 3e position : 5 cartes a Pique, 12H. | Third-seat opening: 5 spades, 12 HCP.} Pass
 2C {Drury : soutien 3e, 11 DH, main passee proche de l'ouverture. | Drury: 3-card support, 11 DH, passed hand close to an opening.} Pass 2H {4 cartes a Coeur et une vraie ouverture (12H). | 4 hearts and a sound opening (12 HCP).} Pass
-4S {Vraie ouverture en face : manche. | Sound opening opposite: game.} Pass Pass Pass
+4S {Vraie ouverture en face : manche. | Sound opening opposite: game.} Pass Pass X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 12H (11 HL), 5-2-2-4. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 12 HCP (11 HL), 5-2-2-4.}
+Pass Pass Pass
 
 [Event "Entrainement Drury - Donne 19"]
 [Board "19"]

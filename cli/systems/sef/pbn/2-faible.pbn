@@ -1841,11 +1841,12 @@ Pass
 [Deal "S:3.K98752.974.A83 AJT.J.AKJ62.J752 K9742.AQT4.53.QT Q865.63.QT8.K964"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "2S"]
+[Contract "2SX"]
 [Result ""]
 [Auction "S"]
 2H {2 faible : 6 cartes, 6-10 H (vulnérable : 7-10 H et 2 gros honneurs ; vulnérabilité favorable : 5-10 H). Ici 7H (7 HL), 1-6-3-3. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 7 HCP (7 HL), 1-6-3-3.} X {Contre d'appel : 12+ H, singleton ou chicane dans leur couleur. Ici 15H (15 HL), 3-1-5-4. | Takeout double: 12+ HCP, singleton or void in their suit. Here 15 HCP (15 HL), 3-1-5-4.} Pass 2S {Réponse au contre : 0-8 H, sa couleur la plus longue, la majeure d'abord. Ici 7H (7 HL), 4-2-3-4. | Answer to the double: 0-8 HCP, longest suit, the major first. Here 7 HCP (7 HL), 4-2-3-4.}
-Pass Pass Pass
+Pass Pass X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 11H (11 HL), 5-4-2-2. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 11 HCP (11 HL), 5-4-2-2.} Pass
+Pass Pass
 
 [Event "Entrainement 2 faible - Donne 108"]
 [Board "108"]

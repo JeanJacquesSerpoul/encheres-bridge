@@ -84,11 +84,12 @@ Pass {Contrat final atteint (defaut). Ici 20H (20 HL), 3-2-5-3. | Final contract
 [Deal "S:Q97.KQJ.AQ82.J93 .987643.K94.AT87 KJ652.T52.63.Q52 AT843.A.JT75.K64"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2S"]
+[Contract "2SX"]
 [Result ""]
 [Auction "S"]
 1NT {15-17 HL regulier ; 5332 avec majeure 5e : 15-16 H. Ici 15H (15 HL), 3-3-4-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 15 HCP (15 HL), 3-3-4-3.} Pass 2H {Texas ♠ : 5+ piques. Ici 6H (7 HL), 5-3-2-3. | Texas ♠: 5+ spades. Here 6 HCP (7 HL), 5-3-2-3.} Pass
-2S {Rectifie le Texas. Ici 15H (15 HL), 3-3-4-3. | Corrects the Texas transfer. Here 15 HCP (15 HL), 3-3-4-3.} Pass Pass {Faible : pour jouer. Ici 6H (7 HL), 5-3-2-3. | Weak: to play. Here 6 HCP (7 HL), 5-3-2-3.} Pass
+2S {Rectifie le Texas. Ici 15H (15 HL), 3-3-4-3. | Corrects the Texas transfer. Here 15 HCP (15 HL), 3-3-4-3.} Pass Pass {Faible : pour jouer. Ici 6H (7 HL), 5-3-2-3. | Weak: to play. Here 6 HCP (7 HL), 5-3-2-3.} X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 12H (11 HL), 5-1-4-3. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 12 HCP (11 HL), 5-1-4-3.}
+Pass Pass Pass
 
 [Event "Entrainement Texas majeurs - Donne 6"]
 [Board "6"]
@@ -995,13 +996,14 @@ Pass {Minimum / pas de fit / conclusion. Ici 14H (15 HL), 2-3-5-3. | Minimum / n
 [Deal "W:Q7.JT853.T98.KQJ KJ53.Q9742.KQ5.5 AT2.AK6.J73.AT84 9864..A642.97632"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "4H"]
+[Contract "4HX"]
 [Result ""]
 [Auction "W"]
 Pass Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (16 HL), 3-3-3-4. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (16 HL), 3-3-3-4.} Pass
 2D {Texas ♥ : 5+ cœurs. Ici 9H (9 HL), 2-5-3-3. | Texas ♥: 5+ hearts. Here 9 HCP (9 HL), 2-5-3-3.} Pass 2H {Rectifie le Texas. Ici 16H (16 HL), 3-3-3-4. | Corrects the Texas transfer. Here 16 HCP (16 HL), 3-3-3-4.} Pass
 3NT {5 cartes, manche : l'ouvreur choisit. Ici 9H (9 HL), 2-5-3-3. | 5 cards, game: opener chooses. Here 9 HCP (9 HL), 2-5-3-3.} Pass 4H {Fit 5-3 : corrige en 4M. Ici 16H (16 HL), 3-3-3-4. | 5-3 fit: corrects to 4M. Here 16 HCP (16 HL), 3-3-3-4.} Pass
-Pass {Contrat final atteint (défaut). Ici 9H (9 HL), 2-5-3-3. | Final contract reached (default). Here 9 HCP (9 HL), 2-5-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 9H (9 HL), 2-5-3-3. | Final contract reached (default). Here 9 HCP (9 HL), 2-5-3-3.} X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 11H (11 HL), 4-5-3-1. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 11 HCP (11 HL), 4-5-3-1.} Pass Pass
+Pass
 
 [Event "Entrainement Texas majeurs - Donne 57"]
 [Board "57"]

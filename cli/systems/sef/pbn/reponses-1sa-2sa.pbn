@@ -1152,12 +1152,12 @@ Pass Pass {Fin (suites de chelem non codées : voir Partie B). Ici 15H (15 HL), 
 [Deal "E:J5.QJ872.K3.KJ65 KQ8.K3.AQT85.QT3 AT764..J92.A8742 932.AT9654.764.9"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "2HX"]
 [Result ""]
 [Auction "E"]
 Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 16H (17 HL), 3-2-5-3. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 16 HCP (17 HL), 3-2-5-3.} Pass 2D {Texas ♥ : 5+ cœurs. Ici 4H (4 HL), 3-6-3-1. | Texas ♥: 5+ hearts. Here 4 HCP (4 HL), 3-6-3-1.}
 Pass 2H {Rectifie le Texas. Ici 16H (17 HL), 3-2-5-3. | Corrects the Texas transfer. Here 16 HCP (17 HL), 3-2-5-3.} Pass Pass {Faible : pour jouer. Ici 4H (4 HL), 3-6-3-1. | Weak: to play. Here 4 HCP (4 HL), 3-6-3-1.}
-Pass
+X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 11H (12 HL), 2-5-2-4. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 11 HCP (12 HL), 2-5-2-4.} Pass Pass Pass
 
 [Event "Entrainement Reponses a 1SA et 2SA - Donne 67"]
 [Board "67"]

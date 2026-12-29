@@ -933,11 +933,12 @@ Pass
 [Deal "S:QT75.A.KJ8764.97 A93.KJT93.AQ3.53 K86.Q87652..AJT2 J42.4.T952.KQ864"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "2H"]
+[Contract "2HX"]
 [Result ""]
 [Auction "S"]
 Pass 1NT {15-17 HL régulier ; 5332 avec majeure 5e : 15-16 H. Ici 14H (15 HL), 3-5-3-2. | 15-17 HL balanced; 5332 with 5-card major: 15-16 HCP. Here 14 HCP (15 HL), 3-5-3-2.} 2H {Unicolore 6e. Ici 10H (10 HL), 3-6-0-4. | Single-suited 6+ cards. Here 10 HCP (10 HL), 3-6-0-4.} Pass {Passe. Ici 6H (7 HL), 3-1-4-5. | Pass. Here 6 HCP (7 HL), 3-1-4-5.}
-Pass Pass
+Pass X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 14H (15 HL), 3-5-3-2. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 14 HCP (15 HL), 3-5-3-2.} Pass Pass
+Pass
 
 [Event "Entrainement Rubensohl - Donne 56"]
 [Board "56"]

@@ -882,12 +882,13 @@ Pass {Contrat final atteint (defaut). Ici 17H (18 HL), 5-3-3-2. | Final contract
 [Deal "S:5.KQ876.AKQ985.8 AK963.J.J742.976 QT8742.T.3.AKT42 J.A95432.T6.QJ53"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4S"]
+[Contract "4SX"]
 [Result ""]
 [Auction "S"]
 1H {5+ cœurs, 12+ H. Ici 14H (17 HL), 1-5-6-1. | 5+ hearts, 12+ HCP. Here 14 HCP (17 HL), 1-5-6-1.} Pass 1S {4+ piques, 5+ H. Ici 9H (10 HL), 6-1-1-5. | 4+ spades, 5+ HCP. Here 9 HCP (10 HL), 6-1-1-5.} Pass
 3D {Bicolore a saut : 17+ HL, forcing de manche. Ici 14H (17 HL), 1-5-6-1. | Jump shift: 17+ HL, game forcing. Here 14 HCP (17 HL), 1-5-6-1.} Pass 4S {Majeure 6e : manche. Ici 9H (10 HL), 6-1-1-5. | Six-card major: game. Here 9 HCP (10 HL), 6-1-1-5.} Pass
-Pass {Contrat final atteint (defaut). Ici 14H (17 HL), 1-5-6-1. | Final contract reached (default). Here 14 HCP (17 HL), 1-5-6-1.} Pass
+Pass {Contrat final atteint (defaut). Ici 14H (17 HL), 1-5-6-1. | Final contract reached (default). Here 14 HCP (17 HL), 1-5-6-1.} X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 9H (9 HL), 5-1-4-3. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 9 HCP (9 HL), 5-1-4-3.} Pass Pass
+Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 51"]
 [Board "51"]
@@ -3732,11 +3733,12 @@ Pass {Contrat final atteint (defaut). Ici 14H (14 HL), 4-3-2-4. | Final contract
 [Deal "S:AQ.AJT74.K7.T985 J986.9862.A32.K6 T7542.K.JT654.Q2 K3.Q53.Q98.AJ743"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2C"]
+[Contract "2CX"]
 [Result ""]
 [Auction "S"]
 1H {5+ cœurs, 12+ H. Ici 14H (14 HL), 2-5-2-4. | 5+ hearts, 12+ HCP. Here 14 HCP (14 HL), 2-5-2-4.} Pass 1S {4+ piques, 5+ H. Ici 6H (5 HL), 5-1-5-2. | 4+ spades, 5+ HCP. Here 6 HCP (5 HL), 5-1-5-2.} Pass
-2C {Bicolore, 4+ cartes. Ici 14H (14 HL), 2-5-2-4. | Two-suiter, 4+ cards. Here 14 HCP (14 HL), 2-5-2-4.} Pass Pass {Minimum : passe. Ici 6H (5 HL), 5-1-5-2. | Minimum: pass. Here 6 HCP (5 HL), 5-1-5-2.} Pass
+2C {Bicolore, 4+ cartes. Ici 14H (14 HL), 2-5-2-4. | Two-suiter, 4+ cards. Here 14 HCP (14 HL), 2-5-2-4.} Pass Pass {Minimum : passe. Ici 6H (5 HL), 5-1-5-2. | Minimum: pass. Here 6 HCP (5 HL), 5-1-5-2.} X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 12H (13 HL), 2-3-3-5. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 12 HCP (13 HL), 2-3-3-5.}
+Pass Pass Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 212"]
 [Board "212"]
@@ -5795,12 +5797,13 @@ Pass {Contrat final atteint (defaut). Ici 14H (14 HL), 4-5-2-2. | Final contract
 [Deal "S:A65.AT962.A765.9 K42.KQ543.KT4.74 J83.J8.98.KJT652 QT97.7.QJ32.AQ83"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "2HX"]
 [Result ""]
 [Auction "S"]
 1H {5+ cœurs, 12+ H. Ici 12H (12 HL), 3-5-4-1. | 5+ hearts, 12+ HCP. Here 12 HCP (12 HL), 3-5-4-1.} Pass 1NT {5-10 HL, non fitte. Ici 6H (8 HL), 3-2-2-6. | 5-10 HL, no fit. Here 6 HCP (8 HL), 3-2-2-6.} Pass
 2D {4+ cartes. Ici 12H (12 HL), 3-5-4-1. | 4+ cards. Here 12 HCP (12 HL), 3-5-4-1.} Pass 2H {Preference pour la majeure d'ouverture. Ici 6H (8 HL), 3-2-2-6. | Preference for the opening major. Here 6 HCP (8 HL), 3-2-2-6.} Pass
-Pass {Minimum : passe. Ici 12H (12 HL), 3-5-4-1. | Minimum: pass. Here 12 HCP (12 HL), 3-5-4-1.} Pass
+Pass {Minimum : passe. Ici 12H (12 HL), 3-5-4-1. | Minimum: pass. Here 12 HCP (12 HL), 3-5-4-1.} X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 11H (12 HL), 3-5-3-2. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 11 HCP (12 HL), 3-5-3-2.} Pass Pass
+Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 329"]
 [Board "329"]
@@ -7829,11 +7832,12 @@ Pass {Contrat final atteint (defaut). Ici 14H (14 HL), 4-4-1-4. | Final contract
 [Deal "S:Q9.AK7543.AT73.Q KT63.J.Q654.AJT9 752.9.K8.K876532 AJ84.QT862.J92.4"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "3H"]
+[Contract "3HX"]
 [Result ""]
 [Auction "S"]
 1H {5+ cœurs, 12+ H. Ici 15H (16 HL), 2-6-4-1. | 5+ hearts, 12+ HCP. Here 15 HCP (16 HL), 2-6-4-1.} Pass 1NT {5-10 HL, non fitte. Ici 6H (6 HL), 3-1-2-7. | 5-10 HL, no fit. Here 6 HCP (6 HL), 3-1-2-7.} Pass
-3H {6+ cartes, 15-17 HL. Ici 15H (16 HL), 2-6-4-1. | 6+ cards, 15-17 HL. Here 15 HCP (16 HL), 2-6-4-1.} Pass Pass {Minimum. Ici 6H (6 HL), 3-1-2-7. | Minimum. Here 6 HCP (6 HL), 3-1-2-7.} Pass
+3H {6+ cartes, 15-17 HL. Ici 15H (16 HL), 2-6-4-1. | 6+ cards, 15-17 HL. Here 15 HCP (16 HL), 2-6-4-1.} Pass Pass {Minimum. Ici 6H (6 HL), 3-1-2-7. | Minimum. Here 6 HCP (6 HL), 3-1-2-7.} X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 8H (8 HL), 4-5-3-1. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 8 HCP (8 HL), 4-5-3-1.}
+Pass Pass Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 444"]
 [Board "444"]
@@ -9498,12 +9502,12 @@ Pass {Contrat final atteint (défaut). Ici 15H (16 HL), 4-2-2-5. | Final contrac
 [Deal "N:AJ985.8732.J52.A KQT763.K4.AQ64.2 2.Q96.T9.KQ98764 4.AJT5.K873.JT53"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "3S"]
+[Contract "3SX"]
 [Result ""]
 [Auction "N"]
 Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 14H (16 HL), 6-2-4-1. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 14 HCP (16 HL), 6-2-4-1.} Pass 1NT {5-10 HL, non fitté. Ici 9H (9 HL), 1-4-4-4. | 5-10 HL, no fit. Here 9 HCP (9 HL), 1-4-4-4.}
 Pass 3S {6+ cartes, 15-17 HL. Ici 14H (16 HL), 6-2-4-1. | 6+ cards, 15-17 HL. Here 14 HCP (16 HL), 6-2-4-1.} Pass Pass {Minimum. Ici 9H (9 HL), 1-4-4-4. | Minimum. Here 9 HCP (9 HL), 1-4-4-4.}
-Pass
+X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 10H (10 HL), 5-4-3-1. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 10 HCP (10 HL), 5-4-3-1.} Pass Pass Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 538"]
 [Board "538"]

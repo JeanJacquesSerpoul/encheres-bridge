@@ -33,7 +33,7 @@ du moteur. Le banc les garde une fois pour toutes :
 contient 12 000 donnes (graines 20260906, 42, 7 et 20261001), leurs tables et leur par.
 [`TestParBenchmark`](../../engine/par_bench_test.go) rejoue les enchères avec
 le moteur courant, note chaque contrat et fait le total des écarts au par en
-IMP. Le tout prend une vingtaine de secondes, sans solveur.
+IMP. Le tout prend quelques secondes, sans solveur.
 
 **La règle** : le moteur est déterministe, le total est exact, et le test
 échoue dès qu'il dépasse la référence

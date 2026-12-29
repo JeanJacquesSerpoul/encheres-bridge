@@ -37,94 +37,9 @@ import (
 	"testing"
 )
 
-// cPattern is one sequence pattern of a rule, split once: the matcher below is
-// seqMatches (match.go) without the allocations, so that the whole rule list
-// can be walked at every decision of tens of thousands of deals.
-type cPattern struct {
-	anyStart bool       // ** (or BW:x)
-	bw       string     // BW:x : the agreed trump required
-	leadP    bool       // the pattern names the initial passes
-	alts     [][]string // per token: the alternatives, nil for *
-	paren    []bool     // per token: an opponent's call
-}
-
-func compilePatterns(r *Rule) []cPattern {
-	var out []cPattern
-	for _, pat := range r.Seq {
-		p := strings.Fields(pat)
-		var c cPattern
-		if len(p) > 0 && p[0] == "P" {
-			c.leadP = true
-		}
-		if len(p) > 0 && strings.HasPrefix(p[0], "BW:") {
-			c.bw = p[0][3:]
-			c.anyStart = true
-			p = p[1:]
-		} else if len(p) > 0 && p[0] == "**" {
-			c.anyStart = true
-			p = p[1:]
-		}
-		for _, tok := range p {
-			if tok == "*" {
-				c.alts = append(c.alts, nil)
-				c.paren = append(c.paren, false)
-				continue
-			}
-			c.alts = append(c.alts, strings.Split(strings.Trim(tok, "()"), "|"))
-			c.paren = append(c.paren, strings.HasPrefix(tok, "("))
-		}
-		out = append(out, c)
-	}
-	return out
-}
-
-func (c *cPattern) match(seq, stripped []string, trump string) bool {
-	if c.bw != "" && (trump == "" || trump != c.bw) {
-		return false
-	}
-	s := stripped
-	if c.leadP {
-		s = seq
-	}
-	if c.anyStart {
-		if len(s) < len(c.alts) {
-			return false
-		}
-		s = s[len(s)-len(c.alts):]
-	}
-	if len(s) != len(c.alts) {
-		return false
-	}
-	for i, alts := range c.alts {
-		if alts == nil {
-			continue
-		}
-		st := s[i]
-		paren := strings.HasPrefix(st, "(")
-		if paren != c.paren[i] {
-			return false
-		}
-		if paren {
-			st = st[1 : len(st)-1]
-		}
-		found := false
-		for _, a := range alts {
-			if a == st {
-				found = true
-				break
-			}
-		}
-		if !found {
-			return false
-		}
-	}
-	return true
-}
-
 // coherenceStats gathers the counts over the corpus.
 type coherenceStats struct {
 	rules    []*Rule
-	pats     [][]cPattern
 	seqSeen  []int
 	condTrue []int
 	chosen   []int
@@ -153,12 +68,8 @@ type gapStat struct {
 func newCoherenceStats(rs *RuleSet) *coherenceStats {
 	st := &coherenceStats{rules: rs.Rules, gaps: map[string]*gapStat{}, passOnF: map[string]int{}, illegal: map[string]int{}}
 	n := len(rs.Rules)
-	st.pats = make([][]cPattern, n)
 	st.seqSeen, st.condTrue, st.chosen = make([]int, n), make([]int, n), make([]int, n)
 	st.masked = make([]map[int]int, n)
-	for i, r := range rs.Rules {
-		st.pats[i] = compilePatterns(r)
-	}
 	return st
 }
 
@@ -176,10 +87,7 @@ func (st *coherenceStats) bid(t *testing.T, rs *RuleSet, d *Deal) []SeatCall {
 	for i := range maxCalls {
 		seat := (d.Dealer + i) % 4
 		seq := pairSequence(history, seat)
-		stripped := seq
-		for len(stripped) > 0 && stripped[0] == "P" {
-			stripped = stripped[1:]
-		}
+		seen := newReading(seq)
 		tr := trump[sideOf(seat)]
 		setContext(feats[seat], history, seat)
 		chosen := -1
@@ -187,14 +95,7 @@ func (st *coherenceStats) bid(t *testing.T, rs *RuleSet, d *Deal) []SeatCall {
 			if r.Option != "" {
 				continue
 			}
-			ok := false
-			for k := range st.pats[idx] {
-				if st.pats[idx][k].match(seq, stripped, tr) {
-					ok = true
-					break
-				}
-			}
-			if !ok {
+			if !r.seqMatches(seen, tr) {
 				continue
 			}
 			st.seqSeen[idx]++

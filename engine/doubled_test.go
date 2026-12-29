@@ -73,15 +73,16 @@ func uncontested(calls []SeatCall, seat int) bool {
 // TestWildcardsRefuseTheIgnoredDouble: a rule written for the double goes by
 // the file's order, and a generic one does not count it as a call.
 func TestWildcardsRefuseTheIgnoredDouble(t *testing.T) {
-	seen := []string{"1NT", "2C", ignoredDouble, "2H"}
-	for pattern, want := range map[string]bool{
+	seen := parseTokens([]string{"1NT", "2C", ignoredDouble, "2H"})
+	for text, want := range map[string]bool{
 		"1NT 2C (X) 2H": true,
 		"** (X) 2H":     true,
 		"* * * 2H":      false,
 		"** 2H":         false,
 	} {
-		if got := matchPattern(strings.Fields(pattern), seen); got != want {
-			t.Errorf("%s : %v, attendu %v", pattern, got, want)
+		p := parsePattern(text)
+		if got := p.matches(seen); got != want {
+			t.Errorf("%s : %v, attendu %v", text, got, want)
 		}
 	}
 }

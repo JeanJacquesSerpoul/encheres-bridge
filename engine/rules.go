@@ -33,7 +33,8 @@ type Rule struct {
 	Option    string
 	Trump     string // S, H, D, C or ""
 
-	cond *node
+	cond     *node
+	patterns []pattern // Seq, read once
 }
 
 // RuleSet is the ordered rule list: the first rule that applies wins.
@@ -347,6 +348,9 @@ func LoadRules(data []byte) (*RuleSet, error) {
 			ID: rid, Src: pyStr(r.vals["_src"]), Seq: pats, CallText: call, Call: parseRuleCall(call),
 			CondText: condText, Forcing: forcing, Status: status, Trump: trump, cond: cond,
 			Meaning: pyStr(r.vals["meaning"]), MeaningEN: pyStr(r.vals["meaning_en"]),
+		}
+		for _, p := range pats {
+			rule.patterns = append(rule.patterns, parsePattern(p))
 		}
 		if a, ok := r.get("alert"); ok {
 			rule.Alert = pyTruthy(a)

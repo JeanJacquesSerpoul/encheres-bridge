@@ -10309,6 +10309,62 @@
   meaning: "Minimum"
   meaning_en: "Minimum"
   status: infere
+# --- bicolore cher de l'ouvreur après une intervention en sandwich : forcing un tour, le répondant ne passe jamais
+# en: opener's reverse after a sandwich overcall: forcing one round, responder never passes
+- id: "rev.iv.{m}{M}.4H"
+  for: [{s: "1C 1S (2D) 2H", M: S, m: C, o: D}, {s: "1D 1S (2C) 2H", M: S, m: D, o: C}]
+  seq: "{s}"
+  call: "4H"
+  cond: "H >= 4 and hl >= 8"
+  forcing: SO
+  meaning: "Fit ♥, manche"
+  meaning_en: "♥ fit, game"
+  status: infere
+- id: "rev.iv.{m}{M}.4{M}"
+  for: [{s: "1C 1H (1S) 2D", M: H, m: C, o: S}, {s: "1C 1S (2D) 2H", M: S, m: C, o: D}, {s: "1D 1S (2C) 2H", M: S, m: D, o: C}]
+  seq: "{s}"
+  call: "4{M}"
+  cond: "{M} >= 6 and hl >= 8"
+  forcing: SO
+  meaning: "Majeure 6e : manche"
+  meaning_en: "Six-card major: game"
+  status: infere
+- id: "rev.iv.{m}{M}.3NT"
+  for: [{s: "1C 1H (1S) 2D", M: H, m: C, o: S}, {s: "1C 1S (2D) 2H", M: S, m: C, o: D}, {s: "1D 1S (2C) 2H", M: S, m: D, o: C}]
+  seq: "{s}"
+  call: "3NT"
+  cond: "hl >= 8 and stop('{o}')"
+  forcing: SO
+  meaning: "Manche à SA, arrêt dans leur couleur"
+  meaning_en: "Game in NT, stopper in their suit"
+  status: infere
+- id: "rev.iv.{m}{M}.2{M}"
+  for: [{s: "1C 1H (1S) 2D", M: H, m: C, o: S}, {s: "1C 1S (2D) 2H", M: S, m: C, o: D}, {s: "1D 1S (2C) 2H", M: S, m: D, o: C}]
+  seq: "{s}"
+  call: "2{M}"
+  cond: "{M} >= 5"
+  forcing: NF
+  meaning: "5+ cartes, minimum ou sans arrêt"
+  meaning_en: "5+ cards, minimum or no stopper"
+  status: infere
+- id: "rev.iv.{m}{M}.2NT"
+  for: [{s: "1C 1H (1S) 2D", M: H, m: C, o: S}, {s: "1C 1S (2D) 2H", M: S, m: C, o: D}, {s: "1D 1S (2C) 2H", M: S, m: D, o: C}]
+  seq: "{s}"
+  call: "2NT"
+  cond: "stop('{o}')"
+  forcing: NF
+  meaning: "Minimum, arrêt dans leur couleur"
+  meaning_en: "Minimum, stopper in their suit"
+  status: infere
+- id: "rev.iv.{m}{M}.3{m}"
+  for: [{s: "1C 1H (1S) 2D", M: H, m: C, o: S}, {s: "1C 1S (2D) 2H", M: S, m: C, o: D}, {s: "1D 1S (2C) 2H", M: S, m: D, o: C}]
+  seq: "{s}"
+  call: "3{m}"
+  cond: "true"
+  forcing: NF
+  meaning: "Préférence pour la mineure de l'ouvreur"
+  meaning_en: "Preference for opener's minor"
+  status: infere
 - id: "rev.{i}.2NT.r"
   for: [{i: a, s: "1C|1D 1S 2H 2NT"}, {i: b, s: "1C 1H|1S 2D 2NT"}]
   seq: "{s}"
@@ -14545,9 +14601,29 @@
   meaning: "Manche à SA"
   meaning_en: "Game in NT"
   status: infere
+# L'As ou le Roi annexe (3♣/♦, 3♥ sur 2♠) est forcing : sans manche, on revient à la majeure de l'ouvreur, qui passe.
+# en: The feature bid (3♣/♦, 3♥ over 2♠) is forcing: without a game, back to opener's major, which he passes.
+- id: "2{M}.2NT.x.3{M}"
+  for: [{M: H, a: "3C|3D"}, {M: S, a: "3C|3D|3H"}]
+  seq: "2{M} 2NT {a}"
+  call: "3{M}"
+  cond: "true"
+  forcing: SO
+  meaning: "Pas de manche : retour à la majeure"
+  meaning_en: "No game: back to the major"
+  status: infere
+- id: "2{M}.2NT.x.3{M}.p"
+  for: [{M: H, a: "3C|3D"}, {M: S, a: "3C|3D|3H"}]
+  seq: "2{M} 2NT {a} 3{M}"
+  call: P
+  cond: "true"
+  forcing: NF
+  meaning: "Conclusion du partenaire : passe"
+  meaning_en: "Partner has signed off: pass"
+  status: infere
 - id: "2{M}.x.pass"
-  for: [{M: H}, {M: S}]
-  seq: ["2{M} 3{M}|4{M}", "2{M} 2NT 3C|3D|3H|3S|3NT|4C|4D|4H|4S"]
+  for: [{M: H, z: "3H|3S|3NT|4C|4D|4H|4S"}, {M: S, z: "3S|3NT|4C|4D|4H|4S"}]
+  seq: ["2{M} 3{M}|4{M}", "2{M} 2NT {z}"]
   call: P
   cond: "true"
   forcing: NF
@@ -14809,7 +14885,7 @@
   meaning_en: "Accepts the invitation"
   status: infere
 - id: gen.o4.pass
-  seq: "* * * 1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S"
+  seq: "1C|1D|1H|1S|1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S 1C|1D|1H|1S|1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S 1C|1D|1H|1S|1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S 1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S"
   call: P
   cond: "true"
   forcing: NF

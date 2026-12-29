@@ -52,3 +52,56 @@ func TestAnswersOverInterference(t *testing.T) {
 		}
 	}
 }
+
+// TestResponderRebidsInCompetition: after an overcall, responder no longer
+// passes opener's rebid with game values, a long major or a known fit.
+func TestResponderRebidsInCompetition(t *testing.T) {
+	rs := loadTestRules(t)
+	for name, c := range map[string]struct{ hand, seq, want string }{
+		"majeure 6e faible":     {"KJ9762.65.T95.Q7", "1C (1D) 1S 2C", "2S"},
+		"majeure 6e, manche":    {"AKJ762.65.A95.72", "1C (1D) 1S 2C", "4S"},
+		"3SA avec l'arrêt":      {"KQ76.65.AQ95.J72", "1C (1D) 1S 2C", "3NT"},
+		"cue-bid sans l'arrêt":  {"AK762.K65.753.Q7", "1C (1D) 1S 2C", "2D"},
+		"minimum : passe":       {"KJ76.K65.9532.72", "1C (1D) 1S 2C", ""},
+		"fit trouvé":            {"AQ762.K65.75.KJ7", "1C (1D) 1S 2S", "4S"},
+		"l'ouvreur : 3SA":       {"Q4.A52.KJ7.KQ654", "1C (1D) 1S 2C 2D", "3NT"},
+		"l'ouvreur : fit 3e":    {"Q42.A52.87.AKJ65", "1C (1D) 1S 2C 2D", "4S"},
+		"l'ouvreur : ni l'un":   {"Q4.A52.876.AKJ65", "1C (1D) 1S 2C 2D", "3C"},
+		"refuse l'invitation":   {"Q4.K52.Q76.AJ765", "1C (1D) 1S 2C 2NT", ""},
+		"accepte l'invitation":  {"Q4.K52.Q76.AKJ65", "1C (1D) 1S 2C 2NT", "3NT"},
+		"après le contre : 3SA": {"K76.K65.AQ95.J72", "1D (1H) X 2D", "3NT"},
+	} {
+		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
+		r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, "")
+		got := ""
+		if r != nil {
+			got = r.CallText
+		}
+		if got != c.want {
+			t.Errorf("%s : %q, attendu %q", name, got, c.want)
+		}
+	}
+}
+
+// completeDeal deals the 39 remaining cards to the other three hands, so that
+// a test can give a single hand.
+func completeDeal(hand string) string {
+	hands := []string{hand, "", "", ""}
+	n := 0
+	for suit, held := range strings.Split(hand, ".") {
+		var rest [3]string
+		for _, card := range strings.Split("AKQJT98765432", "") {
+			if !strings.Contains(held, card) {
+				rest[n/13] += card
+				n++
+			}
+		}
+		for i := range rest {
+			if suit > 0 {
+				hands[i+1] += "."
+			}
+			hands[i+1] += rest[i]
+		}
+	}
+	return strings.Join(hands, " ")
+}

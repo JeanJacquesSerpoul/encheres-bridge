@@ -596,12 +596,13 @@ Pass {Passe : 2C est une conclusion. | Pass: 2H is a sign-off.} Pass
 [Vulnerable "NS"]
 [Deal "S:96.A3.KQJ852.K74 AQJ72.854.T6.AQ2 K84.KT62.A97.J63 T53.QJ97.43.T985"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2D"]
+[Declarer "N"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
 1D {Ouverture de 1K : 6 cartes a Carreau, 13H. | 1D opening: 6 diamonds, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 11H. | Negative double: 4 hearts and 11 HCP.} Pass
-2D {Repete sa couleur (6 cartes) : pas d'arret a Pique. | Rebids the suit (6 cards): no spade stopper.} Pass Pass {11H, pas de manche : passe. | 11 HCP, no game: pass.} Pass
+2D {Repete sa couleur (6 cartes) : pas d'arret a Pique. | Rebids the suit (6 cards): no spade stopper.} Pass 2NT {Invitation à SA, avec l'arrêt. Ici 11H (11 HL), 3-4-3-3. | Notrump invitation, with a stopper. Here 11 HCP (11 HL), 3-4-3-3.} Pass
+3NT {Accepte l'invitation. Ici 13H (15 HL), 2-2-6-3. | Accepts the invitation. Here 13 HCP (15 HL), 2-2-6-3.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-4-3-3. | Final contract reached (default). Here 11 HCP (11 HL), 3-4-3-3.} Pass
 
 [Event "Entrainement Spoutnik - Donne 35"]
 [Board "35"]
@@ -753,11 +754,12 @@ Pass Pass
 [Deal "S:A62.K75.KT3.QJ84 QT.A862.A9642.A7 K84.Q93.QJ7.K965 J9753.JT4.85.T32"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "1NT"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 4 cartes a Trefle, 13H. | 1C opening: 4 clubs, 13 HCP.} 1D {Intervention adverse a 1K. | Opponent overcalls 1D.} X {Spoutnik : ni 4 Coeurs ni 4 Piques, 11H. | Negative double: neither 4 hearts nor 4 spades, 11 HCP.} Pass
-1NT {Arret a Carreau (KT3) et minimum (13 HL) : 1SA. | Diamond stopper (KT3) and a minimum (13 HL): 1NT.} Pass Pass {11H, pas de manche : passe. | 11 HCP, no game: pass.} Pass
+1NT {Arret a Carreau (KT3) et minimum (13 HL) : 1SA. | Diamond stopper (KT3) and a minimum (13 HL): 1NT.} Pass 2NT {Invitation à SA. Ici 11H (11 HL), 3-3-3-4. | Notrump invitation. Here 11 HCP (11 HL), 3-3-3-4.} Pass
+3NT {Accepte l'invitation. Ici 13H (13 HL), 3-3-3-4. | Accepts the invitation. Here 13 HCP (13 HL), 3-3-3-4.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-3-3-4. | Final contract reached (default). Here 11 HCP (11 HL), 3-3-3-4.} Pass
 
 [Event "Entrainement Spoutnik - Donne 44"]
 [Board "44"]
@@ -855,12 +857,13 @@ Pass Pass
 [Vulnerable "None"]
 [Deal "S:K63.A5.Q84.KJ952 97.QJT7.AKT53.Q8 QJ5.K84.J762.A73 AT842.9632.9.T64"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2C"]
+[Declarer "N"]
+[Contract "3NT"]
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 13H. | 1C opening: 5 clubs, 13 HCP.} 1D {Intervention adverse a 1K. | Opponent overcalls 1D.} X {Spoutnik : ni 4 Coeurs ni 4 Piques, 11H. | Negative double: neither 4 hearts nor 4 spades, 11 HCP.} Pass
-2C {Repete sa couleur (5 cartes) : 14 HL, trop fort pour 1SA. | Rebids the suit (5 cards): 14 HL, too strong for 1NT.} Pass Pass {11H, pas de manche : passe. | 11 HCP, no game: pass.} Pass
+2C {Repete sa couleur (5 cartes) : 14 HL, trop fort pour 1SA. | Rebids the suit (5 cards): 14 HL, too strong for 1NT.} Pass 2NT {Invitation à SA, avec l'arrêt. Ici 11H (11 HL), 3-3-4-3. | Notrump invitation, with a stopper. Here 11 HCP (11 HL), 3-3-4-3.} Pass
+3NT {Accepte l'invitation. Ici 13H (14 HL), 3-2-3-5. | Accepts the invitation. Here 13 HCP (14 HL), 3-2-3-5.} Pass Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 3-3-4-3. | Final contract reached (default). Here 11 HCP (11 HL), 3-3-4-3.} Pass
 
 [Event "Entrainement Spoutnik - Donne 50"]
 [Board "50"]
@@ -1188,12 +1191,13 @@ Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 15H (18 HL), 3-1-2-7. | Longes
 [Deal "W:9862.A873.A2.K73 QT.J962.T9543.J2 K5.T54.KQJ.A9854 AJ743.KQ.876.QT6"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "1NT"]
+[Contract "3NT"]
 [Result ""]
 [Auction "W"]
 Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (13 HL), 2-3-3-5. | Longest minor (3-3: 1♣). Here 13 HCP (13 HL), 2-3-3-5.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (12 HL), 5-2-3-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (12 HL), 5-2-3-3.}
 X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 11H (11 HL), 4-4-2-3. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 11 HCP (11 HL), 4-4-2-3.} Pass 1NT {SA avec l'arrêt, minimum. Ici 13H (13 HL), 2-3-3-5. | Notrump with the stopper, minimum. Here 13 HCP (13 HL), 2-3-3-5.} Pass
-Pass {Minimum : passe. Ici 11H (11 HL), 4-4-2-3. | Minimum: pass. Here 11 HCP (11 HL), 4-4-2-3.} Pass
+2NT {Invitation à SA. Ici 11H (11 HL), 4-4-2-3. | Notrump invitation. Here 11 HCP (11 HL), 4-4-2-3.} Pass 3NT {Accepte l'invitation. Ici 13H (13 HL), 2-3-3-5. | Accepts the invitation. Here 13 HCP (13 HL), 2-3-3-5.} Pass
+Pass {Contrat final atteint (défaut). Ici 11H (11 HL), 4-4-2-3. | Final contract reached (default). Here 11 HCP (11 HL), 4-4-2-3.} Pass
 
 [Event "Entrainement Spoutnik - Donne 69"]
 [Board "69"]

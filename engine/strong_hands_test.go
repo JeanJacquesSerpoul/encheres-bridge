@@ -117,3 +117,30 @@ func completeDeal(hand string) string {
 	}
 	return strings.Join(hands, " ")
 }
+
+// TestDefenceToRaisedWeakTwo: the defenders act over 2M - 3M, in the direct
+// and in the balancing seat.
+func TestDefenceToRaisedWeakTwo(t *testing.T) {
+	rs := loadTestRules(t)
+	for name, c := range map[string]struct{ hand, seq, want string }{
+		"contre d'appel":         {"72.AQ65.KQ72.K76", "(2S) P (3S)", "X"},
+		"3SA naturel":            {"KJ7.K5.AQ72.KQ76", "(2S) P (3S)", "3NT"},
+		"belle couleur":          {"7.K65.A72.AQJ872", "(2S) P (3S)", "4C"},
+		"3♠ sur 3♥":              {"AQJ72.65.KQ7.K72", "(2H) P (3H)", "3S"},
+		"rien à dire":            {"K72.Q65.KJ72.Q76", "(2S) P (3S)", ""},
+		"réveil : couleur":       {"7.KQJ765.A72.J72", "(2S) P (3S) P", "4H"},
+		"réveil : pas de contre": {"72.KJ65.KQ72.Q76", "(2S) P (3S) P", ""},
+		"réponse : majeure":      {"953.KJ65.J72.976", "(2S) P (3S) X", "4H"},
+		"réponse : 3SA":          {"KJ5.J65.Q972.K76", "(2S) P (3S) X", "3NT"},
+		"réponse : fit de 3♠":    {"K95.65.A972.K763", "(2H) P (3H) 3S", "4S"},
+	} {
+		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
+		got := ""
+		if r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, ""); r != nil {
+			got = r.CallText
+		}
+		if got != c.want {
+			t.Errorf("%s : %q, attendu %q", name, got, c.want)
+		}
+	}
+}

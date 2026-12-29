@@ -171,12 +171,13 @@
 [Vulnerable "None"]
 [Deal "N:A872.Q74.J853.96 JT9653..A942.J54 Q4.KJ9853.T6.K73 K.AT62.KQ7.AQT82"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "3H"]
+[Declarer "E"]
+[Contract "4S"]
 [Result ""]
 [Auction "S"]
 2H {2 faible : 6 cartes, 6-10 H (vulnerable : 7-10 H et 2 gros honneurs ; vulnerabilite favorable : 5-10 H). Ici 9H (11 HL), 2-6-2-3. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 9 HCP (11 HL), 2-6-2-3.} Pass 3H {Soutien barrage. Ici 7H (7 HL), 4-3-4-2. | Preemptive support. Here 7 HCP (7 HL), 4-3-4-2.} Pass
-Pass Pass
+Pass X {Réveil : contre, main très forte. Ici 18H (18 HL), 1-4-3-5. | Balancing: double, very strong hand. Here 18 HCP (18 HL), 1-4-3-5.} Pass 4S {Réponse au contre : le plein de sa main. Ici 6H (6 HL), 6-0-4-3. | Answer to the double: the full value of the hand. Here 6 HCP (6 HL), 6-0-4-3.}
+Pass Pass Pass
 
 [Event "Entrainement 2 faible - Donne 12"]
 [Board "12"]
@@ -188,12 +189,13 @@ Pass Pass
 [Vulnerable "EW"]
 [Deal "S:KQ9763.82.J74.T5 JT5.KT4.AT96.Q96 A84.Q963.K852.J7 2.AJ75.Q3.AK8432"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "3S"]
+[Declarer "W"]
+[Contract "4D"]
 [Result ""]
 [Auction "S"]
-2S {2 faible : 6 cartes a Pique, 6H, 2 gros honneurs (non vulnerable contre vulnerable : 5-10 H). | Weak two: 6 spades, 6 HCP, 2 top honours (not vulnerable against vulnerable: 5-10 HCP).} Pass 3S {Fit 3e et 10H : soutien barrage. | 3-card fit and 10 HCP: preemptive raise.} Pass
-Pass Pass
+2S {2 faible : 6 cartes a Pique, 6H, 2 gros honneurs (non vulnerable contre vulnerable : 5-10 H). | Weak two: 6 spades, 6 HCP, 2 top honours (not vulnerable against vulnerable: 5-10 HCP).} Pass 3S {Fit 3e et 10H : soutien barrage. | 3-card fit and 10 HCP: preemptive raise.} X {Contre d'appel, court dans leur couleur. Ici 14H (16 HL), 1-4-2-6. | Takeout double, short in their suit. Here 14 HCP (16 HL), 1-4-2-6.}
+Pass 4D {Réponse au contre : le plein de sa main. Ici 10H (10 HL), 3-3-4-3. | Answer to the double: the full value of the hand. Here 10 HCP (10 HL), 3-3-4-3.} Pass Pass
+Pass
 
 [Event "Entrainement 2 faible - Donne 13"]
 [Board "13"]
@@ -1719,12 +1721,13 @@ Pass Pass Pass
 [Vulnerable "All"]
 [Deal "W:KQJ532.9732.A82. T87.AK.J9.QJT862 964.865.K643.AK3 A.QJT4.QT75.9754"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "3S"]
+[Declarer "N"]
+[Contract "5C"]
 [Result ""]
 [Auction "W"]
 2S {2 faible : 6 cartes, 6-10 H (vulnérable : 7-10 H et 2 gros honneurs ; vulnérabilité favorable : 5-10 H). Ici 10H (12 HL), 6-4-3-0. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 10 HCP (12 HL), 6-4-3-0.} Pass 3S {Soutien barrage. Ici 10H (10 HL), 3-3-4-3. | Preemptive support. Here 10 HCP (10 HL), 3-3-4-3.} Pass
-Pass {Passe. Ici 10H (12 HL), 6-4-3-0. | Pass. Here 10 HCP (12 HL), 6-4-3-0.} Pass
+Pass {Passe. Ici 10H (12 HL), 6-4-3-0. | Pass. Here 10 HCP (12 HL), 6-4-3-0.} 4C {Réveil : belle couleur de 6 cartes au moins. Ici 11H (12 HL), 3-2-2-6. | Balancing: good suit of 6+ cards. Here 11 HCP (12 HL), 3-2-2-6.} Pass 5C {Fit : manche en mineure. Ici 9H (8 HL), 1-4-4-4. | Fit: game in the minor. Here 9 HCP (8 HL), 1-4-4-4.}
+Pass Pass Pass
 
 [Event "Entrainement 2 faible - Donne 101"]
 [Board "101"]
@@ -1788,12 +1791,13 @@ Pass {Passe. Ici 10H (12 HL), 1-6-2-4. | Pass. Here 10 HCP (12 HL), 1-6-2-4.} Pa
 [Vulnerable "None"]
 [Deal "W:KT3.Q3.Q98732.K4 Q.A7.AJT6.T97632 J76542.982.K5.A8 A98.KJT654.4.QJ5"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "3S"]
+[Declarer "S"]
+[Contract "4H"]
 [Result ""]
 [Auction "W"]
 Pass Pass 2S {2 faible : 6 cartes, 6-10 H (vulnérable : 7-10 H et 2 gros honneurs ; vulnérabilité favorable : 5-10 H). Ici 8H (8 HL), 6-3-2-2. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 8 HCP (8 HL), 6-3-2-2.} Pass
-3S {Soutien barrage. Ici 10H (10 HL), 3-2-6-2. | Preemptive support. Here 10 HCP (10 HL), 3-2-6-2.} Pass Pass {Passe. Ici 8H (8 HL), 6-3-2-2. | Pass. Here 8 HCP (8 HL), 6-3-2-2.} Pass
+3S {Soutien barrage. Ici 10H (10 HL), 3-2-6-2. | Preemptive support. Here 10 HCP (10 HL), 3-2-6-2.} Pass Pass {Passe. Ici 8H (8 HL), 6-3-2-2. | Pass. Here 8 HCP (8 HL), 6-3-2-2.} 4H {Réveil : belle couleur de 6 cartes au moins. Ici 11H (13 HL), 3-6-1-3. | Balancing: good suit of 6+ cards. Here 11 HCP (13 HL), 3-6-1-3.}
+Pass Pass Pass
 
 [Event "Entrainement 2 faible - Donne 105"]
 [Board "105"]
@@ -1963,12 +1967,13 @@ Pass Pass {Contrat final atteint (défaut). Ici 12H (13 HL), 4-1-5-3. | Final co
 [Vulnerable "NS"]
 [Deal "E:JT.KJT872.J98.Q2 K987632.Q9.Q52.K 5.643.AT73.J8653 AQ4.A5.K64.AT974"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "3H"]
+[Declarer "S"]
+[Contract "4S"]
 [Result ""]
 [Auction "E"]
-2H {2 faible : 6 cartes, 6-10 H (vulnérable : 7-10 H et 2 gros honneurs ; vulnérabilité favorable : 5-10 H). Ici 8H (10 HL), 2-6-3-2. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 8 HCP (10 HL), 2-6-3-2.} Pass 3H {Soutien barrage. Ici 5H (5 HL), 1-3-4-5. | Preemptive support. Here 5 HCP (5 HL), 1-3-4-5.} Pass
-Pass {Passe. Ici 8H (10 HL), 2-6-3-2. | Pass. Here 8 HCP (10 HL), 2-6-3-2.} Pass
+2H {2 faible : 6 cartes, 6-10 H (vulnérable : 7-10 H et 2 gros honneurs ; vulnérabilité favorable : 5-10 H). Ici 8H (10 HL), 2-6-3-2. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 8 HCP (10 HL), 2-6-3-2.} Pass 3H {Soutien barrage. Ici 5H (5 HL), 1-3-4-5. | Preemptive support. Here 5 HCP (5 HL), 1-3-4-5.} X {Contre d'appel, court dans leur couleur. Ici 17H (17 HL), 3-2-3-5. | Takeout double, short in their suit. Here 17 HCP (17 HL), 3-2-3-5.}
+Pass 4S {Réponse au contre : le plein de sa main. Ici 10H (9 HL), 7-2-3-1. | Answer to the double: the full value of the hand. Here 10 HCP (9 HL), 7-2-3-1.} Pass Pass
+Pass
 
 [Event "Entrainement 2 faible - Donne 115"]
 [Board "115"]

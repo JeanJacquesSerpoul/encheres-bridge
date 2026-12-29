@@ -9064,6 +9064,252 @@
   meaning: "Manche à SA"
   meaning_en: "Game in notrump"
   status: infere
+# --- redemandes fortes de l'ouvreur après une intervention
+# en: opener's strong rebids after an overcall
+- id: "ouv.{x}.{y}.{c}.f.4{s}"
+  for: [{x: "1C", y: "1D", c: "1H", s: "H"}, {x: "1C", y: "1D", c: "1S", s: "S"}, {x: "1C", y: "1H", c: "1S", s: "S"}, {x: "1D", y: "1H", c: "1S", s: "S"}]
+  seq: "{x} ({y}) {c}"
+  call: "4{s}"
+  cond: "{s} >= 4 and hld >= 19"
+  forcing: SO
+  meaning: "Fit 4e, très fort : manche"
+  meaning_en: "4-card fit, very strong: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{s}"
+  for: [{x: "1C", y: "1D", c: "1H", s: "H", j: "3H"}, {x: "1C", y: "1D", c: "1S", s: "S", j: "3S"}, {x: "1C", y: "1H", c: "1S", s: "S", j: "3S"}, {x: "1D", y: "1H", c: "1S", s: "S", j: "3S"}]
+  seq: "{x} ({y}) {c}"
+  call: "{j}"
+  cond: "{s} >= 4 and hld >= 16"
+  forcing: INV
+  meaning: "Fit 4e, fort : soutien à saut"
+  meaning_en: "4-card fit, strong: jump raise"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{s}.4{s}"
+  for: [{x: "1C", y: "1D", c: "1H", s: "H", j: "3H"}, {x: "1C", y: "1D", c: "1S", s: "S", j: "3S"}, {x: "1C", y: "1H", c: "1S", s: "S", j: "3S"}, {x: "1D", y: "1H", c: "1S", s: "S", j: "3S"}]
+  seq: "{x} ({y}) {c} {j}"
+  call: "4{s}"
+  cond: "hld >= 9"
+  forcing: SO
+  meaning: "Accepte l'invitation"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.g4{s}"
+  for: [{x: "1C", y: "1S", c: "2H", s: "H"}, {x: "1C", y: "2H", c: "2S", s: "S"}, {x: "1D", y: "1S", c: "2H", s: "H"}, {x: "1D", y: "2C", c: "2H", s: "H"}, {x: "1D", y: "2C", c: "2S", s: "S"}, {x: "1D", y: "2H", c: "2S", s: "S"}, {x: "1H", y: "2C", c: "2S", s: "S"}, {x: "1H", y: "2D", c: "2S", s: "S"}, {x: "1S", y: "2C", c: "2H", s: "H"}, {x: "1S", y: "2D", c: "2H", s: "H"}]
+  seq: "{x} ({y}) {c}"
+  call: "4{s}"
+  cond: "{s} >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Fit 4e face à 11+ HL : manche"
+  meaning_en: "4-card fit opposite 11+ points: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.4{s}"
+  for: [{x: "1C", y: "1H", c: "X", s: "S"}, {x: "1C", y: "1S", c: "X", s: "H"}, {x: "1C", y: "2H", c: "X", s: "S"}, {x: "1C", y: "2S", c: "X", s: "H"}, {x: "1D", y: "1H", c: "X", s: "S"}, {x: "1D", y: "1S", c: "X", s: "H"}, {x: "1D", y: "2C", c: "X", s: "H"}, {x: "1D", y: "2C", c: "X", s: "S"}, {x: "1D", y: "2H", c: "X", s: "S"}, {x: "1D", y: "2S", c: "X", s: "H"}, {x: "1H", y: "2C", c: "X", s: "S"}, {x: "1H", y: "2D", c: "X", s: "S"}, {x: "1S", y: "2C", c: "X", s: "H"}, {x: "1S", y: "2D", c: "X", s: "H"}]
+  seq: "{x} ({y}) {c}"
+  call: "4{s}"
+  cond: "{s} >= 4 and hld >= 18"
+  forcing: SO
+  meaning: "Majeure 4e promise par le contre, très fort : manche"
+  meaning_en: "The 4-card major the double showed, very strong: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{s}"
+  for: [{x: "1C", y: "1H", c: "X", s: "S", j: "3S"}, {x: "1C", y: "1S", c: "X", s: "H", j: "3H"}, {x: "1C", y: "2H", c: "X", s: "S", j: "3S"}, {x: "1D", y: "1H", c: "X", s: "S", j: "3S"}, {x: "1D", y: "1S", c: "X", s: "H", j: "3H"}, {x: "1D", y: "2C", c: "X", s: "H", j: "3H"}, {x: "1D", y: "2C", c: "X", s: "S", j: "3S"}, {x: "1D", y: "2H", c: "X", s: "S", j: "3S"}, {x: "1H", y: "2C", c: "X", s: "S", j: "3S"}, {x: "1H", y: "2D", c: "X", s: "S", j: "3S"}, {x: "1S", y: "2C", c: "X", s: "H", j: "3H"}, {x: "1S", y: "2D", c: "X", s: "H", j: "3H"}]
+  seq: "{x} ({y}) {c}"
+  call: "{j}"
+  cond: "{s} >= 4 and hld >= 16"
+  forcing: INV
+  meaning: "Majeure 4e promise par le contre, fort : saut"
+  meaning_en: "The 4-card major the double showed, strong: jump"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{s}.4{s}"
+  for: [{x: "1C", y: "1H", c: "X", s: "S", j: "3S"}, {x: "1C", y: "1S", c: "X", s: "H", j: "3H"}, {x: "1C", y: "2H", c: "X", s: "S", j: "3S"}, {x: "1D", y: "1H", c: "X", s: "S", j: "3S"}, {x: "1D", y: "1S", c: "X", s: "H", j: "3H"}, {x: "1D", y: "2C", c: "X", s: "H", j: "3H"}, {x: "1D", y: "2C", c: "X", s: "S", j: "3S"}, {x: "1D", y: "2H", c: "X", s: "S", j: "3S"}, {x: "1H", y: "2C", c: "X", s: "S", j: "3S"}, {x: "1H", y: "2D", c: "X", s: "S", j: "3S"}, {x: "1S", y: "2C", c: "X", s: "H", j: "3H"}, {x: "1S", y: "2D", c: "X", s: "H", j: "3H"}]
+  seq: "{x} ({y}) {c} {j}"
+  call: "4{s}"
+  cond: "{s} >= 4 and hld >= 9"
+  forcing: SO
+  meaning: "Accepte l'invitation"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.2NT"
+  for: [{x: "1C", y: "1D", c: "X", ys: "D"}, {x: "1C", y: "1D", c: "1H", ys: "D"}, {x: "1C", y: "1D", c: "1S", ys: "D"}, {x: "1C", y: "1H", c: "X", ys: "H"}, {x: "1C", y: "1H", c: "1S", ys: "H"}, {x: "1C", y: "1S", c: "X", ys: "S"}, {x: "1D", y: "1H", c: "X", ys: "H"}, {x: "1D", y: "1H", c: "1S", ys: "H"}, {x: "1D", y: "1S", c: "X", ys: "S"}, {x: "1H", y: "1S", c: "X", ys: "S"}]
+  seq: "{x} ({y}) {c}"
+  call: "2NT"
+  cond: "hcp >= 18 and balanced and stop('{ys}')"
+  forcing: INV
+  meaning: "18-19 H régulier, arrêt"
+  meaning_en: "18-19 HCP balanced, stopper"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.2NT.4{s}"
+  for: [{x: "1C", y: "1D", c: "1H", s: "H"}, {x: "1C", y: "1D", c: "1S", s: "S"}, {x: "1C", y: "1H", c: "X", s: "S"}, {x: "1C", y: "1H", c: "1S", s: "S"}, {x: "1C", y: "1S", c: "X", s: "H"}, {x: "1D", y: "1H", c: "X", s: "S"}, {x: "1D", y: "1H", c: "1S", s: "S"}, {x: "1D", y: "1S", c: "X", s: "H"}]
+  seq: "{x} ({y}) {c} 2NT"
+  call: "4{s}"
+  cond: "{s} >= 6 and hcp >= 6"
+  forcing: SO
+  meaning: "Majeure 6e : manche"
+  meaning_en: "Six-card major: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.2NT.3NT"
+  for: [{x: "1C", y: "1D", c: "X", ys: "D"}, {x: "1C", y: "1D", c: "1H", ys: "D"}, {x: "1C", y: "1D", c: "1S", ys: "D"}, {x: "1C", y: "1H", c: "X", ys: "H"}, {x: "1C", y: "1H", c: "1S", ys: "H"}, {x: "1C", y: "1S", c: "X", ys: "S"}, {x: "1D", y: "1H", c: "X", ys: "H"}, {x: "1D", y: "1H", c: "1S", ys: "H"}, {x: "1D", y: "1S", c: "X", ys: "S"}, {x: "1H", y: "1S", c: "X", ys: "S"}]
+  seq: "{x} ({y}) {c} 2NT"
+  call: "3NT"
+  cond: "hcp >= 6"
+  forcing: SO
+  meaning: "Accepte : 3SA"
+  meaning_en: "Accepts: 3NT"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3NT"
+  for: [{x: "1C", y: "1H", c: "2D", ys: "H"}, {x: "1C", y: "1S", c: "2D", ys: "S"}, {x: "1C", y: "1S", c: "2H", ys: "S"}, {x: "1C", y: "2H", c: "X", ys: "H"}, {x: "1C", y: "2H", c: "2S", ys: "H"}, {x: "1C", y: "2S", c: "X", ys: "S"}, {x: "1D", y: "1H", c: "2C", ys: "H"}, {x: "1D", y: "1S", c: "2C", ys: "S"}, {x: "1D", y: "1S", c: "2H", ys: "S"}, {x: "1D", y: "2C", c: "X", ys: "C"}, {x: "1D", y: "2C", c: "2H", ys: "C"}, {x: "1D", y: "2C", c: "2S", ys: "C"}, {x: "1D", y: "2H", c: "X", ys: "H"}, {x: "1D", y: "2H", c: "2S", ys: "H"}, {x: "1D", y: "2S", c: "X", ys: "S"}, {x: "1H", y: "1S", c: "2C", ys: "S"}, {x: "1H", y: "1S", c: "2D", ys: "S"}, {x: "1H", y: "2C", c: "X", ys: "C"}, {x: "1H", y: "2C", c: "2D", ys: "C"}, {x: "1H", y: "2C", c: "2S", ys: "C"}, {x: "1H", y: "2D", c: "X", ys: "D"}, {x: "1H", y: "2D", c: "2S", ys: "D"}, {x: "1H", y: "2S", c: "X", ys: "S"}, {x: "1S", y: "2C", c: "X", ys: "C"}, {x: "1S", y: "2C", c: "2D", ys: "C"}, {x: "1S", y: "2C", c: "2H", ys: "C"}, {x: "1S", y: "2D", c: "X", ys: "D"}, {x: "1S", y: "2D", c: "2H", ys: "D"}, {x: "1S", y: "2H", c: "X", ys: "H"}]
+  seq: "{x} ({y}) {c}"
+  call: "3NT"
+  cond: "hcp >= 18 and balanced and stop('{ys}')"
+  forcing: SO
+  meaning: "18-19 H régulier, arrêt"
+  meaning_en: "18-19 HCP balanced, stopper"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.v{u}"
+  for: [{x: "1C", y: "1D", c: "1S", u: "2H", t: "H", o: "C", g: " and S <= 3"}, {x: "1C", y: "1H", c: "X", u: "2D", t: "D", o: "C", g: " and S <= 3"}, {x: "1C", y: "1H", c: "1S", u: "2D", t: "D", o: "C", g: " and S <= 3"}, {x: "1C", y: "1S", c: "X", u: "2D", t: "D", o: "C", g: " and H <= 3"}, {x: "1D", y: "1H", c: "2C", u: "2S", t: "S", o: "D", g: ""}, {x: "1D", y: "1S", c: "2C", u: "2H", t: "H", o: "D", g: ""}, {x: "1H", y: "2C", c: "2D", u: "2S", t: "S", o: "H", g: ""}]
+  seq: "{x} ({y}) {c}"
+  call: "{u}"
+  cond: "{o} >= 5 and {t} >= 4 and hcp >= 17{g}"
+  forcing: F1
+  meaning: "Bicolore cher : 17+ H, forcing"
+  meaning_en: "Reverse: 17+ HCP, forcing"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.{u}.4{t}"
+  for: [{x: "1C", y: "1D", c: "1S", u: "2H", t: "H", o: "C", ys: "D"}, {x: "1D", y: "1H", c: "2C", u: "2S", t: "S", o: "D", ys: "H"}, {x: "1D", y: "1S", c: "2C", u: "2H", t: "H", o: "D", ys: "S"}, {x: "1H", y: "2C", c: "2D", u: "2S", t: "S", o: "H", ys: "C"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "4{t}"
+  cond: "{t} >= 4 and hld >= 8"
+  forcing: SO
+  meaning: "Fit dans la deuxième couleur : manche"
+  meaning_en: "Fit for the second suit: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.{u}.m4{s}"
+  for: [{x: "1C", y: "1D", c: "1S", u: "2H", t: "H", o: "C", ys: "D", s: "S"}, {x: "1C", y: "1H", c: "1S", u: "2D", t: "D", o: "C", ys: "H", s: "S"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "4{s}"
+  cond: "{s} >= 6 and hl >= 8"
+  forcing: SO
+  meaning: "Majeure 6e : manche"
+  meaning_en: "Six-card major: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.{u}.3NT"
+  for: [{x: "1C", y: "1D", c: "1S", u: "2H", t: "H", o: "C", ys: "D"}, {x: "1C", y: "1H", c: "X", u: "2D", t: "D", o: "C", ys: "H"}, {x: "1C", y: "1H", c: "1S", u: "2D", t: "D", o: "C", ys: "H"}, {x: "1C", y: "1S", c: "X", u: "2D", t: "D", o: "C", ys: "S"}, {x: "1D", y: "1H", c: "2C", u: "2S", t: "S", o: "D", ys: "H"}, {x: "1D", y: "1S", c: "2C", u: "2H", t: "H", o: "D", ys: "S"}, {x: "1H", y: "2C", c: "2D", u: "2S", t: "S", o: "H", ys: "C"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "3NT"
+  cond: "hcp >= 8 and stop('{ys}')"
+  forcing: SO
+  meaning: "Manche à SA, avec l'arrêt"
+  meaning_en: "Game in notrump, with a stopper"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.{u}.m2{s}"
+  for: [{x: "1C", y: "1D", c: "1S", u: "2H", t: "H", o: "C", ys: "D", s: "S", w: "2S"}, {x: "1C", y: "1H", c: "1S", u: "2D", t: "D", o: "C", ys: "H", s: "S", w: "2S"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "{w}"
+  cond: "{s} >= 6"
+  forcing: NF
+  meaning: "Majeure 6e répétée"
+  meaning_en: "Six-card major rebid"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.{u}.p{o}"
+  for: [{x: "1C", y: "1D", c: "1S", u: "2H", t: "H", o: "C", ys: "D", w: "3C"}, {x: "1C", y: "1H", c: "X", u: "2D", t: "D", o: "C", ys: "H", w: "3C"}, {x: "1C", y: "1H", c: "1S", u: "2D", t: "D", o: "C", ys: "H", w: "3C"}, {x: "1C", y: "1S", c: "X", u: "2D", t: "D", o: "C", ys: "S", w: "3C"}, {x: "1D", y: "1H", c: "2C", u: "2S", t: "S", o: "D", ys: "H", w: "3D"}, {x: "1D", y: "1S", c: "2C", u: "2H", t: "H", o: "D", ys: "S", w: "3D"}, {x: "1H", y: "2C", c: "2D", u: "2S", t: "S", o: "H", ys: "C", w: "3H"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "{w}"
+  cond: "true"
+  forcing: NF
+  meaning: "Retour à la première couleur"
+  meaning_en: "Preference for the first suit"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{t}"
+  for: [{x: "1C", y: "1D", c: "X", t: "C"}, {x: "1C", y: "1D", c: "1H", t: "C"}, {x: "1C", y: "1D", c: "1S", t: "C"}, {x: "1C", y: "1H", c: "X", t: "C"}, {x: "1C", y: "1H", c: "1S", t: "C"}, {x: "1C", y: "1S", c: "X", t: "C"}, {x: "1D", y: "1H", c: "X", t: "D"}, {x: "1D", y: "1H", c: "2C", t: "D"}, {x: "1D", y: "1H", c: "1S", t: "D"}, {x: "1D", y: "1S", c: "X", t: "D"}, {x: "1D", y: "1S", c: "2C", t: "D"}, {x: "1D", y: "2C", c: "X", t: "D"}, {x: "1H", y: "1S", c: "X", t: "H"}, {x: "1H", y: "1S", c: "2C", t: "H"}, {x: "1H", y: "1S", c: "2D", t: "H"}, {x: "1H", y: "2C", c: "X", t: "H"}, {x: "1H", y: "2C", c: "2D", t: "H"}, {x: "1H", y: "2D", c: "X", t: "H"}, {x: "1S", y: "2C", c: "X", t: "S"}, {x: "1S", y: "2C", c: "2D", t: "S"}, {x: "1S", y: "2C", c: "2H", t: "S"}, {x: "1S", y: "2D", c: "X", t: "S"}, {x: "1S", y: "2D", c: "2H", t: "S"}, {x: "1S", y: "2H", c: "X", t: "S"}]
+  seq: "{x} ({y}) {c}"
+  call: "3{t}"
+  cond: "{t} >= 6 and hcp >= 16"
+  forcing: INV
+  meaning: "Couleur 6e, fort : saut"
+  meaning_en: "Six-card suit, strong: jump"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.g4{t}"
+  for: [{x: "1H", y: "2C", c: "2S", t: "H"}, {x: "1H", y: "2D", c: "3C", t: "H"}, {x: "1H", y: "2D", c: "2S", t: "H"}, {x: "1H", y: "2S", c: "X", t: "H"}, {x: "1H", y: "2S", c: "3C", t: "H"}, {x: "1H", y: "2S", c: "3D", t: "H"}, {x: "1S", y: "2D", c: "3C", t: "S"}, {x: "1S", y: "2H", c: "3C", t: "S"}, {x: "1S", y: "2H", c: "3D", t: "S"}]
+  seq: "{x} ({y}) {c}"
+  call: "4{t}"
+  cond: "{t} >= 6 and hcp >= 16"
+  forcing: SO
+  meaning: "Majeure 6e, fort : manche"
+  meaning_en: "Six-card major, strong: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{t}.4{t}"
+  for: [{x: "1H", y: "1S", c: "X", t: "H"}, {x: "1H", y: "1S", c: "2C", t: "H"}, {x: "1H", y: "1S", c: "2D", t: "H"}, {x: "1H", y: "2C", c: "X", t: "H"}, {x: "1H", y: "2C", c: "2D", t: "H"}, {x: "1H", y: "2D", c: "X", t: "H"}, {x: "1S", y: "2C", c: "X", t: "S"}, {x: "1S", y: "2C", c: "2D", t: "S"}, {x: "1S", y: "2C", c: "2H", t: "S"}, {x: "1S", y: "2D", c: "X", t: "S"}, {x: "1S", y: "2D", c: "2H", t: "S"}, {x: "1S", y: "2H", c: "X", t: "S"}]
+  seq: "{x} ({y}) {c} 3{t}"
+  call: "4{t}"
+  cond: "{t} >= 2 and hld >= 7"
+  forcing: SO
+  meaning: "Accepte l'invitation"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{t}.3NT"
+  for: [{x: "1C", y: "1D", c: "X", t: "C", ys: "D"}, {x: "1C", y: "1D", c: "1H", t: "C", ys: "D"}, {x: "1C", y: "1D", c: "1S", t: "C", ys: "D"}, {x: "1C", y: "1H", c: "X", t: "C", ys: "H"}, {x: "1C", y: "1H", c: "1S", t: "C", ys: "H"}, {x: "1C", y: "1S", c: "X", t: "C", ys: "S"}, {x: "1D", y: "1H", c: "X", t: "D", ys: "H"}, {x: "1D", y: "1H", c: "2C", t: "D", ys: "H"}, {x: "1D", y: "1H", c: "1S", t: "D", ys: "H"}, {x: "1D", y: "1S", c: "X", t: "D", ys: "S"}, {x: "1D", y: "1S", c: "2C", t: "D", ys: "S"}, {x: "1D", y: "2C", c: "X", t: "D", ys: "C"}, {x: "1H", y: "1S", c: "X", t: "H", ys: "S"}, {x: "1H", y: "1S", c: "2C", t: "H", ys: "S"}, {x: "1H", y: "1S", c: "2D", t: "H", ys: "S"}, {x: "1H", y: "2C", c: "X", t: "H", ys: "C"}, {x: "1H", y: "2C", c: "2D", t: "H", ys: "C"}, {x: "1H", y: "2D", c: "X", t: "H", ys: "D"}, {x: "1S", y: "2C", c: "X", t: "S", ys: "C"}, {x: "1S", y: "2C", c: "2D", t: "S", ys: "C"}, {x: "1S", y: "2C", c: "2H", t: "S", ys: "C"}, {x: "1S", y: "2D", c: "X", t: "S", ys: "D"}, {x: "1S", y: "2D", c: "2H", t: "S", ys: "D"}, {x: "1S", y: "2H", c: "X", t: "S", ys: "H"}]
+  seq: "{x} ({y}) {c} 3{t}"
+  call: "3NT"
+  cond: "hcp >= 8 and stop('{ys}')"
+  forcing: SO
+  meaning: "Accepte : 3SA avec l'arrêt"
+  meaning_en: "Accepts: 3NT with the stopper"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.3{t}.m4{s}"
+  for: [{x: "1C", y: "1D", c: "1H", t: "C", s: "H"}, {x: "1C", y: "1D", c: "1S", t: "C", s: "S"}, {x: "1C", y: "1H", c: "X", t: "C", s: "S"}, {x: "1C", y: "1H", c: "1S", t: "C", s: "S"}, {x: "1C", y: "1S", c: "X", t: "C", s: "H"}, {x: "1D", y: "1H", c: "X", t: "D", s: "S"}, {x: "1D", y: "1H", c: "1S", t: "D", s: "S"}, {x: "1D", y: "1S", c: "X", t: "D", s: "H"}, {x: "1D", y: "2C", c: "X", t: "D", s: "H"}, {x: "1D", y: "2C", c: "X", t: "D", s: "S"}, {x: "1H", y: "2C", c: "X", t: "H", s: "S"}, {x: "1H", y: "2D", c: "X", t: "H", s: "S"}, {x: "1S", y: "2C", c: "X", t: "S", s: "H"}, {x: "1S", y: "2C", c: "2H", t: "S", s: "H"}, {x: "1S", y: "2D", c: "X", t: "S", s: "H"}, {x: "1S", y: "2D", c: "2H", t: "S", s: "H"}]
+  seq: "{x} ({y}) {c} 3{t}"
+  call: "4{s}"
+  cond: "{s} >= 6 and hl >= 8"
+  forcing: SO
+  meaning: "Majeure 6e : manche"
+  meaning_en: "Six-card major: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.cue"
+  for: [{x: "1C", y: "1D", c: "X", u: "2D", t: "C", ys: "D"}, {x: "1C", y: "1D", c: "1H", u: "2D", t: "C", ys: "D"}, {x: "1C", y: "1D", c: "1S", u: "2D", t: "C", ys: "D"}, {x: "1C", y: "1H", c: "X", u: "2H", t: "C", ys: "H"}, {x: "1C", y: "1H", c: "2D", u: "2H", t: "C", ys: "H"}, {x: "1C", y: "1H", c: "1S", u: "2H", t: "C", ys: "H"}, {x: "1C", y: "1S", c: "X", u: "2S", t: "C", ys: "S"}, {x: "1C", y: "1S", c: "2D", u: "2S", t: "C", ys: "S"}, {x: "1C", y: "1S", c: "2H", u: "2S", t: "C", ys: "S"}, {x: "1C", y: "2H", c: "X", u: "3H", t: "C", ys: "H"}, {x: "1C", y: "2H", c: "3D", u: "3H", t: "C", ys: "H"}, {x: "1C", y: "2H", c: "2S", u: "3H", t: "C", ys: "H"}, {x: "1C", y: "2S", c: "X", u: "3S", t: "C", ys: "S"}, {x: "1C", y: "2S", c: "3D", u: "3S", t: "C", ys: "S"}, {x: "1C", y: "2S", c: "3H", u: "3S", t: "C", ys: "S"}, {x: "1D", y: "1H", c: "X", u: "2H", t: "D", ys: "H"}, {x: "1D", y: "1H", c: "2C", u: "2H", t: "D", ys: "H"}, {x: "1D", y: "1H", c: "1S", u: "2H", t: "D", ys: "H"}, {x: "1D", y: "1S", c: "X", u: "2S", t: "D", ys: "S"}, {x: "1D", y: "1S", c: "2C", u: "2S", t: "D", ys: "S"}, {x: "1D", y: "1S", c: "2H", u: "2S", t: "D", ys: "S"}, {x: "1D", y: "2C", c: "X", u: "3C", t: "D", ys: "C"}, {x: "1D", y: "2C", c: "2H", u: "3C", t: "D", ys: "C"}, {x: "1D", y: "2C", c: "2S", u: "3C", t: "D", ys: "C"}, {x: "1D", y: "2H", c: "X", u: "3H", t: "D", ys: "H"}, {x: "1D", y: "2H", c: "3C", u: "3H", t: "D", ys: "H"}, {x: "1D", y: "2H", c: "2S", u: "3H", t: "D", ys: "H"}, {x: "1D", y: "2S", c: "X", u: "3S", t: "D", ys: "S"}, {x: "1D", y: "2S", c: "3C", u: "3S", t: "D", ys: "S"}, {x: "1D", y: "2S", c: "3H", u: "3S", t: "D", ys: "S"}, {x: "1H", y: "1S", c: "X", u: "2S", t: "H", ys: "S"}, {x: "1H", y: "1S", c: "2C", u: "2S", t: "H", ys: "S"}, {x: "1H", y: "1S", c: "2D", u: "2S", t: "H", ys: "S"}, {x: "1H", y: "2C", c: "X", u: "3C", t: "H", ys: "C"}, {x: "1H", y: "2C", c: "2D", u: "3C", t: "H", ys: "C"}, {x: "1H", y: "2C", c: "2S", u: "3C", t: "H", ys: "C"}, {x: "1H", y: "2D", c: "X", u: "3D", t: "H", ys: "D"}, {x: "1H", y: "2D", c: "3C", u: "3D", t: "H", ys: "D"}, {x: "1H", y: "2D", c: "2S", u: "3D", t: "H", ys: "D"}, {x: "1H", y: "2S", c: "X", u: "3S", t: "H", ys: "S"}, {x: "1H", y: "2S", c: "3C", u: "3S", t: "H", ys: "S"}, {x: "1H", y: "2S", c: "3D", u: "3S", t: "H", ys: "S"}, {x: "1S", y: "2C", c: "X", u: "3C", t: "S", ys: "C"}, {x: "1S", y: "2C", c: "2D", u: "3C", t: "S", ys: "C"}, {x: "1S", y: "2C", c: "2H", u: "3C", t: "S", ys: "C"}, {x: "1S", y: "2D", c: "X", u: "3D", t: "S", ys: "D"}, {x: "1S", y: "2D", c: "3C", u: "3D", t: "S", ys: "D"}, {x: "1S", y: "2D", c: "2H", u: "3D", t: "S", ys: "D"}, {x: "1S", y: "2H", c: "X", u: "3H", t: "S", ys: "H"}, {x: "1S", y: "2H", c: "3C", u: "3H", t: "S", ys: "H"}, {x: "1S", y: "2H", c: "3D", u: "3H", t: "S", ys: "H"}]
+  seq: "{x} ({y}) {c}"
+  call: "{u}"
+  cond: "hcp >= 19"
+  forcing: F1
+  meaning: "Cue-bid : main très forte sans autre enchère"
+  meaning_en: "Cue-bid: very strong hand with no other bid"
+  status: infere
+  alert: true
+- id: "ouv.{x}.{y}.{c}.f.cue.3NT"
+  for: [{x: "1C", y: "1D", c: "X", u: "2D", t: "C", ys: "D"}, {x: "1C", y: "1D", c: "1H", u: "2D", t: "C", ys: "D"}, {x: "1C", y: "1D", c: "1S", u: "2D", t: "C", ys: "D"}, {x: "1C", y: "1H", c: "X", u: "2H", t: "C", ys: "H"}, {x: "1C", y: "1H", c: "2D", u: "2H", t: "C", ys: "H"}, {x: "1C", y: "1H", c: "1S", u: "2H", t: "C", ys: "H"}, {x: "1C", y: "1S", c: "X", u: "2S", t: "C", ys: "S"}, {x: "1C", y: "1S", c: "2D", u: "2S", t: "C", ys: "S"}, {x: "1C", y: "1S", c: "2H", u: "2S", t: "C", ys: "S"}, {x: "1C", y: "2H", c: "X", u: "3H", t: "C", ys: "H"}, {x: "1C", y: "2H", c: "3D", u: "3H", t: "C", ys: "H"}, {x: "1C", y: "2H", c: "2S", u: "3H", t: "C", ys: "H"}, {x: "1C", y: "2S", c: "X", u: "3S", t: "C", ys: "S"}, {x: "1C", y: "2S", c: "3D", u: "3S", t: "C", ys: "S"}, {x: "1C", y: "2S", c: "3H", u: "3S", t: "C", ys: "S"}, {x: "1D", y: "1H", c: "X", u: "2H", t: "D", ys: "H"}, {x: "1D", y: "1H", c: "2C", u: "2H", t: "D", ys: "H"}, {x: "1D", y: "1H", c: "1S", u: "2H", t: "D", ys: "H"}, {x: "1D", y: "1S", c: "X", u: "2S", t: "D", ys: "S"}, {x: "1D", y: "1S", c: "2C", u: "2S", t: "D", ys: "S"}, {x: "1D", y: "1S", c: "2H", u: "2S", t: "D", ys: "S"}, {x: "1D", y: "2C", c: "X", u: "3C", t: "D", ys: "C"}, {x: "1D", y: "2C", c: "2H", u: "3C", t: "D", ys: "C"}, {x: "1D", y: "2C", c: "2S", u: "3C", t: "D", ys: "C"}, {x: "1D", y: "2H", c: "X", u: "3H", t: "D", ys: "H"}, {x: "1D", y: "2H", c: "3C", u: "3H", t: "D", ys: "H"}, {x: "1D", y: "2H", c: "2S", u: "3H", t: "D", ys: "H"}, {x: "1D", y: "2S", c: "X", u: "3S", t: "D", ys: "S"}, {x: "1D", y: "2S", c: "3C", u: "3S", t: "D", ys: "S"}, {x: "1D", y: "2S", c: "3H", u: "3S", t: "D", ys: "S"}, {x: "1H", y: "1S", c: "X", u: "2S", t: "H", ys: "S"}, {x: "1H", y: "1S", c: "2C", u: "2S", t: "H", ys: "S"}, {x: "1H", y: "1S", c: "2D", u: "2S", t: "H", ys: "S"}, {x: "1H", y: "2C", c: "X", u: "3C", t: "H", ys: "C"}, {x: "1H", y: "2C", c: "2D", u: "3C", t: "H", ys: "C"}, {x: "1H", y: "2C", c: "2S", u: "3C", t: "H", ys: "C"}, {x: "1H", y: "2D", c: "X", u: "3D", t: "H", ys: "D"}, {x: "1H", y: "2D", c: "3C", u: "3D", t: "H", ys: "D"}, {x: "1H", y: "2D", c: "2S", u: "3D", t: "H", ys: "D"}, {x: "1H", y: "2S", c: "X", u: "3S", t: "H", ys: "S"}, {x: "1H", y: "2S", c: "3C", u: "3S", t: "H", ys: "S"}, {x: "1H", y: "2S", c: "3D", u: "3S", t: "H", ys: "S"}, {x: "1S", y: "2C", c: "X", u: "3C", t: "S", ys: "C"}, {x: "1S", y: "2C", c: "2D", u: "3C", t: "S", ys: "C"}, {x: "1S", y: "2C", c: "2H", u: "3C", t: "S", ys: "C"}, {x: "1S", y: "2D", c: "X", u: "3D", t: "S", ys: "D"}, {x: "1S", y: "2D", c: "3C", u: "3D", t: "S", ys: "D"}, {x: "1S", y: "2D", c: "2H", u: "3D", t: "S", ys: "D"}, {x: "1S", y: "2H", c: "X", u: "3H", t: "S", ys: "H"}, {x: "1S", y: "2H", c: "3C", u: "3H", t: "S", ys: "H"}, {x: "1S", y: "2H", c: "3D", u: "3H", t: "S", ys: "H"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "3NT"
+  cond: "stop('{ys}')"
+  forcing: SO
+  meaning: "3SA avec l'arrêt"
+  meaning_en: "3NT with the stopper"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.cue.{w}"
+  for: [{x: "1C", y: "1D", c: "1H", u: "2D", t: "C", ys: "D", s: "H", w: "2H"}, {x: "1C", y: "1D", c: "1S", u: "2D", t: "C", ys: "D", s: "S", w: "2S"}, {x: "1C", y: "1H", c: "1S", u: "2H", t: "C", ys: "H", s: "S", w: "2S"}, {x: "1C", y: "1S", c: "2H", u: "2S", t: "C", ys: "S", s: "H", w: "3H"}, {x: "1C", y: "2H", c: "2S", u: "3H", t: "C", ys: "H", s: "S", w: "3S"}, {x: "1C", y: "2S", c: "3H", u: "3S", t: "C", ys: "S", s: "H", w: "4H"}, {x: "1D", y: "1H", c: "1S", u: "2H", t: "D", ys: "H", s: "S", w: "2S"}, {x: "1D", y: "1S", c: "2H", u: "2S", t: "D", ys: "S", s: "H", w: "3H"}, {x: "1D", y: "2C", c: "2H", u: "3C", t: "D", ys: "C", s: "H", w: "3H"}, {x: "1D", y: "2C", c: "2S", u: "3C", t: "D", ys: "C", s: "S", w: "3S"}, {x: "1D", y: "2H", c: "2S", u: "3H", t: "D", ys: "H", s: "S", w: "3S"}, {x: "1D", y: "2S", c: "3H", u: "3S", t: "D", ys: "S", s: "H", w: "4H"}, {x: "1H", y: "2C", c: "2S", u: "3C", t: "H", ys: "C", s: "S", w: "3S"}, {x: "1H", y: "2D", c: "2S", u: "3D", t: "H", ys: "D", s: "S", w: "3S"}, {x: "1S", y: "2C", c: "2H", u: "3C", t: "S", ys: "C", s: "H", w: "3H"}, {x: "1S", y: "2D", c: "2H", u: "3D", t: "S", ys: "D", s: "H", w: "3H"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "{w}"
+  cond: "{s} >= 5"
+  forcing: NF
+  meaning: "Majeure 5e"
+  meaning_en: "Five-card major"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.cue.{w}.4{s}"
+  for: [{x: "1C", y: "1D", c: "1H", u: "2D", t: "C", ys: "D", s: "H", w: "2H"}, {x: "1C", y: "1D", c: "1S", u: "2D", t: "C", ys: "D", s: "S", w: "2S"}, {x: "1C", y: "1H", c: "1S", u: "2H", t: "C", ys: "H", s: "S", w: "2S"}, {x: "1C", y: "1S", c: "2H", u: "2S", t: "C", ys: "S", s: "H", w: "3H"}, {x: "1C", y: "2H", c: "2S", u: "3H", t: "C", ys: "H", s: "S", w: "3S"}, {x: "1D", y: "1H", c: "1S", u: "2H", t: "D", ys: "H", s: "S", w: "2S"}, {x: "1D", y: "1S", c: "2H", u: "2S", t: "D", ys: "S", s: "H", w: "3H"}, {x: "1D", y: "2C", c: "2H", u: "3C", t: "D", ys: "C", s: "H", w: "3H"}, {x: "1D", y: "2C", c: "2S", u: "3C", t: "D", ys: "C", s: "S", w: "3S"}, {x: "1D", y: "2H", c: "2S", u: "3H", t: "D", ys: "H", s: "S", w: "3S"}, {x: "1H", y: "2C", c: "2S", u: "3C", t: "H", ys: "C", s: "S", w: "3S"}, {x: "1H", y: "2D", c: "2S", u: "3D", t: "H", ys: "D", s: "S", w: "3S"}, {x: "1S", y: "2C", c: "2H", u: "3C", t: "S", ys: "C", s: "H", w: "3H"}, {x: "1S", y: "2D", c: "2H", u: "3D", t: "S", ys: "D", s: "H", w: "3H"}]
+  seq: "{x} ({y}) {c} {u} {w}"
+  call: "4{s}"
+  cond: "{s} >= 3"
+  forcing: SO
+  meaning: "Fit 5-3 : manche"
+  meaning_en: "5-3 fit: game"
+  status: infere
+- id: "ouv.{x}.{y}.{c}.f.cue.p{w}"
+  for: [{x: "1C", y: "1D", c: "X", u: "2D", t: "C", ys: "D", w: "3C"}, {x: "1C", y: "1D", c: "1H", u: "2D", t: "C", ys: "D", w: "3C"}, {x: "1C", y: "1D", c: "1S", u: "2D", t: "C", ys: "D", w: "3C"}, {x: "1C", y: "1H", c: "X", u: "2H", t: "C", ys: "H", w: "3C"}, {x: "1C", y: "1H", c: "2D", u: "2H", t: "C", ys: "H", w: "3C"}, {x: "1C", y: "1H", c: "1S", u: "2H", t: "C", ys: "H", w: "3C"}, {x: "1C", y: "1S", c: "X", u: "2S", t: "C", ys: "S", w: "3C"}, {x: "1C", y: "1S", c: "2D", u: "2S", t: "C", ys: "S", w: "3C"}, {x: "1C", y: "1S", c: "2H", u: "2S", t: "C", ys: "S", w: "3C"}, {x: "1C", y: "2H", c: "X", u: "3H", t: "C", ys: "H", w: "4C"}, {x: "1C", y: "2H", c: "3D", u: "3H", t: "C", ys: "H", w: "4C"}, {x: "1C", y: "2H", c: "2S", u: "3H", t: "C", ys: "H", w: "4C"}, {x: "1C", y: "2S", c: "X", u: "3S", t: "C", ys: "S", w: "4C"}, {x: "1C", y: "2S", c: "3D", u: "3S", t: "C", ys: "S", w: "4C"}, {x: "1C", y: "2S", c: "3H", u: "3S", t: "C", ys: "S", w: "4C"}, {x: "1D", y: "1H", c: "X", u: "2H", t: "D", ys: "H", w: "3D"}, {x: "1D", y: "1H", c: "2C", u: "2H", t: "D", ys: "H", w: "3D"}, {x: "1D", y: "1H", c: "1S", u: "2H", t: "D", ys: "H", w: "3D"}, {x: "1D", y: "1S", c: "X", u: "2S", t: "D", ys: "S", w: "3D"}, {x: "1D", y: "1S", c: "2C", u: "2S", t: "D", ys: "S", w: "3D"}, {x: "1D", y: "1S", c: "2H", u: "2S", t: "D", ys: "S", w: "3D"}, {x: "1D", y: "2C", c: "X", u: "3C", t: "D", ys: "C", w: "3D"}, {x: "1D", y: "2C", c: "2H", u: "3C", t: "D", ys: "C", w: "3D"}, {x: "1D", y: "2C", c: "2S", u: "3C", t: "D", ys: "C", w: "3D"}, {x: "1D", y: "2H", c: "X", u: "3H", t: "D", ys: "H", w: "4D"}, {x: "1D", y: "2H", c: "3C", u: "3H", t: "D", ys: "H", w: "4D"}, {x: "1D", y: "2H", c: "2S", u: "3H", t: "D", ys: "H", w: "4D"}, {x: "1D", y: "2S", c: "X", u: "3S", t: "D", ys: "S", w: "4D"}, {x: "1D", y: "2S", c: "3C", u: "3S", t: "D", ys: "S", w: "4D"}, {x: "1D", y: "2S", c: "3H", u: "3S", t: "D", ys: "S", w: "4D"}, {x: "1H", y: "1S", c: "X", u: "2S", t: "H", ys: "S", w: "3H"}, {x: "1H", y: "1S", c: "2C", u: "2S", t: "H", ys: "S", w: "3H"}, {x: "1H", y: "1S", c: "2D", u: "2S", t: "H", ys: "S", w: "3H"}, {x: "1H", y: "2C", c: "X", u: "3C", t: "H", ys: "C", w: "3H"}, {x: "1H", y: "2C", c: "2D", u: "3C", t: "H", ys: "C", w: "3H"}, {x: "1H", y: "2C", c: "2S", u: "3C", t: "H", ys: "C", w: "3H"}, {x: "1H", y: "2D", c: "X", u: "3D", t: "H", ys: "D", w: "3H"}, {x: "1H", y: "2D", c: "3C", u: "3D", t: "H", ys: "D", w: "3H"}, {x: "1H", y: "2D", c: "2S", u: "3D", t: "H", ys: "D", w: "3H"}, {x: "1H", y: "2S", c: "X", u: "3S", t: "H", ys: "S", w: "4H"}, {x: "1H", y: "2S", c: "3C", u: "3S", t: "H", ys: "S", w: "4H"}, {x: "1H", y: "2S", c: "3D", u: "3S", t: "H", ys: "S", w: "4H"}, {x: "1S", y: "2C", c: "X", u: "3C", t: "S", ys: "C", w: "3S"}, {x: "1S", y: "2C", c: "2D", u: "3C", t: "S", ys: "C", w: "3S"}, {x: "1S", y: "2C", c: "2H", u: "3C", t: "S", ys: "C", w: "3S"}, {x: "1S", y: "2D", c: "X", u: "3D", t: "S", ys: "D", w: "3S"}, {x: "1S", y: "2D", c: "3C", u: "3D", t: "S", ys: "D", w: "3S"}, {x: "1S", y: "2D", c: "2H", u: "3D", t: "S", ys: "D", w: "3S"}, {x: "1S", y: "2H", c: "X", u: "3H", t: "S", ys: "H", w: "3S"}, {x: "1S", y: "2H", c: "3C", u: "3H", t: "S", ys: "H", w: "3S"}, {x: "1S", y: "2H", c: "3D", u: "3H", t: "S", ys: "H", w: "3S"}]
+  seq: "{x} ({y}) {c} {u}"
+  call: "{w}"
+  cond: "true"
+  forcing: NF
+  meaning: "Sans l'arrêt : retour à la couleur d'ouverture"
+  meaning_en: "No stopper: back to the opening suit"
+  status: infere
 # --- l'ouvreur répond au contre Spoutnik, puis le répondant conclut
 # en: opener answers the Sputnik double, then responder concludes
 - id: "ouv.{x}.{y}.X.{M}"

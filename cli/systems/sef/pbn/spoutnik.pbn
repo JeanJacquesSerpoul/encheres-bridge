@@ -16,8 +16,8 @@
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 13H. | 1C opening: 5 clubs, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 14H. | Negative double: 4 hearts and 14 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass 4H {Fit 4-4 et 14H : manche. | 4-4 fit and 14 HCP: game.} Pass
-Pass Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 2-4-2-5. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 2-4-2-5.} Pass 4H {Accepte l'invitation. Ici 14H (14 HL), 3-4-4-2. | Accepts the invitation. Here 14 HCP (14 HL), 3-4-4-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-4-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 2-4-2-5.} Pass
 
 [Event "Entrainement Spoutnik - Donne 2"]
 [Board "2"]
@@ -34,8 +34,8 @@ Pass Pass
 [Result ""]
 [Auction "S"]
 1D {Ouverture de 1K : 5 cartes a Carreau, 14H. | 1D opening: 5 diamonds, 14 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 14H. | Negative double: 4 hearts and 14 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass 4H {Fit 4-4 et 14H : manche. | 4-4 fit and 14 HCP: game.} Pass
-Pass Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 14H (15 HL), 2-4-5-2. | The 4-card major the double showed, strong: jump. Here 14 HCP (15 HL), 2-4-5-2.} Pass 4H {Accepte l'invitation. Ici 14H (14 HL), 3-4-2-4. | Accepts the invitation. Here 14 HCP (14 HL), 3-4-2-4.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 2-4-5-2. | Final contract reached (default). Here 14 HCP (15 HL), 2-4-5-2.} Pass
 
 [Event "Entrainement Spoutnik - Donne 3"]
 [Board "3"]
@@ -52,8 +52,8 @@ Pass Pass
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 14H. | 1C opening: 5 clubs, 14 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 13H. | Negative double: 4 hearts and 13 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass 4H {Fit 4-4 et 13H : manche. | 4-4 fit and 13 HCP: game.} Pass
-Pass Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 14H (15 HL), 2-4-2-5. | The 4-card major the double showed, strong: jump. Here 14 HCP (15 HL), 2-4-2-5.} Pass 4H {Accepte l'invitation. Ici 13H (13 HL), 3-4-4-2. | Accepts the invitation. Here 13 HCP (13 HL), 3-4-4-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (15 HL), 2-4-2-5. | Final contract reached (default). Here 14 HCP (15 HL), 2-4-2-5.} Pass
 
 [Event "Entrainement Spoutnik - Donne 4"]
 [Board "4"]
@@ -88,8 +88,8 @@ Pass Pass
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 13H. | 1C opening: 5 clubs, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 12H. | Negative double: 4 hearts and 12 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass 4H {Fit 4-4 et 12H : manche. | 4-4 fit and 12 HCP: game.} Pass
-Pass Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 2-4-2-5. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 2-4-2-5.} Pass 4H {Accepte l'invitation. Ici 12H (12 HL), 3-4-3-3. | Accepts the invitation. Here 12 HCP (12 HL), 3-4-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-4-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 2-4-2-5.} Pass
 
 [Event "Entrainement Spoutnik - Donne 6"]
 [Board "6"]
@@ -120,12 +120,12 @@ Pass Pass
 [Deal "S:63.AK85.J4.KQ973 AJT54.T7.Q972.A5 K92.QJ64.A85.J62 Q87.932.KT63.T84"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "3H"]
+[Contract "4H"]
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 13H. | 1C opening: 5 clubs, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 11H. | Negative double: 4 hearts and 11 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass 3H {Fit 4-4 et 11H : invitation. | 4-4 fit and 11 HCP: invitation.} Pass
-Pass {Minimum : passe. | Minimum: pass.} Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 2-4-2-5. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 2-4-2-5.} Pass 4H {Accepte l'invitation. Ici 11H (11 HL), 3-4-3-3. | Accepts the invitation. Here 11 HCP (11 HL), 3-4-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-4-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 2-4-2-5.} Pass
 
 [Event "Entrainement Spoutnik - Donne 8"]
 [Board "8"]
@@ -138,12 +138,12 @@ Pass {Minimum : passe. | Minimum: pass.} Pass
 [Deal "S:7.KJ73.AQ985.K64 KQJT52.A6.J3.983 A63.Q984.K72.QT5 984.T52.T64.AJ72"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "3H"]
+[Contract "4H"]
 [Result ""]
 [Auction "S"]
 1D {Ouverture de 1K : 5 cartes a Carreau, 13H. | 1D opening: 5 diamonds, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 11H. | Negative double: 4 hearts and 11 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass 3H {Fit 4-4 et 11H : invitation. | 4-4 fit and 11 HCP: invitation.} Pass
-Pass {Minimum : passe. | Minimum: pass.} Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 1-4-5-3. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 1-4-5-3.} Pass 4H {Accepte l'invitation. Ici 11H (11 HL), 3-4-3-3. | Accepts the invitation. Here 11 HCP (11 HL), 3-4-3-3.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 1-4-5-3. | Final contract reached (default). Here 13 HCP (14 HL), 1-4-5-3.} Pass
 
 [Event "Entrainement Spoutnik - Donne 9"]
 [Board "9"]
@@ -174,11 +174,11 @@ Pass {Minimum : passe. | Minimum: pass.} Pass
 [Deal "S:K5.Q832.AKJ73.64 AQJ93.A974..KT75 874.KJ65.Q92.Q83 T62.T.T8654.AJ92"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "3H"]
 [Result ""]
 [Auction "S"]
 1D {Ouverture de 1K : 5 cartes a Carreau, 13H. | 1D opening: 5 diamonds, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 8H. | Negative double: 4 hearts and 8 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass Pass {8H, pas de manche : passe. | 8 HCP, no game: pass.} Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 2-4-5-2. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 2-4-5-2.} Pass Pass Pass
 
 [Event "Entrainement Spoutnik - Donne 11"]
 [Board "11"]
@@ -191,11 +191,11 @@ Pass {Minimum : passe. | Minimum: pass.} Pass
 [Deal "S:A6.J974.K3.AQ852 KQJ872.KT63.AT2. 953.AQ82.J75.J64 T4.5.Q9864.KT973"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "3H"]
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 14H. | 1C opening: 5 clubs, 14 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 8H. | Negative double: 4 hearts and 8 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass Pass {8H, pas de manche : passe. | 8 HCP, no game: pass.} Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 14H (15 HL), 2-4-2-5. | The 4-card major the double showed, strong: jump. Here 14 HCP (15 HL), 2-4-2-5.} Pass Pass Pass
 
 [Event "Entrainement Spoutnik - Donne 12"]
 [Board "12"]
@@ -225,11 +225,12 @@ Pass {Minimum : passe. | Minimum: pass.} Pass
 [Deal "S:75.KQ84.A6.KJ932 AQ832.T6.KJ74.A4 K94.J752.Q853.Q7 JT6.A93.T92.T865"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "4H"]
 [Result ""]
 [Auction "S"]
 1C {Ouverture de 1T : 5 cartes a Trefle, 13H. | 1C opening: 5 clubs, 13 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 8H. | Negative double: 4 hearts and 8 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass Pass {8H, pas de manche : passe. | 8 HCP, no game: pass.} Pass
+3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 2-4-2-5. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 2-4-2-5.} Pass 4H {Accepte l'invitation. Ici 8H (8 HL), 3-4-4-2. | Accepts the invitation. Here 8 HCP (8 HL), 3-4-4-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-4-2-5. | Final contract reached (default). Here 13 HCP (14 HL), 2-4-2-5.} Pass
 
 [Event "Entrainement Spoutnik - Donne 14"]
 [Board "14"]
@@ -242,11 +243,11 @@ Pass {Minimum : passe. | Minimum: pass.} Pass
 [Deal "S:A4.Q963.AQ852.K7 KQT75.K8.K4.JT96 963.AJ74.J73.Q82 J82.T52.T96.A543"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "4H"]
 [Result ""]
 [Auction "S"]
 1D {Ouverture de 1K : 5 cartes a Carreau, 15H. | 1D opening: 5 diamonds, 15 HCP.} 1S {Intervention adverse a 1P. | Opponent overcalls 1S.} X {Spoutnik : 4 Coeurs et 8H. | Negative double: 4 hearts and 8 HCP.} Pass
-2H {4 cartes a Coeur : fit avec le contre. | 4 hearts: fit with the double.} Pass Pass {8H, pas de manche : passe. | 8 HCP, no game: pass.} Pass
+4H {Majeure 4e promise par le contre, très fort : manche. Ici 15H (16 HL), 2-4-5-2. | The 4-card major the double showed, very strong: game. Here 15 HCP (16 HL), 2-4-5-2.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 3-4-3-3. | Final contract reached (default). Here 8 HCP (8 HL), 3-4-3-3.} Pass
 
 [Event "Entrainement Spoutnik - Donne 15"]
 [Board "15"]
@@ -471,13 +472,12 @@ Pass {Passe : 2C est une conclusion. | Pass: 2H is a sign-off.} Pass
 [Vulnerable "EW"]
 [Deal "N:963.KJ864.A52.T4 J72.975.QJT73.52 K8.AT3.K9.KQJ876 AQT54.Q2.864.A93"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2H"]
+[Declarer "S"]
+[Contract "3C"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 16H (18 HL), 2-3-2-6. | Longest minor (3-3: 1♣). Here 16 HCP (18 HL), 2-3-2-6.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (13 HL), 5-2-3-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (13 HL), 5-2-3-3.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (repetes ensuite). Ici 8H (9 HL), 3-5-3-2. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (9 HL), 3-5-3-2.} Pass
-2C {Repete sa couleur. Ici 16H (18 HL), 2-3-2-6. | Rebids his suit. Here 16 HCP (18 HL), 2-3-2-6.} Pass 2H {Repete les coeurs : 5-6 cartes, 10 H max. Ici 8H (9 HL), 3-5-3-2. | Rebids the hearts: 5-6 cards, 10 HCP max. Here 8 HCP (9 HL), 3-5-3-2.} Pass
-Pass Pass
+3C {Couleur 6e, fort : saut. Ici 16H (18 HL), 2-3-2-6. | Six-card suit, strong: jump. Here 16 HCP (18 HL), 2-3-2-6.} Pass Pass Pass
 
 [Event "Entrainement Spoutnik - Donne 28"]
 [Board "28"]
@@ -580,11 +580,12 @@ Pass {Passe : 2C est une conclusion. | Pass: 2H is a sign-off.} Pass
 [Deal "N:T63.QJ72.K84.Q63 72.T965.AJT2.954 8.AK4.Q953.AKJ72 AKQJ954.83.76.T8"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2C"]
+[Contract "3C"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 17H (18 HL), 1-3-4-5. | Longest minor (3-3: 1♣). Here 17 HCP (18 HL), 1-3-4-5.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 10H (13 HL), 7-2-2-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 10 HCP (13 HL), 7-2-2-2.} X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (repetes ensuite). Ici 8H (8 HL), 3-4-3-3. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-3-3.} Pass
-2C {Repete sa couleur. Ici 17H (18 HL), 1-3-4-5. | Rebids his suit. Here 17 HCP (18 HL), 1-3-4-5.} Pass Pass Pass
+2D {Bicolore cher : 17+ H, forcing. Ici 17H (18 HL), 1-3-4-5. | Reverse: 17+ HCP, forcing. Here 17 HCP (18 HL), 1-3-4-5.} Pass 3C {Retour à la première couleur. Ici 8H (8 HL), 3-4-3-3. | Preference for the first suit. Here 8 HCP (8 HL), 3-4-3-3.} Pass
+Pass Pass
 
 [Event "Entrainement Spoutnik - Donne 34"]
 [Board "34"]
@@ -998,12 +999,12 @@ Pass {Contrat final atteint (défaut). Ici 10H (9 HL), 3-1-6-3. | Final contract
 [Deal "N:AT5.9832.53.KJT4 3.T5.AT874.Q9732 Q6.AJ64.KQJ62.85 KJ98742.KQ7.9.A6"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "4H"]
 [Result ""]
 [Auction "N"]
 Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (14 HL), 2-4-5-2. | Longest minor (4-4: 1♦). Here 13 HCP (14 HL), 2-4-5-2.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (16 HL), 7-3-1-2. | Overcall: 5 cards and opening values. Here 13 HCP (16 HL), 7-3-1-2.}
-X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-4-2-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-2-4.} Pass 2H {Majeure 4e promise par le contre. Ici 13H (14 HL), 2-4-5-2. | The 4-card major the double showed. Here 13 HCP (14 HL), 2-4-5-2.} Pass
-Pass {Minimum : passe. Ici 8H (8 HL), 3-4-2-4. | Minimum: pass. Here 8 HCP (8 HL), 3-4-2-4.} Pass
+X {Spoutnik : 4♥ et 8+ H, ou 5-6♥ et 10 H max (répétés ensuite). Ici 8H (8 HL), 3-4-2-4. | Sputnik: 4♥ and 8+ HCP, or 5-6♥ and 10 HCP max (rebid next). Here 8 HCP (8 HL), 3-4-2-4.} Pass 3H {Majeure 4e promise par le contre, fort : saut. Ici 13H (14 HL), 2-4-5-2. | The 4-card major the double showed, strong: jump. Here 13 HCP (14 HL), 2-4-5-2.} Pass
+4H {Accepte l'invitation. Ici 8H (8 HL), 3-4-2-4. | Accepts the invitation. Here 8 HCP (8 HL), 3-4-2-4.} Pass Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 2-4-5-2. | Final contract reached (default). Here 13 HCP (14 HL), 2-4-5-2.} Pass
 
 [Event "Entrainement Spoutnik - Donne 58"]
 [Board "58"]

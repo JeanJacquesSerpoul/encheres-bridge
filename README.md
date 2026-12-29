@@ -471,7 +471,7 @@ Les tests confrontent le moteur Go à la **référence Python** de [tools/python
 
 | Test | Ce qu'il vérifie |
 |---|---|
-| [rules_test.go](engine/rules_test.go) | pour chaque système, l'expansion de ses règles est identique à `rules.json` (plus de 4 000 règles pour le SEF) ; les cas de `tests.json` (9 889 pour le SEF : caractéristiques de la main, règle choisie) passent tous. Ces fichiers sont dans [testdata/systems/](engine/testdata/systems/) |
+| [rules_test.go](engine/rules_test.go) | pour chaque système, l'expansion de ses règles est identique à `rules.json` (plus de 5 000 règles pour le SEF) ; les cas de `tests.json` (9 889 pour le SEF : caractéristiques de la main, règle choisie) passent tous. Ces fichiers sont dans [testdata/systems/](engine/testdata/systems/) |
 | [golden_test.go](engine/golden_test.go) | 315 donnes enchéries par `pbn_auction.py` — les quatre mains, donc la compétition, la légalité et la fin de l'enchère — sont reproduites enchère par enchère, règle et commentaire compris, pour chaque système (`testdata/systems/<id>/golden.json`, régénéré par `tools/python_tools/gen_golden.py`) |
 | [expr_test.go](engine/expr_test.go) | le langage des conditions, avec la sémantique Python (comparaisons chaînées, booléens comptés 0/1, `in`), et ce qu'il refuse |
 | [api_test.go](engine/api_test.go) | le JSON rendu à la page, les erreurs, le chargement des règles (absentes, invalides), la trace |

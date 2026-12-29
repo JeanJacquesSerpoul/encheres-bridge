@@ -70,6 +70,18 @@ func TestResponderRebidsInCompetition(t *testing.T) {
 		"refuse l'invitation":   {"Q4.K52.Q76.AJ765", "1C (1D) 1S 2C 2NT", ""},
 		"accepte l'invitation":  {"Q4.K52.Q76.AKJ65", "1C (1D) 1S 2C 2NT", "3NT"},
 		"après le contre : 3SA": {"K76.K65.AQ95.J72", "1D (1H) X 2D", "3NT"},
+		// redemandes fortes de l'ouvreur et leurs suites
+		"ouvreur : fit minimum":     {"KJ76.A65.75.AJ72", "1C (1D) 1S", "2S"},
+		"ouvreur : fit fort":        {"KQ76.A65.72.AQJ7", "1C (1D) 1S", "3S"},
+		"ouvreur : fit très fort":   {"AKQ7.A65.7.AKJ72", "1C (1D) 1S", "4S"},
+		"ouvreur : 18-19 H":         {"K7.AQ5.KQ7.AJ762", "1C (1D) 1S", "2NT"},
+		"ouvreur : couleur 6e":      {"K7.AQ5.72.AKJ762", "1C (1D) 1S", "3C"},
+		"ouvreur : bicolore cher":   {"K7.AKJ5.7.AQJ762", "1C (1D) 1S", "2H"},
+		"ouvreur : cue-bid":         {"AQ7.AKJ.752.AQJ7", "1C (1D) 1S", "2D"},
+		"ouvreur : après le contre": {"72.AQ65.AKQ72.K7", "1D (1S) X", "4H"},
+		"répondant : ♥ 6e":          {"72.KQ7652.953.K7", "1C (1S) X 3C", "4H"},
+		"répondant : manche à SA":   {"QJ76.K65.9532.72", "1C (1D) 1S 2NT", "3NT"},
+		"répondant : minimum":       {"QJ76.965.9532.72", "1C (1D) 1S 3S", ""},
 	} {
 		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
 		r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, "")

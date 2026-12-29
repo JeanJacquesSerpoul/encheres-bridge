@@ -101,11 +101,11 @@ Pass {Minimum. Ici 13H (13 HL), 2-4-4-3. | Minimum. Here 13 HCP (13 HL), 2-4-4-3
 [Deal "S:J4.AQ74.J7.KJT42 AT6.KT86.KQ86.93 KQ98732.32.93.Q8 5.J95.AT542.A765"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4S"]
+[Contract "3S"]
 [Result ""]
 [Auction "S"]
-1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (13 HL), 2-4-2-5. | Longest minor (3-3: 1♣). Here 12 HCP (13 HL), 2-4-2-5.} Pass 4S {Naturel, 7-8 cartes, semi-barrage, 10 H max. Ici 7H (10 HL), 7-2-2-2. | Natural, 7-8 cards, semi-preempt, 10 HCP max. Here 7 HCP (10 HL), 7-2-2-2.} Pass
-Pass {Contrat final atteint (defaut). Ici 12H (13 HL), 2-4-2-5. | Final contract reached (default). Here 12 HCP (13 HL), 2-4-2-5.} Pass
+1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (13 HL), 2-4-2-5. | Longest minor (3-3: 1♣). Here 12 HCP (13 HL), 2-4-2-5.} Pass 3S {Barrage : 7 cartes avec 2 gros honneurs. Ici 7H (10 HL), 7-2-2-2. | Preempt: 7 cards with 2 high honors. Here 7 HCP (10 HL), 7-2-2-2.} Pass
+Pass {Passe sur le barrage. Ici 12H (13 HL), 2-4-2-5. | Pass over the preempt. Here 12 HCP (13 HL), 2-4-2-5.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 7"]
 [Board "7"]
@@ -1636,13 +1636,13 @@ Pass {Contrat final atteint (défaut). Ici 12H (12 HL), 3-3-2-5. | Final contrac
 [Vulnerable "All"]
 [Deal "N:A.T95.KJ543.AQ42 98.QJ863.QT82.K6 KJ542.A72.A97.83 QT763.K4.6.JT975"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2D"]
+[Declarer "S"]
+[Contract "3NT"]
 [Result ""]
 [Auction "N"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 1-3-5-4. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 1-3-5-4.} Pass 1S {4+ piques, 5+ H. Ici 12H (13 HL), 5-3-3-2. | 4+ spades, 5+ HCP. Here 12 HCP (13 HL), 5-3-3-2.} Pass
-2C {Bicolore ♦/♣. Ici 14H (14 HL), 1-3-5-4. | ♦/♣ two-suiter. Here 14 HCP (14 HL), 1-3-5-4.} Pass 2D {Préférence pour la première couleur. Ici 12H (13 HL), 5-3-3-2. | Preference for the first suit. Here 12 HCP (13 HL), 5-3-3-2.} Pass
-Pass {Minimum : passe. Ici 14H (14 HL), 1-3-5-4. | Minimum: pass. Here 14 HCP (14 HL), 1-3-5-4.} Pass
+2C {Bicolore ♦/♣. Ici 14H (14 HL), 1-3-5-4. | ♦/♣ two-suiter. Here 14 HCP (14 HL), 1-3-5-4.} Pass 3NT {Manche à SA : 12+ HL et l'arrêt dans la 4e couleur. Ici 12H (13 HL), 5-3-3-2. | Game in notrump: 12+ HL and a stopper in the fourth suit. Here 12 HCP (13 HL), 5-3-3-2.} Pass
+Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 1-3-5-4. | Final contract reached (default). Here 14 HCP (14 HL), 1-3-5-4.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 94"]
 [Board "94"]
@@ -2357,13 +2357,13 @@ Pass
 [Vulnerable "NS"]
 [Deal "N:J85.T653.KQ7.T83 A4.A.T9532.AJ952 9763.QJ974.A6.Q6 KQT2.K82.J84.K74"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "2D"]
+[Declarer "W"]
+[Contract "3NT"]
 [Result ""]
 [Auction "N"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 2-1-5-5. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 2-1-5-5.} Pass 1S {4+ piques, 5+ H. Ici 12H (12 HL), 4-3-3-3. | 4+ spades, 5+ HCP. Here 12 HCP (12 HL), 4-3-3-3.}
-Pass 2C {Bicolore ♦/♣. Ici 13H (13 HL), 2-1-5-5. | ♦/♣ two-suiter. Here 13 HCP (13 HL), 2-1-5-5.} Pass 2D {Préférence pour la première couleur. Ici 12H (12 HL), 4-3-3-3. | Preference for the first suit. Here 12 HCP (12 HL), 4-3-3-3.}
-Pass Pass {Minimum : passe. Ici 13H (13 HL), 2-1-5-5. | Minimum: pass. Here 13 HCP (13 HL), 2-1-5-5.} Pass
+Pass 2C {Bicolore ♦/♣. Ici 13H (13 HL), 2-1-5-5. | ♦/♣ two-suiter. Here 13 HCP (13 HL), 2-1-5-5.} Pass 3NT {Manche à SA : 12+ HL et l'arrêt dans la 4e couleur. Ici 12H (12 HL), 4-3-3-3. | Game in notrump: 12+ HL and a stopper in the fourth suit. Here 12 HCP (12 HL), 4-3-3-3.}
+Pass Pass {Contrat final atteint (défaut). Ici 13H (13 HL), 2-1-5-5. | Final contract reached (default). Here 13 HCP (13 HL), 2-1-5-5.} Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 134"]
 [Board "134"]
@@ -12775,8 +12775,9 @@ Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 2-4-4-3. | Final contrac
 [Contract "4S"]
 [Result ""]
 [Auction "E"]
-Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 1-4-5-3. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 1-4-5-3.} Pass 4S {Naturel, 7-8 cartes, semi-barrage, 10 H max. Ici 8H (11 HL), 7-1-2-3. | Natural, 7-8 cards, semi-preempt, 10 HCP max. Here 8 HCP (11 HL), 7-1-2-3.}
-Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 1-4-5-3. | Final contract reached (default). Here 14 HCP (14 HL), 1-4-5-3.} Pass
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 1-4-5-3. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 1-4-5-3.} Pass 3S {Barrage : 7 cartes avec 2 gros honneurs. Ici 8H (11 HL), 7-1-2-3. | Preempt: 7 cards with 2 high honors. Here 8 HCP (11 HL), 7-1-2-3.}
+Pass 4S {Manche face au barrage (7 cartes, 2 gros honneurs). Ici 14H (14 HL), 1-4-5-3. | Game opposite the preempt (7 cards, 2 high honors). Here 14 HCP (14 HL), 1-4-5-3.} Pass Pass {Contrat final atteint (défaut). Ici 8H (11 HL), 7-1-2-3. | Final contract reached (default). Here 8 HCP (11 HL), 7-1-2-3.}
+Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 711"]
 [Board "711"]
@@ -14188,8 +14189,9 @@ Pass {Minimum. Ici 14H (14 HL), 1-4-5-3. | Minimum. Here 14 HCP (14 HL), 1-4-5-3
 [Contract "4S"]
 [Result ""]
 [Auction "W"]
-Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 2-3-4-4.} Pass 4S {Naturel, 7-8 cartes, semi-barrage, 10 H max. Ici 6H (9 HL), 7-3-1-2. | Natural, 7-8 cards, semi-preempt, 10 HCP max. Here 6 HCP (9 HL), 7-3-1-2.}
-Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 2-3-4-4. | Final contract reached (default). Here 14 HCP (14 HL), 2-3-4-4.} Pass
+Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 14H (14 HL), 2-3-4-4. | Longest minor (4-4: 1♦). Here 14 HCP (14 HL), 2-3-4-4.} Pass 3S {Barrage : 7 cartes avec 2 gros honneurs. Ici 6H (9 HL), 7-3-1-2. | Preempt: 7 cards with 2 high honors. Here 6 HCP (9 HL), 7-3-1-2.}
+Pass 4S {Manche face au barrage (7 cartes, 2 gros honneurs). Ici 14H (14 HL), 2-3-4-4. | Game opposite the preempt (7 cards, 2 high honors). Here 14 HCP (14 HL), 2-3-4-4.} Pass Pass {Contrat final atteint (défaut). Ici 6H (9 HL), 7-3-1-2. | Final contract reached (default). Here 6 HCP (9 HL), 7-3-1-2.}
+Pass
 
 [Event "Entrainement Reponses sur une ouverture mineure - Donne 789"]
 [Board "789"]

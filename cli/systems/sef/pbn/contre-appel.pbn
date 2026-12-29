@@ -902,12 +902,13 @@ Pass Pass
 [Vulnerable "All"]
 [Deal "W:QT54.KQT42.KJ.AT AJ9763.A5.AQ.K93 K82.987.7543.J62 .J63.T9862.Q8754"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2D"]
+[Declarer "N"]
+[Contract "2S"]
 [Result ""]
 [Auction "W"]
 1H {5+ cœurs, 12+ H. Ici 15H (15 HL), 4-5-2-2. | 5+ hearts, 12+ HCP. Here 15 HCP (15 HL), 4-5-2-2.} X {Contre « toutes distributions » : 18 H et plus. Ici 18H (19 HL), 6-2-2-3. | Strong double: 18+ HCP, any shape. Here 18 HCP (19 HL), 6-2-2-3.} Pass {Passe (réponses naturelles non codées). Ici 4H (4 HL), 3-3-4-3. | Pass (natural answers not coded). Here 4 HCP (4 HL), 3-3-4-3.} 2D {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 3H (3 HL), 0-3-5-5. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 3 HCP (3 HL), 0-3-5-5.}
-Pass Pass Pass
+Pass 2S {Contre puis couleur : 18+ H, 5+ cartes. Ici 18H (19 HL), 6-2-2-3. | Double then a suit: 18+ HCP, 5+ cards. Here 18 HCP (19 HL), 6-2-2-3.} Pass Pass
+Pass
 
 [Event "Entrainement Contre d'appel - Donne 53"]
 [Board "53"]
@@ -936,13 +937,13 @@ Pass Pass Pass
 [Vulnerable "EW"]
 [Deal "E:QJ3.QT76.J632.83 9765.9.T7.KT9762 KT842.J43.AK9.J5 A.AK852.Q854.AQ4"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2C"]
+[Declarer "N"]
+[Contract "2H"]
 [Result ""]
 [Auction "E"]
 Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 12H (12 HL), 5-3-3-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 12 HCP (12 HL), 5-3-3-2.} X {Contre « toutes distributions » : 18 H et plus. Ici 19H (19 HL), 1-5-4-3. | Strong double: 18+ HCP, any shape. Here 19 HCP (19 HL), 1-5-4-3.}
-Pass {Passe (réponses naturelles non codées). Ici 6H (6 HL), 3-4-4-2. | Pass (natural answers not coded). Here 6 HCP (6 HL), 3-4-4-2.} 2C {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 3H (3 HL), 4-1-2-6. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 3 HCP (3 HL), 4-1-2-6.} Pass Pass
-Pass
+Pass {Passe (réponses naturelles non codées). Ici 6H (6 HL), 3-4-4-2. | Pass (natural answers not coded). Here 6 HCP (6 HL), 3-4-4-2.} 2C {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 3H (3 HL), 4-1-2-6. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 3 HCP (3 HL), 4-1-2-6.} Pass 2H {Contre puis couleur : 18+ H, 5+ cartes. Ici 19H (19 HL), 1-5-4-3. | Double then a suit: 18+ HCP, 5+ cards. Here 19 HCP (19 HL), 1-5-4-3.}
+Pass Pass Pass
 
 [Event "Entrainement Contre d'appel - Donne 55"]
 [Board "55"]
@@ -971,12 +972,13 @@ Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (15 HL), 4-3-1-5. | Longes
 [Vulnerable "None"]
 [Deal "W:JT973.AT97.T86.2 Q82.Q52.Q2.AQ843 AK.K3.AKJ743.K65 654.J864.95.JT97"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "1S"]
+[Declarer "E"]
+[Contract "3NT"]
 [Result ""]
 [Auction "W"]
 Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (13 HL), 3-3-2-5. | Longest minor (3-3: 1♣). Here 12 HCP (13 HL), 3-3-2-5.} X {Contre « toutes distributions » : 18 H et plus. Ici 21H (22 HL), 2-2-6-3. | Strong double: 18+ HCP, any shape. Here 21 HCP (22 HL), 2-2-6-3.} Pass {Passe. Ici 2H (2 HL), 3-4-2-4. | Pass. Here 2 HCP (2 HL), 3-4-2-4.}
-1S {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 5H (5 HL), 5-4-3-1. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 5 HCP (5 HL), 5-4-3-1.} Pass Pass Pass
+1S {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 5H (5 HL), 5-4-3-1. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 5 HCP (5 HL), 5-4-3-1.} Pass 3NT {Contreur très fort : 20+ H, régulier, arrêt. Ici 21H (22 HL), 2-2-6-3. | Very strong doubler: 20+ HCP, balanced, stopper. Here 21 HCP (22 HL), 2-2-6-3.} Pass
+Pass Pass
 
 [Event "Entrainement Contre d'appel - Donne 57"]
 [Board "57"]
@@ -1006,12 +1008,13 @@ Pass
 [Vulnerable "All"]
 [Deal "E:KJ6.543.KJ3.A754 AQ42.AQ.AQ97.KQ8 98753.98762.T.96 T.KJT.86542.JT32"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "1D"]
+[Declarer "S"]
+[Contract "3NT"]
 [Result ""]
 [Auction "E"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 12H (12 HL), 3-3-3-4. | Longest minor (3-3: 1♣). Here 12 HCP (12 HL), 3-3-3-4.} X {Contre « toutes distributions » : 18 H et plus. Ici 23H (22 HL), 4-2-4-3. | Strong double: 18+ HCP, any shape. Here 23 HCP (22 HL), 4-2-4-3.} Pass {Passe. Ici 0H (0 HL), 5-5-1-2. | Pass. Here 0 HCP (0 HL), 5-5-1-2.} 1D {Réponse obligatoire au contre : couleur 4e au moins, sans saut, la majeure d'abord. Ici 5H (5 HL), 1-3-5-4. | Compulsory answer to the double: a suit of at least 4 cards, no jump, the major first. Here 5 HCP (5 HL), 1-3-5-4.}
-Pass Pass Pass
+Pass 3NT {Contreur très fort : 20+ H, régulier, arrêt. Ici 23H (22 HL), 4-2-4-3. | Very strong doubler: 20+ HCP, balanced, stopper. Here 23 HCP (22 HL), 4-2-4-3.} Pass Pass
+Pass
 
 [Event "Entrainement Contre d'appel - Donne 59"]
 [Board "59"]

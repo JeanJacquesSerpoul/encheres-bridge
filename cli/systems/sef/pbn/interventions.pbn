@@ -290,12 +290,13 @@ Pass Pass Pass
 [Vulnerable "None"]
 [Deal "W:AQ63.J9.A94.AK75 KJ974.A3.K852.J6 T5.T87642.T6.QT3 82.KQ5.QJ73.9842"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "1S"]
+[Declarer "E"]
+[Contract "2H"]
 [Result ""]
 [Auction "W"]
 1C {Ouverture adverse de 1T. | Opponent opens 1C.} 1S {Intervention avec la valeur d'une ouverture (12H), couleur 5e moyenne. | Overcall on opening values (12 HCP), a modest five-card suit.} Pass Pass {8H, pas de fit ni de manche : passe. | 8 HCP, no fit and no game: pass.}
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (18 HL), 4-2-3-4. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (18 HL), 4-2-3-4.} Pass 2H {Réponse au contre : majeure 4e. Ici 2H (2 HL), 2-6-2-3. | Answer to the double: 4-card major. Here 2 HCP (2 HL), 2-6-2-3.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 18"]
 [Board "18"]
@@ -307,12 +308,13 @@ Pass
 [Vulnerable "NS"]
 [Deal "W:K53.A8.AKT6.AJ95 AQT86.J5.743.K82 J942.QT74.Q9.763 7.K9632.J852.QT4"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "1S"]
+[Declarer "E"]
+[Contract "2H"]
 [Result ""]
 [Auction "W"]
 1D {Ouverture adverse de 1K. | Opponent opens 1D.} 1S {Intervention : 5 cartes a Pique (AQT86), 11 HL. | Overcall: 5 spades (AQT86), 11 HL.} Pass Pass {6H, pas de fit ni de manche : passe. | 6 HCP, no fit and no game: pass.}
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (19 HL), 3-2-4-4. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (19 HL), 3-2-4-4.} Pass 2H {Réponse au contre : majeure 4e. Ici 5H (5 HL), 4-4-2-3. | Answer to the double: 4-card major. Here 5 HCP (5 HL), 4-4-2-3.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 19"]
 [Board "19"]
@@ -324,12 +326,13 @@ Pass
 [Vulnerable "EW"]
 [Deal "W:A.AT862.QT5.AKQ9 KQJ86.94.A72.863 T7543.K3.J94.T54 92.QJ75.K863.J72"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "1S"]
+[Declarer "W"]
+[Contract "2H"]
 [Result ""]
 [Auction "W"]
 1H {Ouverture adverse de 1C. | Opponent opens 1H.} 1S {Intervention : 5 cartes a Pique (KQJ86), 11 HL. | Overcall: 5 spades (KQJ86), 11 HL.} Pass Pass {7H, pas de fit ni de manche : passe. | 7 HCP, no fit and no game: pass.}
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (18 HL), 1-5-3-4. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (18 HL), 1-5-3-4.} Pass 2H {Réponse au contre : par défaut, la couleur d'ouverture. Ici 4H (4 HL), 5-2-3-3. | Answer to the double: by default, the opening suit. Here 4 HCP (4 HL), 5-2-3-3.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 20"]
 [Board "20"]
@@ -620,12 +623,13 @@ Pass
 [Vulnerable "All"]
 [Deal "W:AKT532.QT74.AJ.A 7.AJ5.KQT842.Q63 96.83.9763.KT952 QJ84.K962.5.J874"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2D"]
+[Declarer "E"]
+[Contract "3C"]
 [Result ""]
 [Auction "W"]
 1S {Ouverture adverse de 1P. | Opponent opens 1S.} 2D {Intervention au palier de 2 : 6 cartes a Carreau (KQT842), 14 HL. | Two-level overcall: 6 diamonds (KQT842), 14 HL.} Pass Pass {7H, pas de fit ni de manche : passe. | 7 HCP, no fit and no game: pass.}
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (18 HL), 6-4-2-1. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (18 HL), 6-4-2-1.} Pass 3C {Réponse au contre : mineure 4e ou plus. Ici 3H (3 HL), 2-2-4-5. | Answer to the double: 4+ card minor. Here 3 HCP (3 HL), 2-2-4-5.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 37"]
 [Board "37"]
@@ -775,12 +779,13 @@ Pass Pass Pass
 [Vulnerable "None"]
 [Deal "W:6.Q63.K952.AKQJ7 KQT974.85.J63.92 832.AJT7.T84.643 AJ5.K942.AQ7.T85"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2S"]
+[Declarer "E"]
+[Contract "3H"]
 [Result ""]
 [Auction "W"]
 1C {Ouverture adverse de 1T. | Opponent opens 1C.} 2S {Saut faible : 6 cartes a Pique, 6H. | Weak jump overcall: 6 spades, 6 HCP.} Pass Pass {Fit 3e mais 14 HLD seulement : pas de manche, passe. | 3-card fit but only 14 HLD: no game, pass.}
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 15H (16 HL), 1-3-4-5. | Reopening double: short in their suit, or 18+ HCP. Here 15 HCP (16 HL), 1-3-4-5.} Pass 3H {Réponse au contre : majeure 4e. Ici 5H (5 HL), 3-4-3-3. | Answer to the double: 4-card major. Here 5 HCP (5 HL), 3-4-3-3.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 46"]
 [Board "46"]
@@ -809,12 +814,13 @@ Pass Pass Pass
 [Vulnerable "EW"]
 [Deal "N:AJ8753.6.K94.T52 T94.Q92.T85.Q983 K62.K843.A72.KJ6 Q.AJT75.QJ63.A74"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2S"]
+[Declarer "W"]
+[Contract "3H"]
 [Result ""]
 [Auction "W"]
 1H {5+ coeurs, 12+ H. Ici 14H (14 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 14 HCP (14 HL), 1-5-4-3.} 2S {Intervention a saut : barrage, 6 cartes, 6-10 H. Ici 8H (10 HL), 6-1-3-3. | Weak jump overcall: 6 cards, 6-10 HCP. Here 8 HCP (10 HL), 6-1-3-3.} Pass Pass
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 14H (14 HL), 1-5-4-3. | Reopening double: short in their suit, or 18+ HCP. Here 14 HCP (14 HL), 1-5-4-3.} Pass 3H {Réponse au contre : retour à la couleur d'ouverture. Ici 4H (4 HL), 3-3-3-4. | Answer to the double: back to the opening suit. Here 4 HCP (4 HL), 3-3-3-4.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 48"]
 [Board "48"]
@@ -860,12 +866,13 @@ Pass
 [Vulnerable "NS"]
 [Deal "W:.A5.Q9764.AKJ853 AQ8642.J83.T5.74 JT975.T962.K3.T2 K3.KQ74.AJ82.Q96"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2S"]
+[Declarer "W"]
+[Contract "3C"]
 [Result ""]
 [Auction "W"]
 1C {Ouverture adverse de 1T. | Opponent opens 1C.} 2S {Saut faible : 6 cartes a Pique, 7H. | Weak jump overcall: 6 spades, 7 HCP.} Pass Pass {15H, pas de fit ni de manche : passe. | 15 HCP, no fit and no game: pass.}
-Pass
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 14H (16 HL), 0-2-5-6. | Reopening double: short in their suit, or 18+ HCP. Here 14 HCP (16 HL), 0-2-5-6.} Pass 3C {Réponse au contre : par défaut, la couleur d'ouverture. Ici 4H (4 HL), 5-4-2-2. | Answer to the double: by default, the opening suit. Here 4 HCP (4 HL), 5-4-2-2.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 51"]
 [Board "51"]
@@ -895,12 +902,14 @@ Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 3-5-3-2. | Final contrac
 [Vulnerable "All"]
 [Deal "W:Q9.J4.AQT9753.Q8 T7543.KT.8642.72 62.982.K.AT96543 AKJ8.AQ7653.J.KJ"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2D"]
+[Declarer "N"]
+[Contract "2S"]
 [Result ""]
 [Auction "W"]
 Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 19H (19 HL), 4-6-1-2. | 5+ hearts, 12+ HCP. Here 19 HCP (19 HL), 4-6-1-2.}
-2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 11H (14 HL), 2-2-7-2. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 11 HCP (14 HL), 2-2-7-2.} Pass {Passe. Ici 3H (3 HL), 5-2-4-2. | Pass. Here 3 HCP (3 HL), 5-2-4-2.} Pass {Passe. Ici 7H (6 HL), 2-3-1-7. | Pass. Here 7 HCP (6 HL), 2-3-1-7.} Pass {Passe. Ici 19H (19 HL), 4-6-1-2. | Pass. Here 19 HCP (19 HL), 4-6-1-2.}
+2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 11H (14 HL), 2-2-7-2. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 11 HCP (14 HL), 2-2-7-2.} Pass {Passe. Ici 3H (3 HL), 5-2-4-2. | Pass. Here 3 HCP (3 HL), 5-2-4-2.} Pass {Passe. Ici 7H (6 HL), 2-3-1-7. | Pass. Here 7 HCP (6 HL), 2-3-1-7.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (19 HL), 4-6-1-2. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (19 HL), 4-6-1-2.}
+Pass 2S {Réponse au contre : majeure 4e. Ici 3H (3 HL), 5-2-4-2. | Answer to the double: 4-card major. Here 3 HCP (3 HL), 5-2-4-2.} Pass Pass
+Pass
 
 [Event "Entrainement Interventions - Donne 53"]
 [Board "53"]
@@ -912,12 +921,13 @@ Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 19H (19 HL), 4-6-1-2. | 5+ hearts, 12+ 
 [Vulnerable "NS"]
 [Deal "N:853.Q98.A72.KT52 A6.2.J653.J97643 Q7.A543.KQ984.AQ KJT942.KJT76.T.8"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2S"]
+[Declarer "S"]
+[Contract "3D"]
 [Result ""]
 [Auction "N"]
 Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 17H (17 HL), 2-4-5-2. | Longest minor (4-4: 1♦). Here 17 HCP (17 HL), 2-4-5-2.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 8H (11 HL), 6-5-1-1. | Weak jump overcall: 6 cards, 6-10 HCP. Here 8 HCP (11 HL), 6-5-1-1.}
-Pass {Passe. Ici 9H (9 HL), 3-3-3-4. | Pass. Here 9 HCP (9 HL), 3-3-3-4.} Pass Pass {Passe. Ici 17H (17 HL), 2-4-5-2. | Pass. Here 17 HCP (17 HL), 2-4-5-2.}
+Pass {Passe. Ici 9H (9 HL), 3-3-3-4. | Pass. Here 9 HCP (9 HL), 3-3-3-4.} Pass X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 17H (17 HL), 2-4-5-2. | Reopening double: short in their suit, or 18+ HCP. Here 17 HCP (17 HL), 2-4-5-2.} Pass
+3D {Réponse au contre : retour à la couleur d'ouverture. Ici 9H (9 HL), 3-3-3-4. | Answer to the double: back to the opening suit. Here 9 HCP (9 HL), 3-3-3-4.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 54"]
 [Board "54"]
@@ -1191,12 +1201,13 @@ Pass 1H {5+ cœurs, 12+ H. Ici 13H (13 HL), 2-6-2-3. | 5+ hearts, 12+ HCP. Here 
 [Vulnerable "NS"]
 [Deal "N:85.K96.KJ2.T9865 KJT9.A.954.AKQJ7 AQ6432.QT.Q763.2 7.J875432.AT8.43"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2S"]
+[Declarer "W"]
+[Contract "3H"]
 [Result ""]
 [Auction "N"]
 Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 18H (18 HL), 4-1-3-5. | Longest minor (3-3: 1♣). Here 18 HCP (18 HL), 4-1-3-5.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 10H (12 HL), 6-2-4-1. | Weak jump overcall: 6 cards, 6-10 HCP. Here 10 HCP (12 HL), 6-2-4-1.} Pass {Passe. Ici 5H (5 HL), 1-7-3-2. | Pass. Here 5 HCP (5 HL), 1-7-3-2.}
-Pass Pass {Passe. Ici 18H (18 HL), 4-1-3-5. | Pass. Here 18 HCP (18 HL), 4-1-3-5.}
+Pass X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (18 HL), 4-1-3-5. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (18 HL), 4-1-3-5.} Pass 3H {Réponse au contre : majeure 4e. Ici 5H (5 HL), 1-7-3-2. | Answer to the double: 4-card major. Here 5 HCP (5 HL), 1-7-3-2.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 70"]
 [Board "70"]
@@ -1208,12 +1219,13 @@ Pass Pass {Passe. Ici 18H (18 HL), 4-1-3-5. | Pass. Here 18 HCP (18 HL), 4-1-3-5
 [Vulnerable "EW"]
 [Deal "E:Q754.96.AK32.KJ5 AJ2.KQT72.T8.Q62 K8.853.QJ6.AT974 T963.AJ4.9754.83"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "1H"]
+[Declarer "E"]
+[Contract "2D"]
 [Result ""]
 [Auction "E"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 4-2-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 4-2-4-3.} 1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 12H (13 HL), 3-5-2-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 12 HCP (13 HL), 3-5-2-3.} Pass {Passe. Ici 10H (10 HL), 2-3-3-5. | Pass. Here 10 HCP (10 HL), 2-3-3-5.} Pass {Passe. Ici 5H (5 HL), 4-3-4-2. | Pass. Here 5 HCP (5 HL), 4-3-4-2.}
-Pass {Passe. Ici 13H (13 HL), 4-2-4-3. | Pass. Here 13 HCP (13 HL), 4-2-4-3.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (13 HL), 4-2-4-3. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (13 HL), 4-2-4-3.} Pass 2D {Réponse au contre : retour à la couleur d'ouverture. Ici 10H (10 HL), 2-3-3-5. | Answer to the double: back to the opening suit. Here 10 HCP (10 HL), 2-3-3-5.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 71"]
 [Board "71"]
@@ -1597,12 +1609,13 @@ Pass
 [Vulnerable "NS"]
 [Deal "W:T7532.J63.K4.T65 AJ.K52.AQJ872.K2 K4.AQ7.953.AQJ97 Q986.T984.T6.843"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "2C"]
+[Declarer "S"]
+[Contract "2S"]
 [Result ""]
 [Auction "W"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (19 HL), 2-3-6-2. | Longest minor (4-4: 1♦). Here 18 HCP (19 HL), 2-3-6-2.} 2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 16H (17 HL), 2-3-3-5. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 16 HCP (17 HL), 2-3-3-5.} Pass {Passe. Ici 2H (2 HL), 4-4-2-3. | Pass. Here 2 HCP (2 HL), 4-4-2-3.}
-Pass {Passe. Ici 4H (4 HL), 5-3-2-3. | Pass. Here 4 HCP (4 HL), 5-3-2-3.} Pass {Passe. Ici 18H (19 HL), 2-3-6-2. | Pass. Here 18 HCP (19 HL), 2-3-6-2.}
+Pass {Passe. Ici 4H (4 HL), 5-3-2-3. | Pass. Here 4 HCP (4 HL), 5-3-2-3.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (19 HL), 2-3-6-2. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (19 HL), 2-3-6-2.} Pass 2S {Réponse au contre : majeure 4e. Ici 2H (2 HL), 4-4-2-3. | Answer to the double: 4-card major. Here 2 HCP (2 HL), 4-4-2-3.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 93"]
 [Board "93"]
@@ -1702,12 +1715,13 @@ Pass
 [Vulnerable "NS"]
 [Deal "E:K9.742.A763.T832 J87653.63.QT.AK9 AQ4.AJ.J842.J764 T2.KQT985.K95.Q5"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2H"]
+[Declarer "W"]
+[Contract "3D"]
 [Result ""]
 [Auction "E"]
 Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (12 HL), 3-2-4-4. | Longest minor (4-4: 1♦). Here 13 HCP (12 HL), 3-2-4-4.} 2H {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 10H (12 HL), 2-6-3-2. | Weak jump overcall: 6 cards, 6-10 HCP. Here 10 HCP (12 HL), 2-6-3-2.}
-Pass {Passe. Ici 7H (7 HL), 2-3-4-4. | Pass. Here 7 HCP (7 HL), 2-3-4-4.} Pass Pass {Passe. Ici 13H (12 HL), 3-2-4-4. | Pass. Here 13 HCP (12 HL), 3-2-4-4.}
+Pass {Passe. Ici 7H (7 HL), 2-3-4-4. | Pass. Here 7 HCP (7 HL), 2-3-4-4.} Pass X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (12 HL), 3-2-4-4. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (12 HL), 3-2-4-4.} Pass
+3D {Réponse au contre : retour à la couleur d'ouverture. Ici 7H (7 HL), 2-3-4-4. | Answer to the double: back to the opening suit. Here 7 HCP (7 HL), 2-3-4-4.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 99"]
 [Board "99"]
@@ -1807,12 +1821,13 @@ Pass {Contrat final atteint (défaut). Ici 11H (12 HL), 2-2-4-5. | Final contrac
 [Vulnerable "None"]
 [Deal "W:Q95432.32.K62.98 AJ8.KQJ4.Q873.54 K.98.AJT9.AKT732 T76.AT765.54.QJ6"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "2C"]
+[Declarer "S"]
+[Contract "2H"]
 [Result ""]
 [Auction "W"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 3-4-4-2. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 3-4-4-2.} 2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 15H (16 HL), 1-2-4-6. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 15 HCP (16 HL), 1-2-4-6.} Pass {Passe. Ici 7H (7 HL), 3-5-2-3. | Pass. Here 7 HCP (7 HL), 3-5-2-3.}
-Pass {Passe. Ici 5H (5 HL), 6-2-3-2. | Pass. Here 5 HCP (5 HL), 6-2-3-2.} Pass {Passe. Ici 13H (13 HL), 3-4-4-2. | Pass. Here 13 HCP (13 HL), 3-4-4-2.}
+Pass {Passe. Ici 5H (5 HL), 6-2-3-2. | Pass. Here 5 HCP (5 HL), 6-2-3-2.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (13 HL), 3-4-4-2. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (13 HL), 3-4-4-2.} Pass 2H {Réponse au contre : majeure 4e. Ici 7H (7 HL), 3-5-2-3. | Answer to the double: 4-card major. Here 7 HCP (7 HL), 3-5-2-3.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 105"]
 [Board "105"]
@@ -1858,12 +1873,13 @@ Pass Pass Pass
 [Vulnerable "None"]
 [Deal "S:Q52.J7.J843.T865 873.T52.K9.AKJ93 A.AK964.AQT652.2 KJT964.Q83.7.Q74"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "2S"]
+[Declarer "S"]
+[Contract "3D"]
 [Result ""]
 [Auction "S"]
 Pass Pass 1H {5+ cœurs, 12+ H. Ici 17H (19 HL), 1-5-6-1. | 5+ hearts, 12+ HCP. Here 17 HCP (19 HL), 1-5-6-1.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 8H (10 HL), 6-3-1-3. | Weak jump overcall: 6 cards, 6-10 HCP. Here 8 HCP (10 HL), 6-3-1-3.}
-Pass {Passe. Ici 4H (4 HL), 3-2-4-4. | Pass. Here 4 HCP (4 HL), 3-2-4-4.} Pass Pass {Passe. Ici 17H (19 HL), 1-5-6-1. | Pass. Here 17 HCP (19 HL), 1-5-6-1.}
+Pass {Passe. Ici 4H (4 HL), 3-2-4-4. | Pass. Here 4 HCP (4 HL), 3-2-4-4.} Pass X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 17H (19 HL), 1-5-6-1. | Reopening double: short in their suit, or 18+ HCP. Here 17 HCP (19 HL), 1-5-6-1.} Pass
+3D {Réponse au contre : mineure 4e ou plus. Ici 4H (4 HL), 3-2-4-4. | Answer to the double: 4+ card minor. Here 4 HCP (4 HL), 3-2-4-4.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 108"]
 [Board "108"]
@@ -2067,12 +2083,13 @@ Pass Pass {Minimum : passe. Ici 9H (10 HL), 3-3-5-2. | Minimum: pass. Here 9 HCP
 [Vulnerable "All"]
 [Deal "S:J6.943.864.T7543 A9752.82.QJT95.2 KQT8.KT75.AK3.K6 43.AQJ6.72.AQJ98"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "2C"]
+[Declarer "N"]
+[Contract "2D"]
 [Result ""]
 [Auction "S"]
 Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (18 HL), 4-4-3-2. | Longest minor (4-4: 1♦). Here 18 HCP (18 HL), 4-4-3-2.} 2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 14H (15 HL), 2-4-2-5. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 14 HCP (15 HL), 2-4-2-5.}
-Pass {Passe. Ici 1H (1 HL), 2-3-3-5. | Pass. Here 1 HCP (1 HL), 2-3-3-5.} Pass {Passe. Ici 7H (8 HL), 5-2-5-1. | Pass. Here 7 HCP (8 HL), 5-2-5-1.} Pass {Passe. Ici 18H (18 HL), 4-4-3-2. | Pass. Here 18 HCP (18 HL), 4-4-3-2.}
+Pass {Passe. Ici 1H (1 HL), 2-3-3-5. | Pass. Here 1 HCP (1 HL), 2-3-3-5.} Pass {Passe. Ici 7H (8 HL), 5-2-5-1. | Pass. Here 7 HCP (8 HL), 5-2-5-1.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (18 HL), 4-4-3-2. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (18 HL), 4-4-3-2.} Pass
+2D {Réponse au contre : retour à la couleur d'ouverture. Ici 1H (1 HL), 2-3-3-5. | Answer to the double: back to the opening suit. Here 1 HCP (1 HL), 2-3-3-5.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 120"]
 [Board "120"]
@@ -2118,12 +2135,13 @@ Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 12H (13 HL), 5-2-4-2. | 5+ sp
 [Vulnerable "All"]
 [Deal "E:KQ85.AJ.AK8532.7 AT4.KQT74.Q.KT96 J76.98.T964.AJ83 932.6532.J7.Q542"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "1H"]
+[Declarer "E"]
+[Contract "2D"]
 [Result ""]
 [Auction "E"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 17H (18 HL), 4-2-6-1. | Longest minor (4-4: 1♦). Here 17 HCP (18 HL), 4-2-6-1.} 1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 14H (14 HL), 3-5-1-4. | Overcall: 5+ cards, good suit, 10-17 HL. Here 14 HCP (14 HL), 3-5-1-4.} Pass {Passe. Ici 6H (6 HL), 3-2-4-4. | Pass. Here 6 HCP (6 HL), 3-2-4-4.} Pass {Passe. Ici 3H (3 HL), 3-4-2-4. | Pass. Here 3 HCP (3 HL), 3-4-2-4.}
-Pass {Passe. Ici 17H (18 HL), 4-2-6-1. | Pass. Here 17 HCP (18 HL), 4-2-6-1.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 17H (18 HL), 4-2-6-1. | Reopening double: short in their suit, or 18+ HCP. Here 17 HCP (18 HL), 4-2-6-1.} Pass 2D {Réponse au contre : retour à la couleur d'ouverture. Ici 6H (6 HL), 3-2-4-4. | Answer to the double: back to the opening suit. Here 6 HCP (6 HL), 3-2-4-4.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 123"]
 [Board "123"]
@@ -2135,12 +2153,13 @@ Pass {Passe. Ici 17H (18 HL), 4-2-6-1. | Pass. Here 17 HCP (18 HL), 4-2-6-1.}
 [Vulnerable "None"]
 [Deal "S:A7.8765.Q8764.96 T532.Q9.JT952.53 KQ.AJ3.K3.AJT872 J9864.KT42.A.KQ4"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "1S"]
+[Declarer "S"]
+[Contract "2H"]
 [Result ""]
 [Auction "S"]
 Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 18H (19 HL), 2-3-2-6. | Longest minor (3-3: 1♣). Here 18 HCP (19 HL), 2-3-2-6.} 1S {Intervention : 5 cartes et la valeur d'une ouverture. Ici 13H (12 HL), 5-4-1-3. | Overcall: 5 cards and opening values. Here 13 HCP (12 HL), 5-4-1-3.}
-Pass {Passe. Ici 6H (6 HL), 2-4-5-2. | Pass. Here 6 HCP (6 HL), 2-4-5-2.} Pass {Passe. Ici 3H (3 HL), 4-2-5-2. | Pass. Here 3 HCP (3 HL), 4-2-5-2.} Pass {Passe. Ici 18H (19 HL), 2-3-2-6. | Pass. Here 18 HCP (19 HL), 2-3-2-6.}
+Pass {Passe. Ici 6H (6 HL), 2-4-5-2. | Pass. Here 6 HCP (6 HL), 2-4-5-2.} Pass {Passe. Ici 3H (3 HL), 4-2-5-2. | Pass. Here 3 HCP (3 HL), 4-2-5-2.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (19 HL), 2-3-2-6. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (19 HL), 2-3-2-6.} Pass
+2H {Réponse au contre : majeure 4e. Ici 6H (6 HL), 2-4-5-2. | Answer to the double: 4-card major. Here 6 HCP (6 HL), 2-4-5-2.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 124"]
 [Board "124"]
@@ -2220,12 +2239,13 @@ Pass Pass Pass
 [Vulnerable "EW"]
 [Deal "W:J85.Q842.Q53.987 2.AK75.J987.AK54 AKT763.J6.AT62.J Q94.T93.K4.QT632"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "1S"]
+[Declarer "S"]
+[Contract "1NT"]
 [Result ""]
 [Auction "W"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 15H (15 HL), 1-4-4-4. | Longest minor (4-4: 1♦). Here 15 HCP (15 HL), 1-4-4-4.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 13H (14 HL), 6-2-4-1. | Overcall: 5+ cards, good suit, 10-17 HL. Here 13 HCP (14 HL), 6-2-4-1.} Pass {Passe. Ici 7H (7 HL), 3-3-2-5. | Pass. Here 7 HCP (7 HL), 3-3-2-5.}
-Pass {Passe. Ici 5H (5 HL), 3-4-3-3. | Pass. Here 5 HCP (5 HL), 3-4-3-3.} Pass {Passe. Ici 15H (15 HL), 1-4-4-4. | Pass. Here 15 HCP (15 HL), 1-4-4-4.}
+Pass {Passe. Ici 5H (5 HL), 3-4-3-3. | Pass. Here 5 HCP (5 HL), 3-4-3-3.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 15H (15 HL), 1-4-4-4. | Reopening double: short in their suit, or 18+ HCP. Here 15 HCP (15 HL), 1-4-4-4.} Pass 1NT {Réponse au contre : l'arrêt, 5+ H. Ici 7H (7 HL), 3-3-2-5. | Answer to the double: stopper, 5+ HCP. Here 7 HCP (7 HL), 3-3-2-5.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 129"]
 [Board "129"]
@@ -2254,12 +2274,13 @@ Pass Pass
 [Vulnerable "NS"]
 [Deal "E:532.965.T9743.KJ K.AQJ843.KQ85.T2 AQT984.T2.A2.A54 J76.K7.J6.Q98763"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "1S"]
+[Declarer "N"]
+[Contract "2C"]
 [Result ""]
 [Auction "E"]
 Pass 1H {5+ cœurs, 12+ H. Ici 15H (16 HL), 1-6-4-2. | 5+ hearts, 12+ HCP. Here 15 HCP (16 HL), 1-6-4-2.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 14H (16 HL), 6-2-2-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 14 HCP (16 HL), 6-2-2-3.} Pass {Passe. Ici 7H (7 HL), 3-2-2-6. | Pass. Here 7 HCP (7 HL), 3-2-2-6.}
-Pass {Passe. Ici 4H (3 HL), 3-3-5-2. | Pass. Here 4 HCP (3 HL), 3-3-5-2.} Pass {Passe. Ici 15H (16 HL), 1-6-4-2. | Pass. Here 15 HCP (16 HL), 1-6-4-2.}
+Pass {Passe. Ici 4H (3 HL), 3-3-5-2. | Pass. Here 4 HCP (3 HL), 3-3-5-2.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 15H (16 HL), 1-6-4-2. | Reopening double: short in their suit, or 18+ HCP. Here 15 HCP (16 HL), 1-6-4-2.} Pass 2C {Réponse au contre : mineure 4e ou plus. Ici 7H (7 HL), 3-2-2-6. | Answer to the double: 4+ card minor. Here 7 HCP (7 HL), 3-2-2-6.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 131"]
 [Board "131"]
@@ -2427,12 +2448,13 @@ Pass 1H {5+ cœurs, 12+ H. Ici 18H (19 HL), 1-5-5-2. | 5+ hearts, 12+ HCP. Here 
 [Vulnerable "NS"]
 [Deal "W:AQ.QT5.AQJ843.65 JT652.8..AKJT742 984.KJ62.T52.Q93 K73.A9743.K976.8"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2C"]
+[Declarer "E"]
+[Contract "2H"]
 [Result ""]
 [Auction "W"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 15H (16 HL), 2-3-6-2. | Longest minor (4-4: 1♦). Here 15 HCP (16 HL), 2-3-6-2.} 2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 9H (12 HL), 5-1-0-7. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 9 HCP (12 HL), 5-1-0-7.} Pass {Passe. Ici 6H (6 HL), 3-4-3-3. | Pass. Here 6 HCP (6 HL), 3-4-3-3.} Pass {Passe. Ici 10H (10 HL), 3-5-4-1. | Pass. Here 10 HCP (10 HL), 3-5-4-1.}
-Pass {Passe. Ici 15H (16 HL), 2-3-6-2. | Pass. Here 15 HCP (16 HL), 2-3-6-2.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 15H (16 HL), 2-3-6-2. | Reopening double: short in their suit, or 18+ HCP. Here 15 HCP (16 HL), 2-3-6-2.} Pass 2H {Réponse au contre : majeure 4e. Ici 6H (6 HL), 3-4-3-3. | Answer to the double: 4-card major. Here 6 HCP (6 HL), 3-4-3-3.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 141"]
 [Board "141"]
@@ -2619,12 +2641,13 @@ Pass Pass Pass
 [Vulnerable "All"]
 [Deal "S:A.J4.KT987654.J2 K42.97.AQJ.A9543 J986.AKQ65.3.KQT QT753.T832.2.876"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "1H"]
+[Declarer "E"]
+[Contract "1S"]
 [Result ""]
 [Auction "S"]
 Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 14H (14 HL), 3-2-3-5. | Longest minor (3-3: 1♣). Here 14 HCP (14 HL), 3-2-3-5.} 1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 15H (16 HL), 4-5-1-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 15 HCP (16 HL), 4-5-1-3.} Pass {Passe. Ici 2H (2 HL), 5-4-1-3. | Pass. Here 2 HCP (2 HL), 5-4-1-3.}
-Pass {Passe. Ici 9H (8 HL), 1-2-8-2. | Pass. Here 9 HCP (8 HL), 1-2-8-2.} Pass {Passe. Ici 14H (14 HL), 3-2-3-5. | Pass. Here 14 HCP (14 HL), 3-2-3-5.}
+Pass {Passe. Ici 9H (8 HL), 1-2-8-2. | Pass. Here 9 HCP (8 HL), 1-2-8-2.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 14H (14 HL), 3-2-3-5. | Reopening double: short in their suit, or 18+ HCP. Here 14 HCP (14 HL), 3-2-3-5.} Pass 1S {Réponse au contre : majeure 4e. Ici 2H (2 HL), 5-4-1-3. | Answer to the double: 4-card major. Here 2 HCP (2 HL), 5-4-1-3.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 152"]
 [Board "152"]
@@ -2756,12 +2779,14 @@ Pass {Passe. Ici 5H (4 HL), 2-3-4-4. | Pass. Here 5 HCP (4 HL), 2-3-4-4.} Pass {
 [Vulnerable "NS"]
 [Deal "S:A6.Q4.KQ643.AQJ6 KQ9832.A8763..94 4.JT95.T972.K532 JT75.K2.AJ85.T87"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2S"]
+[Declarer "N"]
+[Contract "3HX"]
 [Result ""]
 [Auction "S"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (19 HL), 2-2-5-4. | Longest minor (4-4: 1♦). Here 18 HCP (19 HL), 2-2-5-4.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 9H (11 HL), 6-5-0-2. | Weak jump overcall: 6 cards, 6-10 HCP. Here 9 HCP (11 HL), 6-5-0-2.} Pass {Passe. Ici 4H (4 HL), 1-4-4-4. | Pass. Here 4 HCP (4 HL), 1-4-4-4.} Pass
-Pass {Passe. Ici 18H (19 HL), 2-2-5-4. | Pass. Here 18 HCP (19 HL), 2-2-5-4.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (19 HL), 2-2-5-4. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (19 HL), 2-2-5-4.} Pass 3H {Réponse au contre : majeure 4e. Ici 4H (4 HL), 1-4-4-4. | Answer to the double: 4-card major. Here 4 HCP (4 HL), 1-4-4-4.} Pass
+Pass X {Contre punitif : 5 atouts par un gros honneur, 10 H (8 H à partir du palier de 3). Ici 9H (11 HL), 6-5-0-2. | Penalty double: five trumps headed by a top honour, 10 HCP (8 from the three level). Here 9 HCP (11 HL), 6-5-0-2.} Pass Pass
+Pass
 
 [Event "Entrainement Interventions - Donne 160"]
 [Board "160"]
@@ -3017,12 +3042,14 @@ Pass Pass Pass
 [Vulnerable "None"]
 [Deal "E:QT.JT.875.AK8752 J6.K542.J64.JT64 943.Q9763.AQ92.3 AK8752.A8.KT3.Q9"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "2C"]
+[Declarer "S"]
+[Contract "2H"]
 [Result ""]
 [Auction "E"]
 Pass Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 16H (18 HL), 6-2-3-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 16 HCP (18 HL), 6-2-3-2.}
-2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 10H (12 HL), 2-2-3-6. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 10 HCP (12 HL), 2-2-3-6.} Pass {Passe. Ici 6H (6 HL), 2-4-3-4. | Pass. Here 6 HCP (6 HL), 2-4-3-4.} Pass {Passe. Ici 8H (8 HL), 3-5-4-1. | Pass. Here 8 HCP (8 HL), 3-5-4-1.} Pass {Passe. Ici 16H (18 HL), 6-2-3-2. | Pass. Here 16 HCP (18 HL), 6-2-3-2.}
+2C {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 10H (12 HL), 2-2-3-6. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 10 HCP (12 HL), 2-2-3-6.} Pass {Passe. Ici 6H (6 HL), 2-4-3-4. | Pass. Here 6 HCP (6 HL), 2-4-3-4.} Pass {Passe. Ici 8H (8 HL), 3-5-4-1. | Pass. Here 8 HCP (8 HL), 3-5-4-1.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 16H (18 HL), 6-2-3-2. | Reopening double: short in their suit, or 18+ HCP. Here 16 HCP (18 HL), 6-2-3-2.}
+Pass 2H {Réponse au contre : majeure 4e. Ici 6H (6 HL), 2-4-3-4. | Answer to the double: 4-card major. Here 6 HCP (6 HL), 2-4-3-4.} Pass Pass
+Pass
 
 [Event "Entrainement Interventions - Donne 175"]
 [Board "175"]
@@ -3333,12 +3360,14 @@ Pass Pass Pass
 [Vulnerable "EW"]
 [Deal "W:A6.82.AJ9732.873 JT93.75.KQ84.T95 Q82.AT64.6.AJ642 K754.KQJ93.T5.KQ"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2D"]
+[Declarer "N"]
+[Contract "2S"]
 [Result ""]
 [Auction "W"]
 Pass Pass Pass 1H {5+ cœurs, 12+ H. Ici 14H (14 HL), 4-5-2-2. | 5+ hearts, 12+ HCP. Here 14 HCP (14 HL), 4-5-2-2.}
-2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 9H (11 HL), 2-2-6-3. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 9 HCP (11 HL), 2-2-6-3.} Pass {Passe. Ici 6H (6 HL), 4-2-4-3. | Pass. Here 6 HCP (6 HL), 4-2-4-3.} Pass {Passe. Ici 11H (12 HL), 3-4-1-5. | Pass. Here 11 HCP (12 HL), 3-4-1-5.} Pass {Passe. Ici 14H (14 HL), 4-5-2-2. | Pass. Here 14 HCP (14 HL), 4-5-2-2.}
+2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 9H (11 HL), 2-2-6-3. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 9 HCP (11 HL), 2-2-6-3.} Pass {Passe. Ici 6H (6 HL), 4-2-4-3. | Pass. Here 6 HCP (6 HL), 4-2-4-3.} Pass {Passe. Ici 11H (12 HL), 3-4-1-5. | Pass. Here 11 HCP (12 HL), 3-4-1-5.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 14H (14 HL), 4-5-2-2. | Reopening double: short in their suit, or 18+ HCP. Here 14 HCP (14 HL), 4-5-2-2.}
+Pass 2S {Réponse au contre : majeure 4e. Ici 6H (6 HL), 4-2-4-3. | Answer to the double: 4-card major. Here 6 HCP (6 HL), 4-2-4-3.} Pass Pass
+Pass
 
 [Event "Entrainement Interventions - Donne 193"]
 [Board "193"]
@@ -4247,12 +4276,13 @@ Pass Pass {Minimum : passe. Ici 8H (10 HL), 2-2-6-3. | Minimum: pass. Here 8 HCP
 [Vulnerable "All"]
 [Deal "W:J2.96432.Q976.A3 854.KJT.T3.QT942 AKQ963.A8.82.876 T7.Q75.AKJ54.KJ5"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2D"]
+[Declarer "W"]
+[Contract "2H"]
 [Result ""]
 [Auction "W"]
 Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (15 HL), 6-2-2-3. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (15 HL), 6-2-2-3.} 2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 14H (15 HL), 2-3-5-3. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 14 HCP (15 HL), 2-3-5-3.}
-Pass {Passe. Ici 7H (7 HL), 2-5-4-2. | Pass. Here 7 HCP (7 HL), 2-5-4-2.} Pass {Passe. Ici 6H (6 HL), 3-3-2-5. | Pass. Here 6 HCP (6 HL), 3-3-2-5.} Pass {Passe. Ici 13H (15 HL), 6-2-2-3. | Pass. Here 13 HCP (15 HL), 6-2-2-3.}
+Pass {Passe. Ici 7H (7 HL), 2-5-4-2. | Pass. Here 7 HCP (7 HL), 2-5-4-2.} Pass {Passe. Ici 6H (6 HL), 3-3-2-5. | Pass. Here 6 HCP (6 HL), 3-3-2-5.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (15 HL), 6-2-2-3. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (15 HL), 6-2-2-3.} Pass
+2H {Réponse au contre : majeure 4e. Ici 7H (7 HL), 2-5-4-2. | Answer to the double: 4-card major. Here 7 HCP (7 HL), 2-5-4-2.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 245"]
 [Board "245"]
@@ -4386,12 +4416,13 @@ Pass Pass {Minimum : passe. Ici 11H (12 HL), 3-5-3-2. | Minimum: pass. Here 11 H
 [Vulnerable "NS"]
 [Deal "W:AK75.AJ8.AQJ65.5 T.KQT632.K7.KQ64 J94.754.T98.AT92 Q8632.9.432.J873"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "1H"]
+[Declarer "W"]
+[Contract "2D"]
 [Result ""]
 [Auction "W"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 19H (20 HL), 4-3-5-1. | Longest minor (4-4: 1♦). Here 19 HCP (20 HL), 4-3-5-1.} 1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 13H (15 HL), 1-6-2-4. | Overcall: 5+ cards, good suit, 10-17 HL. Here 13 HCP (15 HL), 1-6-2-4.} Pass {Passe. Ici 5H (5 HL), 3-3-3-4. | Pass. Here 5 HCP (5 HL), 3-3-3-4.} Pass {Passe. Ici 3H (3 HL), 5-1-3-4. | Pass. Here 3 HCP (3 HL), 5-1-3-4.}
-Pass {Passe. Ici 19H (20 HL), 4-3-5-1. | Pass. Here 19 HCP (20 HL), 4-3-5-1.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (20 HL), 4-3-5-1. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (20 HL), 4-3-5-1.} Pass 2D {Réponse au contre : retour à la couleur d'ouverture. Ici 5H (5 HL), 3-3-3-4. | Answer to the double: back to the opening suit. Here 5 HCP (5 HL), 3-3-3-4.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 253"]
 [Board "253"]
@@ -4526,12 +4557,13 @@ Pass Pass
 [Vulnerable "All"]
 [Deal "W:QJ4.J8654.642.43 AT87.KT73.85.JT8 K932.AQ92.JT.AKQ 65..AKQ973.97652"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "1D"]
+[Declarer "W"]
+[Contract "1H"]
 [Result ""]
 [Auction "W"]
 Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 19H (19 HL), 4-4-2-3. | Longest minor (3-3: 1♣). Here 19 HCP (19 HL), 4-4-2-3.} 1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (11 HL), 2-0-6-5. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (11 HL), 2-0-6-5.}
-Pass {Passe. Ici 4H (4 HL), 3-5-3-2. | Pass. Here 4 HCP (4 HL), 3-5-3-2.} Pass {Passe. Ici 8H (8 HL), 4-4-2-3. | Pass. Here 8 HCP (8 HL), 4-4-2-3.} Pass {Passe. Ici 19H (19 HL), 4-4-2-3. | Pass. Here 19 HCP (19 HL), 4-4-2-3.}
+Pass {Passe. Ici 4H (4 HL), 3-5-3-2. | Pass. Here 4 HCP (4 HL), 3-5-3-2.} Pass {Passe. Ici 8H (8 HL), 4-4-2-3. | Pass. Here 8 HCP (8 HL), 4-4-2-3.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 19H (19 HL), 4-4-2-3. | Reopening double: short in their suit, or 18+ HCP. Here 19 HCP (19 HL), 4-4-2-3.} Pass
+1H {Réponse au contre : majeure 4e. Ici 4H (4 HL), 3-5-3-2. | Answer to the double: 4-card major. Here 4 HCP (4 HL), 3-5-3-2.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 261"]
 [Board "261"]
@@ -5036,12 +5068,13 @@ Pass
 [Vulnerable "None"]
 [Deal "N:J95.JT42.Q8532.T 86432.Q8763.T4.2 KQ.AK5.9.AKJ8643 AT7.9.AKJ76.Q975"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "1D"]
+[Declarer "N"]
+[Contract "1H"]
 [Result ""]
 [Auction "N"]
 Pass Pass 1C {Mineure la plus longue (3-3 : 1♣). Ici 20H (22 HL), 2-3-1-7. | Longest minor (3-3: 1♣). Here 20 HCP (22 HL), 2-3-1-7.} 1D {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 14H (15 HL), 3-1-5-4. | Overcall: 5+ cards, good suit, 10-17 HL. Here 14 HCP (15 HL), 3-1-5-4.}
-Pass {Passe. Ici 4H (4 HL), 3-4-5-1. | Pass. Here 4 HCP (4 HL), 3-4-5-1.} Pass {Passe. Ici 2H (2 HL), 5-5-2-1. | Pass. Here 2 HCP (2 HL), 5-5-2-1.} Pass {Passe. Ici 20H (22 HL), 2-3-1-7. | Pass. Here 20 HCP (22 HL), 2-3-1-7.}
+Pass {Passe. Ici 4H (4 HL), 3-4-5-1. | Pass. Here 4 HCP (4 HL), 3-4-5-1.} Pass {Passe. Ici 2H (2 HL), 5-5-2-1. | Pass. Here 2 HCP (2 HL), 5-5-2-1.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 20H (22 HL), 2-3-1-7. | Reopening double: short in their suit, or 18+ HCP. Here 20 HCP (22 HL), 2-3-1-7.} Pass
+1H {Réponse au contre : majeure 4e. Ici 4H (4 HL), 3-4-5-1. | Answer to the double: 4-card major. Here 4 HCP (4 HL), 3-4-5-1.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 290"]
 [Board "290"]
@@ -5175,12 +5208,13 @@ Pass {Minimum : passe. Ici 8H (8 HL), 4-3-3-3. | Minimum: pass. Here 8 HCP (8 HL
 [Vulnerable "EW"]
 [Deal "N:J2.QJ72.954.Q985 K.AKT5.AQJT6.KT4 AQ8654..K73.7632 T973.98643.82.AJ"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2S"]
+[Declarer "W"]
+[Contract "3H"]
 [Result ""]
 [Auction "N"]
 Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 20H (20 HL), 1-4-5-3. | Longest minor (4-4: 1♦). Here 20 HCP (20 HL), 1-4-5-3.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 9H (11 HL), 6-0-3-4. | Weak jump overcall: 6 cards, 6-10 HCP. Here 9 HCP (11 HL), 6-0-3-4.} Pass {Passe. Ici 5H (4 HL), 4-5-2-2. | Pass. Here 5 HCP (4 HL), 4-5-2-2.}
-Pass Pass {Passe. Ici 20H (20 HL), 1-4-5-3. | Pass. Here 20 HCP (20 HL), 1-4-5-3.}
+Pass X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 20H (20 HL), 1-4-5-3. | Reopening double: short in their suit, or 18+ HCP. Here 20 HCP (20 HL), 1-4-5-3.} Pass 3H {Réponse au contre : majeure 4e. Ici 5H (4 HL), 4-5-2-2. | Answer to the double: 4-card major. Here 5 HCP (4 HL), 4-5-2-2.}
+Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 298"]
 [Board "298"]
@@ -5351,12 +5385,13 @@ Pass Pass Pass
 [Vulnerable "EW"]
 [Deal "S:.QT7.AKT952.AKQT AKJT9832.J6.J.64 4.AK98.8743.9852 Q765.5432.Q6.J73"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "1S"]
+[Declarer "N"]
+[Contract "2H"]
 [Result ""]
 [Auction "S"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 18H (20 HL), 0-3-6-4. | Longest minor (4-4: 1♦). Here 18 HCP (20 HL), 0-3-6-4.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 10H (13 HL), 8-2-1-2. | Overcall: 5+ cards, good suit, 10-17 HL. Here 10 HCP (13 HL), 8-2-1-2.} Pass {Passe. Ici 7H (7 HL), 1-4-4-4. | Pass. Here 7 HCP (7 HL), 1-4-4-4.} Pass {Passe. Ici 5H (5 HL), 4-4-2-3. | Pass. Here 5 HCP (5 HL), 4-4-2-3.}
-Pass {Passe. Ici 18H (20 HL), 0-3-6-4. | Pass. Here 18 HCP (20 HL), 0-3-6-4.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 18H (20 HL), 0-3-6-4. | Reopening double: short in their suit, or 18+ HCP. Here 18 HCP (20 HL), 0-3-6-4.} Pass 2H {Réponse au contre : majeure 4e. Ici 7H (7 HL), 1-4-4-4. | Answer to the double: 4-card major. Here 7 HCP (7 HL), 1-4-4-4.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 308"]
 [Board "308"]
@@ -5509,12 +5544,13 @@ Pass Pass Pass
 [Vulnerable "NS"]
 [Deal "W:82.Q6.AT54.AK852 KQ7643.T74..QJT6 AJT9.932.K9832.4 5.AKJ85.QJ76.973"]
 [Scoring "MP"]
-[Declarer "N"]
-[Contract "2S"]
+[Declarer "E"]
+[Contract "3D"]
 [Result ""]
 [Auction "W"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 13H (14 HL), 2-2-4-5. | Longest minor (3-3: 1♣). Here 13 HCP (14 HL), 2-2-4-5.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 8H (10 HL), 6-3-0-4. | Weak jump overcall: 6 cards, 6-10 HCP. Here 8 HCP (10 HL), 6-3-0-4.} Pass {Passe. Ici 8H (8 HL), 4-3-5-1. | Pass. Here 8 HCP (8 HL), 4-3-5-1.} Pass
-Pass {Passe. Ici 13H (14 HL), 2-2-4-5. | Pass. Here 13 HCP (14 HL), 2-2-4-5.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (14 HL), 2-2-4-5. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (14 HL), 2-2-4-5.} Pass 3D {Réponse au contre : mineure 4e ou plus. Ici 8H (8 HL), 4-3-5-1. | Answer to the double: 4+ card minor. Here 8 HCP (8 HL), 4-3-5-1.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 317"]
 [Board "317"]
@@ -5773,12 +5809,13 @@ Pass
 [Vulnerable "None"]
 [Deal "S:.754.AKQT85.A982 AQT983.JT6.7.K73 762.KQ93.J962.J6 KJ54.A82.43.QT54"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2S"]
+[Declarer "N"]
+[Contract "3H"]
 [Result ""]
 [Auction "S"]
 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (15 HL), 0-3-6-4. | Longest minor (4-4: 1♦). Here 13 HCP (15 HL), 0-3-6-4.} 2S {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 10H (12 HL), 6-3-1-3. | Weak jump overcall: 6 cards, 6-10 HCP. Here 10 HCP (12 HL), 6-3-1-3.} Pass {Passe. Ici 7H (7 HL), 3-4-4-2. | Pass. Here 7 HCP (7 HL), 3-4-4-2.} Pass
-Pass {Passe. Ici 13H (15 HL), 0-3-6-4. | Pass. Here 13 HCP (15 HL), 0-3-6-4.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (15 HL), 0-3-6-4. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (15 HL), 0-3-6-4.} Pass 3H {Réponse au contre : majeure 4e. Ici 7H (7 HL), 3-4-4-2. | Answer to the double: 4-card major. Here 7 HCP (7 HL), 3-4-4-2.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 332"]
 [Board "332"]
@@ -5825,12 +5862,13 @@ X {Contre Spoutnik. Ici 11H (13 HL), 5-5-0-3. | Sputnik double. Here 11 HCP (13 
 [Vulnerable "None"]
 [Deal "E:A8.A9.Q743.KQ973 Q97.KJ8762.T9.64 J62.T5.J652.AJT2 KT543.Q43.AK8.85"]
 [Scoring "MP"]
-[Declarer "S"]
-[Contract "2H"]
+[Declarer "E"]
+[Contract "3C"]
 [Result ""]
 [Auction "E"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 15H (16 HL), 2-2-4-5. | Longest minor (3-3: 1♣). Here 15 HCP (16 HL), 2-2-4-5.} 2H {Intervention à saut : barrage, 6 cartes, 6-10 H. Ici 6H (8 HL), 3-6-2-2. | Weak jump overcall: 6 cards, 6-10 HCP. Here 6 HCP (8 HL), 3-6-2-2.} Pass {Passe. Ici 7H (7 HL), 3-2-4-4. | Pass. Here 7 HCP (7 HL), 3-2-4-4.} Pass
-Pass {Passe. Ici 15H (16 HL), 2-2-4-5. | Pass. Here 15 HCP (16 HL), 2-2-4-5.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 15H (16 HL), 2-2-4-5. | Reopening double: short in their suit, or 18+ HCP. Here 15 HCP (16 HL), 2-2-4-5.} Pass 3C {Réponse au contre : retour à la couleur d'ouverture. Ici 7H (7 HL), 3-2-4-4. | Answer to the double: back to the opening suit. Here 7 HCP (7 HL), 3-2-4-4.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 335"]
 [Board "335"]
@@ -5946,12 +5984,13 @@ Pass {Minimum : passe. Ici 10H (11 HL), 5-3-3-2. | Minimum: pass. Here 10 HCP (1
 [Vulnerable "NS"]
 [Deal "N:7.86.JT943.J7653 J96.KJ732.6.KQ98 QT542.AT.K8.AT42 AK83.Q954.AQ752."]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "2D"]
+[Declarer "N"]
+[Contract "3C"]
 [Result ""]
 [Auction "N"]
 Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (13 HL), 5-2-2-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (13 HL), 5-2-2-4.} 2D {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 15H (16 HL), 4-4-5-0. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 15 HCP (16 HL), 4-4-5-0.}
-Pass {Passe. Ici 2H (2 HL), 1-2-5-5. | Pass. Here 2 HCP (2 HL), 1-2-5-5.} Pass {Passe. Ici 10H (11 HL), 3-5-1-4. | Pass. Here 10 HCP (11 HL), 3-5-1-4.} Pass {Passe. Ici 13H (13 HL), 5-2-2-4. | Pass. Here 13 HCP (13 HL), 5-2-2-4.}
+Pass {Passe. Ici 2H (2 HL), 1-2-5-5. | Pass. Here 2 HCP (2 HL), 1-2-5-5.} Pass {Passe. Ici 10H (11 HL), 3-5-1-4. | Pass. Here 10 HCP (11 HL), 3-5-1-4.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (13 HL), 5-2-2-4. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (13 HL), 5-2-2-4.} Pass
+3C {Réponse au contre : mineure 4e ou plus. Ici 2H (2 HL), 1-2-5-5. | Answer to the double: 4+ card minor. Here 2 HCP (2 HL), 1-2-5-5.} Pass Pass Pass
 
 [Event "Entrainement Interventions - Donne 342"]
 [Board "342"]
@@ -6017,11 +6056,12 @@ Pass
 [Deal "N:T962..A98.KQT754 KQJ73.6.KQ4.AJ82 A85.KQJT743.T72. 4.A9852.J653.963"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "2H"]
+[Contract "2HX"]
 [Result ""]
 [Auction "N"]
 Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 16H (17 HL), 5-1-3-4. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 16 HCP (17 HL), 5-1-3-4.} 2H {Intervention au palier de 2 : belle couleur, 6 cartes ou 14+ HL. Ici 10H (13 HL), 3-7-3-0. | Two-level overcall: good suit, 6 cards or 14+ HL. Here 10 HCP (13 HL), 3-7-3-0.} Pass {Passe. Ici 5H (5 HL), 1-5-4-3. | Pass. Here 5 HCP (5 HL), 1-5-4-3.}
-Pass {Passe. Ici 9H (11 HL), 4-0-3-6. | Pass. Here 9 HCP (11 HL), 4-0-3-6.} Pass {Passe. Ici 16H (17 HL), 5-1-3-4. | Pass. Here 16 HCP (17 HL), 5-1-3-4.}
+Pass {Passe. Ici 9H (11 HL), 4-0-3-6. | Pass. Here 9 HCP (11 HL), 4-0-3-6.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 16H (17 HL), 5-1-3-4. | Reopening double: short in their suit, or 18+ HCP. Here 16 HCP (17 HL), 5-1-3-4.} Pass Pass {Transforme le contre en punitif. Ici 5H (5 HL), 1-5-4-3. | Converts the double to penalties. Here 5 HCP (5 HL), 1-5-4-3.}
+Pass
 
 [Event "Entrainement Interventions - Donne 346"]
 [Board "346"]
@@ -6332,12 +6372,13 @@ Pass
 [Vulnerable "None"]
 [Deal "S:T.KQ6.AQT.KQ6543 AK982.AJ84.K94.J Q7.9532.8532.A87 J6543.T7.J76.T92"]
 [Scoring "MP"]
-[Declarer "W"]
-[Contract "1S"]
+[Declarer "N"]
+[Contract "2H"]
 [Result ""]
 [Auction "S"]
 1C {Mineure la plus longue (3-3 : 1♣). Ici 16H (18 HL), 1-3-3-6. | Longest minor (3-3: 1♣). Here 16 HCP (18 HL), 1-3-3-6.} 1S {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 16H (16 HL), 5-4-3-1. | Overcall: 5+ cards, good suit, 10-17 HL. Here 16 HCP (16 HL), 5-4-3-1.} Pass {Passe. Ici 6H (6 HL), 2-4-4-3. | Pass. Here 6 HCP (6 HL), 2-4-4-3.} Pass {Passe. Ici 2H (2 HL), 5-2-3-3. | Pass. Here 2 HCP (2 HL), 5-2-3-3.}
-Pass {Passe. Ici 16H (18 HL), 1-3-3-6. | Pass. Here 16 HCP (18 HL), 1-3-3-6.}
+X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 16H (18 HL), 1-3-3-6. | Reopening double: short in their suit, or 18+ HCP. Here 16 HCP (18 HL), 1-3-3-6.} Pass 2H {Réponse au contre : majeure 4e. Ici 6H (6 HL), 2-4-4-3. | Answer to the double: 4-card major. Here 6 HCP (6 HL), 2-4-4-3.} Pass
+Pass Pass
 
 [Event "Entrainement Interventions - Donne 364"]
 [Board "364"]
@@ -6383,12 +6424,14 @@ Pass Pass Pass
 [Vulnerable "None"]
 [Deal "E:98.AKQ62.653.972 T2.T743.AKQ9.JT4 KQ654.J8.T2.Q863 AJ73.95.J874.AK5"]
 [Scoring "MP"]
-[Declarer "E"]
-[Contract "1H"]
+[Declarer "N"]
+[Contract "2D"]
 [Result ""]
 [Auction "E"]
 Pass Pass Pass 1D {Mineure la plus longue (4-4 : 1♦). Ici 13H (13 HL), 4-2-4-3. | Longest minor (4-4: 1♦). Here 13 HCP (13 HL), 4-2-4-3.}
-1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 2-5-3-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 2-5-3-3.} Pass {Passe. Ici 10H (10 HL), 2-4-4-3. | Pass. Here 10 HCP (10 HL), 2-4-4-3.} Pass {Passe. Ici 8H (9 HL), 5-2-2-4. | Pass. Here 8 HCP (9 HL), 5-2-2-4.} Pass {Passe. Ici 13H (13 HL), 4-2-4-3. | Pass. Here 13 HCP (13 HL), 4-2-4-3.}
+1H {Intervention : 5+ cartes, belle couleur, 10-17 HL. Ici 9H (10 HL), 2-5-3-3. | Overcall: 5+ cards, good suit, 10-17 HL. Here 9 HCP (10 HL), 2-5-3-3.} Pass {Passe. Ici 10H (10 HL), 2-4-4-3. | Pass. Here 10 HCP (10 HL), 2-4-4-3.} Pass {Passe. Ici 8H (9 HL), 5-2-2-4. | Pass. Here 8 HCP (9 HL), 5-2-2-4.} X {Contre de réouverture : court dans leur couleur, ou 18+ H. Ici 13H (13 HL), 4-2-4-3. | Reopening double: short in their suit, or 18+ HCP. Here 13 HCP (13 HL), 4-2-4-3.}
+Pass 2D {Réponse au contre : retour à la couleur d'ouverture. Ici 10H (10 HL), 2-4-4-3. | Answer to the double: back to the opening suit. Here 10 HCP (10 HL), 2-4-4-3.} Pass Pass
+Pass
 
 [Event "Entrainement Interventions - Donne 367"]
 [Board "367"]

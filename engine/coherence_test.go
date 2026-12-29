@@ -219,10 +219,9 @@ func (st *coherenceStats) bid(t *testing.T, rs *RuleSet, d *Deal) []SeatCall {
 		}
 		st.checked++
 		sc := SeatCall{Seat: seat, Call: passCall, Seq: seq}
-		if chosen < 0 { // the double of a forcing bid, ignored
-			if r, _ := rs.chooseAfter(history, seat, feats[seat], map[string]bool{}, tr); r != nil {
-				chosen = slices.Index(st.rules, r)
-			}
+		if _, without := bothReadings(history, seat); without != nil { // the double of a forcing bid
+			r, _ := rs.chooseAfter(history, seat, feats[seat], map[string]bool{}, tr)
+			chosen = slices.Index(st.rules, r)
 		}
 		switch {
 		case chosen < 0:

@@ -1634,12 +1634,12 @@ Pass Pass {Pas de manche. Ici 11H (12 HL), 4-1-5-3. | No game. Here 11 HCP (12 H
 [Deal "S:T86.9643.QJ6.976 KQ9742.K2.743.Q8 AJ53.T87.KT2.AT5 .AQJ5.A985.KJ432"]
 [Scoring "MP"]
 [Declarer "W"]
-[Contract "3H"]
+[Contract "3S"]
 [Result ""]
 [Auction "S"]
 Pass 2S {2 faible : 6 cartes, 6-10 H (vulnérable : 7-10 H et 2 gros honneurs ; vulnérabilité favorable : 5-10 H). Ici 10H (12 HL), 6-2-3-2. | Weak two: 6 cards, 6-10 HCP (vulnerable: 7-10 HCP and 2 high honors; favorable vulnerability: 5-10 HCP). Here 10 HCP (12 HL), 6-2-3-2.} Pass 2NT {Relais avec espoir de manche, 15 HL et plus. Ici 15H (16 HL), 0-4-4-5. | Relay with game interest, 15+ HL. Here 15 HCP (16 HL), 0-4-4-5.}
-Pass 3H {Maximum : As ou Roi dans la couleur. Ici 10H (12 HL), 6-2-3-2. | Maximum: ace or king in the suit. Here 10 HCP (12 HL), 6-2-3-2.} Pass Pass {Passe. Ici 15H (16 HL), 0-4-4-5. | Pass. Here 15 HCP (16 HL), 0-4-4-5.}
-Pass
+Pass 3H {Maximum : As ou Roi dans la couleur. Ici 10H (12 HL), 6-2-3-2. | Maximum: ace or king in the suit. Here 10 HCP (12 HL), 6-2-3-2.} Pass 3S {Pas de manche : retour à la majeure. Ici 15H (16 HL), 0-4-4-5. | No game: back to the major. Here 15 HCP (16 HL), 0-4-4-5.}
+Pass Pass {Conclusion du partenaire : passe. Ici 10H (12 HL), 6-2-3-2. | Partner has signed off: pass. Here 10 HCP (12 HL), 6-2-3-2.} Pass
 
 [Event "Entrainement 2 faible - Donne 96"]
 [Board "96"]

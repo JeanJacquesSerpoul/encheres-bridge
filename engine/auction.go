@@ -27,8 +27,8 @@ type SeatCall struct {
 	Why    fallback // why there is no rule
 	Denied *Rule    // illegalBy: the rule whose call was illegal
 	Seq    []string // the sequence the pair saw, in rule notation
-	// Undoubled: no rule covers Seq, and the rule was found by leaving out the
-	// opponents' doubles of the pair's forcing calls (see undoubled).
+	// Undoubled: the rule covers Seq without the opponents' double of a forcing
+	// bid of the pair (see bothReadings).
 	Undoubled bool
 	Trace     []traceStep
 }
@@ -83,40 +83,40 @@ func pairSequence(history []SeatCall, seat int) []string {
 	return seq
 }
 
-// undoubled is pairSequence without the opponents' doubles of a forcing bid of
-// the pair (Stayman, a transfer, a fourth suit...), and whether there was one.
-// The bid still asks its question: where no rule says what the double changes,
-// the pair carries on as if the opponent had passed.
-func undoubled(history []SeatCall, seat int) ([]string, bool) {
-	var kept []SeatCall
-	var last *SeatCall // the last bid
+// bothReadings is the auction as the pair of seat reads it: pairSequence, and,
+// when an opponent doubled a forcing bid of the pair (Stayman, a transfer, a
+// fourth suit...), the same without that double. The bid still asks its
+// question: unless a rule says what the double changes, the pair carries on as
+// if the opponent had passed. In the first reading the double is marked
+// (ignoredDouble), so that a generic rule does not take it for one more call.
+// without is nil when there is no such double.
+func bothReadings(history []SeatCall, seat int) (seen, without []string) {
+	var last *Rule // of the last bid
 	found := false
-	for i := range history {
-		c := &history[i]
+	for _, c := range history {
 		if c.Call.IsBid() {
-			last = c
+			last = c.Rule
 		}
-		if c.Call.Kind == KindDouble && sideOf(c.Seat) != sideOf(seat) &&
-			last.Rule != nil && contextForcing[last.Rule.Forcing] {
+		ours := sideOf(c.Seat) == sideOf(seat)
+		tok := pairSequence([]SeatCall{c}, seat)
+		if c.Call.Kind == KindDouble && !ours && last != nil && contextForcing[last.Forcing] {
 			found = true
+			seen = append(seen, ignoredDouble)
 			continue
 		}
-		kept = append(kept, *c)
+		seen, without = append(seen, tok...), append(without, tok...)
 	}
-	return pairSequence(kept, seat), found
+	if !found {
+		without = nil
+	}
+	return seen, without
 }
 
-// chooseAfter is the rule the seat follows after history: the first that covers the
-// sequence its pair sees, else, after a doubled forcing bid, the first that
-// covers the sequence without that double.
-func (rs *RuleSet) chooseAfter(history []SeatCall, seat int, f *features, options map[string]bool, trump string) (r *Rule, without bool) {
-	if r = rs.choose(pairSequence(history, seat), f, options, trump); r != nil {
-		return r, false
-	}
-	if seq, doubled := undoubled(history, seat); doubled {
-		r = rs.choose(seq, f, options, trump)
-	}
-	return r, r != nil
+// chooseAfter is the rule the seat follows after history. ignored reports that
+// it only covers the sequence without the double of a forcing bid.
+func (rs *RuleSet) chooseAfter(history []SeatCall, seat int, f *features, options map[string]bool, trump string) (r *Rule, ignored bool) {
+	seen, without := bothReadings(history, seat)
+	return rs.chooseEither(seen, without, f, options, trump)
 }
 
 // legalCall reports whether seat may make call after history.
@@ -241,8 +241,8 @@ func (e *Engine) Run() []SeatCall {
 		seq := pairSequence(history, seat)
 		sc := SeatCall{Seat: seat, Call: passCall, Seq: seq}
 		setContext(feats[seat], history, seat)
-		r, without := e.rules[sideOf(seat)].chooseAfter(history, seat, feats[seat], e.options, trump[sideOf(seat)])
-		sc.Undoubled = without
+		r, ignored := e.rules[sideOf(seat)].chooseAfter(history, seat, feats[seat], e.options, trump[sideOf(seat)])
+		sc.Undoubled = ignored
 		switch {
 		case r == nil:
 			sc.Why = noRule

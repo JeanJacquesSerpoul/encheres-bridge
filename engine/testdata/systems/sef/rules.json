@@ -32117,6 +32117,176 @@
   "status": "infere"
  },
  {
+  "id": "rev.iv.CS.4H",
+  "seq": "1C 1S (2D) 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Fit ♥, manche",
+  "meaning_en": "♥ fit, game",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.DS.4H",
+  "seq": "1D 1S (2C) 2H",
+  "call": "4H",
+  "cond": "H >= 4 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Fit ♥, manche",
+  "meaning_en": "♥ fit, game",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CH.4H",
+  "seq": "1C 1H (1S) 2D",
+  "call": "4H",
+  "cond": "H >= 6 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Majeure 6e : manche",
+  "meaning_en": "Six-card major: game",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CS.4S",
+  "seq": "1C 1S (2D) 2H",
+  "call": "4S",
+  "cond": "S >= 6 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Majeure 6e : manche",
+  "meaning_en": "Six-card major: game",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.DS.4S",
+  "seq": "1D 1S (2C) 2H",
+  "call": "4S",
+  "cond": "S >= 6 and hl >= 8",
+  "forcing": "SO",
+  "meaning": "Majeure 6e : manche",
+  "meaning_en": "Six-card major: game",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CH.3NT",
+  "seq": "1C 1H (1S) 2D",
+  "call": "3NT",
+  "cond": "hl >= 8 and stop('S')",
+  "forcing": "SO",
+  "meaning": "Manche à SA, arrêt dans leur couleur",
+  "meaning_en": "Game in NT, stopper in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CS.3NT",
+  "seq": "1C 1S (2D) 2H",
+  "call": "3NT",
+  "cond": "hl >= 8 and stop('D')",
+  "forcing": "SO",
+  "meaning": "Manche à SA, arrêt dans leur couleur",
+  "meaning_en": "Game in NT, stopper in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.DS.3NT",
+  "seq": "1D 1S (2C) 2H",
+  "call": "3NT",
+  "cond": "hl >= 8 and stop('C')",
+  "forcing": "SO",
+  "meaning": "Manche à SA, arrêt dans leur couleur",
+  "meaning_en": "Game in NT, stopper in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CH.2H",
+  "seq": "1C 1H (1S) 2D",
+  "call": "2H",
+  "cond": "H >= 5",
+  "forcing": "NF",
+  "meaning": "5+ cartes, minimum ou sans arrêt",
+  "meaning_en": "5+ cards, minimum or no stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CS.2S",
+  "seq": "1C 1S (2D) 2H",
+  "call": "2S",
+  "cond": "S >= 5",
+  "forcing": "NF",
+  "meaning": "5+ cartes, minimum ou sans arrêt",
+  "meaning_en": "5+ cards, minimum or no stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.DS.2S",
+  "seq": "1D 1S (2C) 2H",
+  "call": "2S",
+  "cond": "S >= 5",
+  "forcing": "NF",
+  "meaning": "5+ cartes, minimum ou sans arrêt",
+  "meaning_en": "5+ cards, minimum or no stopper",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CH.2NT",
+  "seq": "1C 1H (1S) 2D",
+  "call": "2NT",
+  "cond": "stop('S')",
+  "forcing": "NF",
+  "meaning": "Minimum, arrêt dans leur couleur",
+  "meaning_en": "Minimum, stopper in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CS.2NT",
+  "seq": "1C 1S (2D) 2H",
+  "call": "2NT",
+  "cond": "stop('D')",
+  "forcing": "NF",
+  "meaning": "Minimum, arrêt dans leur couleur",
+  "meaning_en": "Minimum, stopper in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.DS.2NT",
+  "seq": "1D 1S (2C) 2H",
+  "call": "2NT",
+  "cond": "stop('C')",
+  "forcing": "NF",
+  "meaning": "Minimum, arrêt dans leur couleur",
+  "meaning_en": "Minimum, stopper in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CH.3C",
+  "seq": "1C 1H (1S) 2D",
+  "call": "3C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Préférence pour la mineure de l'ouvreur",
+  "meaning_en": "Preference for opener's minor",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.CS.3C",
+  "seq": "1C 1S (2D) 2H",
+  "call": "3C",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Préférence pour la mineure de l'ouvreur",
+  "meaning_en": "Preference for opener's minor",
+  "status": "infere"
+ },
+ {
+  "id": "rev.iv.DS.3D",
+  "seq": "1D 1S (2C) 2H",
+  "call": "3D",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Préférence pour la mineure de l'ouvreur",
+  "meaning_en": "Preference for opener's minor",
+  "status": "infere"
+ },
+ {
   "id": "rev.a.2NT.r",
   "seq": "1C|1D 1S 2H 2NT",
   "call": "3NT",
@@ -40570,10 +40740,50 @@
   "status": "infere"
  },
  {
+  "id": "2H.2NT.x.3H",
+  "seq": "2H 2NT 3C|3D",
+  "call": "3H",
+  "cond": "true",
+  "forcing": "SO",
+  "meaning": "Pas de manche : retour à la majeure",
+  "meaning_en": "No game: back to the major",
+  "status": "infere"
+ },
+ {
+  "id": "2S.2NT.x.3S",
+  "seq": "2S 2NT 3C|3D|3H",
+  "call": "3S",
+  "cond": "true",
+  "forcing": "SO",
+  "meaning": "Pas de manche : retour à la majeure",
+  "meaning_en": "No game: back to the major",
+  "status": "infere"
+ },
+ {
+  "id": "2H.2NT.x.3H.p",
+  "seq": "2H 2NT 3C|3D 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Conclusion du partenaire : passe",
+  "meaning_en": "Partner has signed off: pass",
+  "status": "infere"
+ },
+ {
+  "id": "2S.2NT.x.3S.p",
+  "seq": "2S 2NT 3C|3D|3H 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Conclusion du partenaire : passe",
+  "meaning_en": "Partner has signed off: pass",
+  "status": "infere"
+ },
+ {
   "id": "2H.x.pass",
   "seq": [
    "2H 3H|4H",
-   "2H 2NT 3C|3D|3H|3S|3NT|4C|4D|4H|4S"
+   "2H 2NT 3H|3S|3NT|4C|4D|4H|4S"
   ],
   "call": "P",
   "cond": "true",
@@ -40586,7 +40796,7 @@
   "id": "2S.x.pass",
   "seq": [
    "2S 3S|4S",
-   "2S 2NT 3C|3D|3H|3S|3NT|4C|4D|4H|4S"
+   "2S 2NT 3S|3NT|4C|4D|4H|4S"
   ],
   "call": "P",
   "cond": "true",
@@ -41217,7 +41427,7 @@
  },
  {
   "id": "gen.o4.pass",
-  "seq": "* * * 1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S",
+  "seq": "1C|1D|1H|1S|1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S 1C|1D|1H|1S|1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S 1C|1D|1H|1S|1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S 1NT|2C|2D|2H|2S|2NT|3C|3D|3H|3S",
   "call": "P",
   "cond": "true",
   "forcing": "NF",

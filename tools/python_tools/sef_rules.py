@@ -252,21 +252,29 @@ def features(h):
 
 
 # ---------------------------------------------------------------- choix
+# Contre adverse d'une enchère forcing (both_readings) : un motif peut le nommer, « (X) », aucun joker ne le remplace.
+IGNORED = '(X)!'
+
+
 def _match(pattern, seq):
     p, s = pattern.split(), seq.split()
     if p and p[0] == '**':            # ** = n'importe quel début (0 ou plusieurs enchères)
         p = p[1:]
         if len(s) < len(p):
             return False
+        if IGNORED in s[:len(s) - len(p)]:
+            return False
         s = s[len(s) - len(p):] if p else []
     if len(p) != len(s):
         return False
     for pt, st in zip(p, s):
         if pt == '*':
+            if st == IGNORED:
+                return False
             continue
         if pt.startswith('(') != st.startswith('('):
             return False
-        if st.strip('()') not in pt.strip('()').split('|'):
+        if st.strip('()!') not in pt.strip('()').split('|'):
             return False
     return True
 
@@ -332,28 +340,24 @@ def context(history, seat):
     return {'lvl': lvl, 'p_suit': p_suit, 'p_len': p_len, 'p_forcing': p_forcing}
 
 
-def pair_sequence(history, seat):
+def both_readings(history, seat):
     """Séquence vue par la paire de `seat` : ses appels, et ceux des adversaires entre parenthèses, passes omises.
+    Rend (vue, sans) : si l'adversaire a contré une enchère forcing de la paire, `sans` est la même séquence sans ce
+    contre, marqué IGNORED dans `vue` ; sinon `sans` vaut None (§ 6 de la spécification).
     history : liste de (siège, appel, règle ou None), dans l'ordre."""
-    seq = []
-    for who, call, _r in history:
-        if who % 2 == seat % 2:
-            seq.append(call)
-        elif call != 'P':
-            seq.append('(%s)' % call)
-    return ' '.join(seq)
-
-
-def undoubled(history, seat):
-    """L'enchère sans les contres adverses d'une enchère forcing de la paire (§ 6 de la spécification)."""
-    kept, last = [], None
+    seen, without, last, found = [], [], None, False
     for who, call, r in history:
         if call[0].isdigit():
             last = r
-        if call == 'X' and who % 2 != seat % 2 and last and last['forcing'] in CTX_FORCING:
-            continue
-        kept.append((who, call, r))
-    return kept
+        ours = who % 2 == seat % 2
+        if call == 'X' and not ours and last and last['forcing'] in CTX_FORCING:
+            found = True
+            seen.append(IGNORED)
+        elif ours or call != 'P':
+            tok = call if ours else '(%s)' % call
+            seen.append(tok)
+            without.append(tok)
+    return ' '.join(seen), ' '.join(without) if found else None
 
 
 def seq_level(seq):
@@ -362,10 +366,11 @@ def seq_level(seq):
     return max(lv or [0])
 
 
-def choose(rules, seq, hand, options=(), trump=None, vul=False, opp_vul=False, seat=1, ctx=None):
+def choose(rules, seq, hand, options=(), trump=None, vul=False, opp_vul=False, seat=1, ctx=None, without=None):
     """vul / opp_vul : vulnérabilité du camp qui parle / du camp adverse.
     seat : rang du joueur qui parle dans le tour d'enchères (1 = donneur … 4).
-    ctx : contexte de l'enchère (voir context) ; par défaut, lvl lu dans seq, sans couleur du partenaire."""
+    ctx : contexte de l'enchère (voir context) ; par défaut, lvl lu dans seq, sans couleur du partenaire.
+    without : seconde lecture de la séquence, sans les contres d'enchères forcing (voir both_readings)."""
     env = features(hand)
     env.update(vul=bool(vul), opp_vul=bool(opp_vul), seat=int(seat))
     ctx = ctx or {'lvl': seq_level(seq), 'p_suit': '', 'p_len': 0, 'p_forcing': False}
@@ -374,20 +379,15 @@ def choose(rules, seq, hand, options=(), trump=None, vul=False, opp_vul=False, s
     for r in rules:
         if r.get('option') and r['option'] not in options:
             continue
-        if rule_matches(r, seq, trump) and eval(r['_code'], {'__builtins__': {}}, env):
+        if (rule_matches(r, seq, trump) or (without is not None and rule_matches(r, without, trump))) and eval(r['_code'], {'__builtins__': {}}, env):
             return r
     return None
 
 
 def choose_after(rules, history, seat, hand, *args):
-    """Règle suivie par `seat` après history : la séquence vue par sa paire, sinon, après une enchère forcing
-    contrée, la même séquence sans ce contre. args : ceux de choose, après la main."""
-    r = choose(rules, pair_sequence(history, seat), hand, *args)
-    if r is None:
-        kept = undoubled(history, seat)
-        if len(kept) < len(history):
-            r = choose(rules, pair_sequence(kept, seat), hand, *args)
-    return r
+    """Règle suivie par `seat` après history. args : ceux de choose, de options à ctx."""
+    seen, without = both_readings(history, seat)
+    return choose(rules, seen, hand, *args, without=without)
 
 
 # ---------------------------------------------------------------- simulation

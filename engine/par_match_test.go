@@ -51,7 +51,7 @@ type matchResult struct {
 // passedOut is the rule of the final contract when it is a forcing bid that
 // the old rules' pair let play doubled: a Stayman or a transfer doubled for
 // the lead, that its opener passes because no rule answers it, doubled or not
-// (undoubled). "" otherwise.
+// (bothReadings). "" otherwise.
 func passedOut(calls []SeatCall, was int) string {
 	contract, declarer, doubled := finalContract(calls)
 	if declarer < 0 || !contract.IsBid() || !doubled || sideOf(declarer) != was {

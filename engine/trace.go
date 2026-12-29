@@ -46,8 +46,8 @@ func traceCall(sc *SeatCall, f *features) []traceStep {
 	}}
 	if sc.Undoubled {
 		steps = append(steps, traceStep{
-			fr: "Séquence contrée non prévue : le contre de l'enchère forcing est ignoré",
-			en: "Doubled sequence not covered: the double of the forcing bid is ignored", note: true,
+			fr: "Le contre adverse de l'enchère forcing est ignoré",
+			en: "The opponents' double of the forcing bid is ignored", note: true,
 		})
 	}
 	switch sc.Why {

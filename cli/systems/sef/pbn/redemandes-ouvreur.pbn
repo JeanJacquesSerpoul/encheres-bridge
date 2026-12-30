@@ -1166,12 +1166,12 @@ Pass {Contrat final atteint (defaut). Ici 12H (14 HL), 0-4-3-6. | Final contract
 [Deal "S:Q.AQJ96.KJ54.Q65 874.K4.AQ6.T9872 KJ62.T875.932.K4 AT953.32.T87.AJ3"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4H"]
+[Contract "3H"]
 [Result ""]
 [Auction "S"]
 1H {5+ cœurs, 12+ H. Ici 15H (15 HL), 1-5-4-3. | 5+ hearts, 12+ HCP. Here 15 HCP (15 HL), 1-5-4-3.} Pass 2H {Soutien simple. Ici 7H (7 HL), 4-4-3-2. | Simple raise. Here 7 HCP (7 HL), 4-4-3-2.} Pass
 2NT {Enchere d'essai generalisee. Ici 15H (15 HL), 1-5-4-3. | General help-suit game try. Here 15 HCP (15 HL), 1-5-4-3.} Pass 3H {Minimum. Ici 7H (7 HL), 4-4-3-2. | Minimum. Here 7 HCP (7 HL), 4-4-3-2.} Pass
-4H {Manche (les suites de chelem ne sont pas codees). Ici 15H (15 HL), 1-5-4-3. | Game (slam continuations are not coded). Here 15 HCP (15 HL), 1-5-4-3.} Pass Pass {Contrat final atteint (defaut). Ici 7H (7 HL), 4-4-3-2. | Final contract reached (default). Here 7 HCP (7 HL), 4-4-3-2.} Pass
+Pass {Proposition de manche déclinée. Ici 15H (15 HL), 1-5-4-3. | Game try declined. Here 15 HCP (15 HL), 1-5-4-3.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 67"]
 [Board "67"]
@@ -2742,12 +2742,12 @@ Pass {Contrat final atteint (defaut). Ici 12H (11 HL), 1-3-4-5. | Final contract
 [Deal "S:Q8754.K5.AKJ97.8 KT.AT84.85.Q6532 J93.J632.T6.KJT7 A62.Q97.Q432.A94"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4S"]
+[Contract "3S"]
 [Result ""]
 [Auction "S"]
 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (14 HL), 5-2-5-1. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (14 HL), 5-2-5-1.} Pass 2S {Soutien simple. Ici 6H (6 HL), 3-4-2-4. | Simple raise. Here 6 HCP (6 HL), 3-4-2-4.} Pass
 2NT {Enchere d'essai generalisee. Ici 13H (14 HL), 5-2-5-1. | General help-suit game try. Here 13 HCP (14 HL), 5-2-5-1.} Pass 3S {Minimum. Ici 6H (6 HL), 3-4-2-4. | Minimum. Here 6 HCP (6 HL), 3-4-2-4.} Pass
-4S {Accepte l'invitation. Ici 13H (14 HL), 5-2-5-1. | Accepts the invitation. Here 13 HCP (14 HL), 5-2-5-1.} Pass Pass {Contrat final atteint (defaut). Ici 6H (6 HL), 3-4-2-4. | Final contract reached (default). Here 6 HCP (6 HL), 3-4-2-4.} Pass
+Pass {Proposition de manche déclinée. Ici 13H (14 HL), 5-2-5-1. | Game try declined. Here 13 HCP (14 HL), 5-2-5-1.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 156"]
 [Board "156"]
@@ -2917,12 +2917,12 @@ Pass {Contrat final atteint (defaut). Ici 12H (12 HL), 5-3-2-3. | Final contract
 [Deal "S:AK962.6.85.KQT98 753.KJ8.KJ932.A4 QT8.532.AT64.J73 J4.AQT974.Q7.652"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4S"]
+[Contract "3S"]
 [Result ""]
 [Auction "S"]
 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 12H (14 HL), 5-1-2-5. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 12 HCP (14 HL), 5-1-2-5.} Pass 2S {Soutien simple. Ici 7H (7 HL), 3-3-4-3. | Simple raise. Here 7 HCP (7 HL), 3-3-4-3.} Pass
 2NT {Enchere d'essai generalisee. Ici 12H (14 HL), 5-1-2-5. | General help-suit game try. Here 12 HCP (14 HL), 5-1-2-5.} Pass 3S {Minimum. Ici 7H (7 HL), 3-3-4-3. | Minimum. Here 7 HCP (7 HL), 3-3-4-3.} Pass
-4S {Accepte l'invitation. Ici 12H (14 HL), 5-1-2-5. | Accepts the invitation. Here 12 HCP (14 HL), 5-1-2-5.} Pass Pass {Contrat final atteint (defaut). Ici 7H (7 HL), 3-3-4-3. | Final contract reached (default). Here 7 HCP (7 HL), 3-3-4-3.} Pass
+Pass {Proposition de manche déclinée. Ici 12H (14 HL), 5-1-2-5. | Game try declined. Here 12 HCP (14 HL), 5-1-2-5.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 166"]
 [Board "166"]
@@ -10064,13 +10064,12 @@ Pass Pass {Contrat final atteint (défaut). Ici 13H (14 HL), 5-2-2-4. | Final co
 [Deal "W:Q6.J6.K9854.K953 J72.AKQT98.Q76.Q T8543.4.AJ3.A842 AK9.7532.T2.JT76"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4H"]
+[Contract "3H"]
 [Result ""]
 [Auction "W"]
 Pass 1H {5+ cœurs, 12+ H. Ici 14H (15 HL), 3-6-3-1. | 5+ hearts, 12+ HCP. Here 14 HCP (15 HL), 3-6-3-1.} Pass 2H {Soutien simple. Ici 8H (8 HL), 3-4-2-4. | Simple raise. Here 8 HCP (8 HL), 3-4-2-4.}
 Pass 2NT {Enchère d'essai généralisée. Ici 14H (15 HL), 3-6-3-1. | General help-suit game try. Here 14 HCP (15 HL), 3-6-3-1.} Pass 3H {Minimum. Ici 8H (8 HL), 3-4-2-4. | Minimum. Here 8 HCP (8 HL), 3-4-2-4.}
-Pass 4H {Manche (les suites de chelem ne sont pas codées). Ici 14H (15 HL), 3-6-3-1. | Game (slam continuations are not coded). Here 14 HCP (15 HL), 3-6-3-1.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 3-4-2-4. | Final contract reached (default). Here 8 HCP (8 HL), 3-4-2-4.}
-Pass
+Pass Pass {Proposition de manche déclinée. Ici 14H (15 HL), 3-6-3-1. | Game try declined. Here 14 HCP (15 HL), 3-6-3-1.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 569"]
 [Board "569"]
@@ -11759,12 +11758,12 @@ Pass
 [Deal "E:AQ.AK965.T973.QT J86.Q8.K62.J7543 K9732.J43.854.A8 T54.T72.AQJ.K962"]
 [Scoring "MP"]
 [Declarer "E"]
-[Contract "4H"]
+[Contract "3H"]
 [Result ""]
 [Auction "E"]
 1H {5+ cœurs, 12+ H. Ici 15H (15 HL), 2-5-4-2. | 5+ hearts, 12+ HCP. Here 15 HCP (15 HL), 2-5-4-2.} Pass 2H {Soutien simple. Ici 8H (8 HL), 5-3-3-2. | Simple raise. Here 8 HCP (8 HL), 5-3-3-2.} Pass
 2NT {Enchère d'essai généralisée. Ici 15H (15 HL), 2-5-4-2. | General help-suit game try. Here 15 HCP (15 HL), 2-5-4-2.} Pass 3H {Minimum. Ici 8H (8 HL), 5-3-3-2. | Minimum. Here 8 HCP (8 HL), 5-3-3-2.} Pass
-4H {Manche (les suites de chelem ne sont pas codées). Ici 15H (15 HL), 2-5-4-2. | Game (slam continuations are not coded). Here 15 HCP (15 HL), 2-5-4-2.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 5-3-3-2. | Final contract reached (default). Here 8 HCP (8 HL), 5-3-3-2.} Pass
+Pass {Proposition de manche déclinée. Ici 15H (15 HL), 2-5-4-2. | Game try declined. Here 15 HCP (15 HL), 2-5-4-2.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 663"]
 [Board "663"]
@@ -16312,13 +16311,12 @@ Pass {Minimum : passe. Ici 9H (9 HL), 3-3-4-3. | Minimum: pass. Here 9 HCP (9 HL
 [Deal "E:76.Q42.AJ842.543 KT82.AK875.T.A96 AJ93.6.9653.KQJ2 Q54.JT93.KQ7.T87"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4H"]
+[Contract "3H"]
 [Result ""]
 [Auction "E"]
 Pass 1H {5+ cœurs, 12+ H. Ici 14H (15 HL), 4-5-1-3. | 5+ hearts, 12+ HCP. Here 14 HCP (15 HL), 4-5-1-3.} Pass 2H {Soutien simple. Ici 8H (8 HL), 3-4-3-3. | Simple raise. Here 8 HCP (8 HL), 3-4-3-3.}
 Pass 2NT {Enchère d'essai généralisée. Ici 14H (15 HL), 4-5-1-3. | General help-suit game try. Here 14 HCP (15 HL), 4-5-1-3.} Pass 3H {Minimum. Ici 8H (8 HL), 3-4-3-3. | Minimum. Here 8 HCP (8 HL), 3-4-3-3.}
-Pass 4H {Manche (les suites de chelem ne sont pas codées). Ici 14H (15 HL), 4-5-1-3. | Game (slam continuations are not coded). Here 14 HCP (15 HL), 4-5-1-3.} Pass Pass {Contrat final atteint (défaut). Ici 8H (8 HL), 3-4-3-3. | Final contract reached (default). Here 8 HCP (8 HL), 3-4-3-3.}
-Pass
+Pass Pass {Proposition de manche déclinée. Ici 14H (15 HL), 4-5-1-3. | Game try declined. Here 14 HCP (15 HL), 4-5-1-3.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 915"]
 [Board "915"]
@@ -16761,13 +16759,12 @@ Pass Pass 1H {5+ cœurs, 12+ H. Ici 13H (14 HL), 2-5-1-5. | 5+ hearts, 12+ HCP. 
 [Deal "S:854.A98.AJ.87643 JT2.752.982.QT92 Q9763.QJT6.KT.AK AK.K43.Q76543.J5"]
 [Scoring "MP"]
 [Declarer "N"]
-[Contract "4S"]
+[Contract "3S"]
 [Result ""]
 [Auction "S"]
 Pass Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 15H (14 HL), 5-4-2-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 15 HCP (14 HL), 5-4-2-2.} Pass
 2S {Soutien simple. Ici 9H (8 HL), 3-3-2-5. | Simple raise. Here 9 HCP (8 HL), 3-3-2-5.} Pass 2NT {Enchère d'essai généralisée. Ici 15H (14 HL), 5-4-2-2. | General help-suit game try. Here 15 HCP (14 HL), 5-4-2-2.} Pass
-3S {Minimum. Ici 9H (8 HL), 3-3-2-5. | Minimum. Here 9 HCP (8 HL), 3-3-2-5.} Pass 4S {Accepte l'invitation. Ici 15H (14 HL), 5-4-2-2. | Accepts the invitation. Here 15 HCP (14 HL), 5-4-2-2.} Pass
-Pass {Contrat final atteint (défaut). Ici 9H (8 HL), 3-3-2-5. | Final contract reached (default). Here 9 HCP (8 HL), 3-3-2-5.} Pass
+3S {Minimum. Ici 9H (8 HL), 3-3-2-5. | Minimum. Here 9 HCP (8 HL), 3-3-2-5.} Pass Pass {Proposition de manche déclinée. Ici 15H (14 HL), 5-4-2-2. | Game try declined. Here 15 HCP (14 HL), 5-4-2-2.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 940"]
 [Board "940"]
@@ -16889,13 +16886,12 @@ Pass Pass {Contrat final atteint (défaut). Ici 14H (14 HL), 4-4-2-3. | Final co
 [Deal "E:6.AQJ8.843.T9873 KQ985.2.KT652.KQ J32.KT54.AJ97.A5 AT74.9763.Q.J642"]
 [Scoring "MP"]
 [Declarer "S"]
-[Contract "4S"]
+[Contract "3S"]
 [Result ""]
 [Auction "E"]
 Pass 1S {5+ piques, 12+ H (5-5 majeur : 1♠). Ici 13H (13 HL), 5-1-5-2. | 5+ spades, 12+ HCP (5-5 in the majors: 1♠). Here 13 HCP (13 HL), 5-1-5-2.} Pass 2S {Soutien simple. Ici 7H (6 HL), 4-4-1-4. | Simple raise. Here 7 HCP (6 HL), 4-4-1-4.}
 Pass 2NT {Enchère d'essai généralisée. Ici 13H (13 HL), 5-1-5-2. | General help-suit game try. Here 13 HCP (13 HL), 5-1-5-2.} Pass 3S {Minimum. Ici 7H (6 HL), 4-4-1-4. | Minimum. Here 7 HCP (6 HL), 4-4-1-4.}
-Pass 4S {Accepte l'invitation. Ici 13H (13 HL), 5-1-5-2. | Accepts the invitation. Here 13 HCP (13 HL), 5-1-5-2.} Pass Pass {Contrat final atteint (défaut). Ici 7H (6 HL), 4-4-1-4. | Final contract reached (default). Here 7 HCP (6 HL), 4-4-1-4.}
-Pass
+Pass Pass {Proposition de manche déclinée. Ici 13H (13 HL), 5-1-5-2. | Game try declined. Here 13 HCP (13 HL), 5-1-5-2.} Pass
 
 [Event "Entrainement Redemandes de l'ouvreur - Donne 947"]
 [Board "947"]

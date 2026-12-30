@@ -16583,6 +16583,496 @@
   "status": "infere"
  },
  {
+  "id": "s1.H.2S",
+  "seq": "(1H) P (2H)",
+  "call": "2S",
+  "cond": "S >= 5 and S == max(S, H, D, C) and top('S') >= 1 and ((S >= 6 and hcp >= 9) or (hcp_in('S') >= 5 and hcp >= 10))",
+  "forcing": "NF",
+  "meaning": "Naturel : 5+ belles cartes",
+  "meaning_en": "Natural: 5+ good cards",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3H",
+  "seq": "(1S) P (2S)",
+  "call": "3H",
+  "cond": "H == max(S, H, D, C) and ((H >= 6 and top('H') >= 1 and hcp >= 10) or (H >= 5 and top('H') >= 2 and hcp >= 12))",
+  "forcing": "NF",
+  "meaning": "Naturel : 6 cartes, ou 5 belles cartes et une ouverture",
+  "meaning_en": "Natural: 6 cards, or 5 good cards with opening values",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.fort",
+  "seq": "(1H) P (2H)",
+  "call": "X",
+  "cond": "hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre, main très forte",
+  "meaning_en": "Double, very strong hand",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.fort",
+  "seq": "(1S) P (2S)",
+  "call": "X",
+  "cond": "hcp >= 18",
+  "forcing": "TO",
+  "meaning": "Contre, main très forte",
+  "meaning_en": "Double, very strong hand",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X",
+  "seq": "(1H) P (2H)",
+  "call": "X",
+  "cond": "H <= 2 and ((S >= 4 and hcp >= 12) or (S >= 3 and hcp >= 14))",
+  "forcing": "TO",
+  "meaning": "Contre d'appel, court dans leur couleur",
+  "meaning_en": "Takeout double, short in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X",
+  "seq": "(1S) P (2S)",
+  "call": "X",
+  "cond": "S <= 2 and ((H >= 4 and hcp >= 12) or (H >= 3 and hcp >= 14))",
+  "forcing": "TO",
+  "meaning": "Contre d'appel, court dans leur couleur",
+  "meaning_en": "Takeout double, short in their suit",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.3D",
+  "seq": "(1H) P (2H)",
+  "call": "3D",
+  "cond": "D == max(S, H, D, C) and (((D >= 6) and top('D') >= 1 and hcp >= 11) or (D >= 5 and top('D') >= 2 and hcp >= 12))",
+  "forcing": "NF",
+  "meaning": "Naturel : 6 cartes, ou 5 belles cartes et une ouverture",
+  "meaning_en": "Natural: 6 cards, or 5 good cards with opening values",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.3C",
+  "seq": "(1H) P (2H)",
+  "call": "3C",
+  "cond": "C == max(S, H, D, C) and (((C >= 6) and top('C') >= 1 and hcp >= 11) or (C >= 5 and top('C') >= 2 and hcp >= 12))",
+  "forcing": "NF",
+  "meaning": "Naturel : 6 cartes, ou 5 belles cartes et une ouverture",
+  "meaning_en": "Natural: 6 cards, or 5 good cards with opening values",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3D",
+  "seq": "(1S) P (2S)",
+  "call": "3D",
+  "cond": "D == max(S, H, D, C) and (((D >= 6) and top('D') >= 1 and hcp >= 11) or (D >= 5 and top('D') >= 2 and hcp >= 12))",
+  "forcing": "NF",
+  "meaning": "Naturel : 6 cartes, ou 5 belles cartes et une ouverture",
+  "meaning_en": "Natural: 6 cards, or 5 good cards with opening values",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3C",
+  "seq": "(1S) P (2S)",
+  "call": "3C",
+  "cond": "C == max(S, H, D, C) and (((C >= 6) and top('C') >= 1 and hcp >= 11) or (C >= 5 and top('C') >= 2 and hcp >= 12))",
+  "forcing": "NF",
+  "meaning": "Naturel : 6 cartes, ou 5 belles cartes et une ouverture",
+  "meaning_en": "Natural: 6 cards, or 5 good cards with opening values",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.4S",
+  "seq": "(1H) P (2H) X",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 12",
+  "forcing": "SO",
+  "meaning": "4+ cartes : manche",
+  "meaning_en": "4+ cards: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.3S",
+  "seq": "(1H) P (2H) X",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 9",
+  "forcing": "INV",
+  "meaning": "4+ cartes, propose la manche",
+  "meaning_en": "4+ cards, invites game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.4H",
+  "seq": "(1S) P (2S) X",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 12",
+  "forcing": "SO",
+  "meaning": "4+ cartes : manche",
+  "meaning_en": "4+ cards: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.3NT",
+  "seq": "(1H) P (2H) X",
+  "call": "3NT",
+  "cond": "stop('H') and hcp >= 12",
+  "forcing": "SO",
+  "meaning": "Arrêt : manche",
+  "meaning_en": "Stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.P",
+  "seq": "(1H) P (2H) X",
+  "call": "P",
+  "cond": "H >= 5 or (H >= 4 and top('H') >= 2)",
+  "forcing": "NF",
+  "meaning": "Passe punitif : la défense y est",
+  "meaning_en": "Penalty pass: the defence is there",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.3NT",
+  "seq": "(1S) P (2S) X",
+  "call": "3NT",
+  "cond": "stop('S') and hcp >= 12",
+  "forcing": "SO",
+  "meaning": "Arrêt : manche",
+  "meaning_en": "Stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.P",
+  "seq": "(1S) P (2S) X",
+  "call": "P",
+  "cond": "S >= 5 or (S >= 4 and top('S') >= 2)",
+  "forcing": "NF",
+  "meaning": "Passe punitif : la défense y est",
+  "meaning_en": "Penalty pass: the defence is there",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.2S",
+  "seq": "(1H) P (2H) X",
+  "call": "2S",
+  "cond": "S >= 4",
+  "forcing": "NF",
+  "meaning": "4+ cartes, sans espoir de manche",
+  "meaning_en": "4+ cards, no game interest",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.3H",
+  "seq": "(1S) P (2S) X",
+  "call": "3H",
+  "cond": "H >= 4",
+  "forcing": "NF",
+  "meaning": "4+ cartes, sans espoir de manche",
+  "meaning_en": "4+ cards, no game interest",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.2NT",
+  "seq": "(1H) P (2H) X",
+  "call": "2NT",
+  "cond": "stop('H') and balanced and hcp >= 10",
+  "forcing": "INV",
+  "meaning": "Naturel, arrêt",
+  "meaning_en": "Natural, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.3D",
+  "seq": "(1H) P (2H) X",
+  "call": "3D",
+  "cond": "D >= 4 and D >= C",
+  "forcing": "NF",
+  "meaning": "Couleur la plus longue",
+  "meaning_en": "Longest suit",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.3C",
+  "seq": "(1H) P (2H) X",
+  "call": "3C",
+  "cond": "C >= 4 or S <= 2",
+  "forcing": "NF",
+  "meaning": "Couleur la plus longue",
+  "meaning_en": "Longest suit",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.2NT",
+  "seq": "(1S) P (2S) X",
+  "call": "2NT",
+  "cond": "stop('S') and balanced and hcp >= 10",
+  "forcing": "INV",
+  "meaning": "Naturel, arrêt",
+  "meaning_en": "Natural, stopper",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.3D",
+  "seq": "(1S) P (2S) X",
+  "call": "3D",
+  "cond": "D >= 4 and D >= C",
+  "forcing": "NF",
+  "meaning": "Couleur la plus longue",
+  "meaning_en": "Longest suit",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.3C",
+  "seq": "(1S) P (2S) X",
+  "call": "3C",
+  "cond": "C >= 4 or H <= 2",
+  "forcing": "NF",
+  "meaning": "Couleur la plus longue",
+  "meaning_en": "Longest suit",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.2Sb",
+  "seq": "(1H) P (2H) X",
+  "call": "2S",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "3 cartes, faute de mieux",
+  "meaning_en": "3 cards, nothing better",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.3Hb",
+  "seq": "(1S) P (2S) X",
+  "call": "3H",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "3 cartes, faute de mieux",
+  "meaning_en": "3 cards, nothing better",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.2S.4S",
+  "seq": "(1H) P (2H) X 2S",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 20",
+  "forcing": "SO",
+  "meaning": "Main très forte : manche",
+  "meaning_en": "Very strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.2S.3S",
+  "seq": "(1H) P (2H) X 2S",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 17",
+  "forcing": "INV",
+  "meaning": "4 cartes, propose la manche",
+  "meaning_en": "4 cards, invites game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.3S.4S",
+  "seq": "(1H) P (2H) X 3S",
+  "call": "4S",
+  "cond": "S >= 3 and hld >= 15",
+  "forcing": "SO",
+  "meaning": "Accepte la proposition",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.3H.4H",
+  "seq": "(1S) P (2S) X 3H",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 18",
+  "forcing": "SO",
+  "meaning": "Main forte : manche",
+  "meaning_en": "Strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.2NT.3NT",
+  "seq": "(1H) P (2H) X 2NT",
+  "call": "3NT",
+  "cond": "hcp >= 14",
+  "forcing": "SO",
+  "meaning": "Accepte la proposition",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.2NT.3NT",
+  "seq": "(1S) P (2S) X 2NT",
+  "call": "3NT",
+  "cond": "hcp >= 14",
+  "forcing": "SO",
+  "meaning": "Accepte la proposition",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.2S.4S",
+  "seq": "(1H) P (2H) 2S",
+  "call": "4S",
+  "cond": "S >= 3 and hld >= 12",
+  "forcing": "SO",
+  "meaning": "Fit : manche",
+  "meaning_en": "Fit: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.2S.3S",
+  "seq": "(1H) P (2H) 2S",
+  "call": "3S",
+  "cond": "S >= 3 and hld >= 9",
+  "forcing": "INV",
+  "meaning": "Fit, propose la manche",
+  "meaning_en": "Fit, invites game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.2S.3S.4S",
+  "seq": "(1H) P (2H) 2S 3S",
+  "call": "4S",
+  "cond": "hld >= 15",
+  "forcing": "SO",
+  "meaning": "Accepte la proposition",
+  "meaning_en": "Accepts the invitation",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3H.4H",
+  "seq": "(1S) P (2S) 3H",
+  "call": "4H",
+  "cond": "(H >= 3 or (H >= 2 and hcp >= 10)) and hld >= 10",
+  "forcing": "SO",
+  "meaning": "Fit : manche",
+  "meaning_en": "Fit: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.3D.3NT",
+  "seq": "(1H) P (2H) 3D",
+  "call": "3NT",
+  "cond": "stop('H') and D >= 2 and hcp >= 11",
+  "forcing": "SO",
+  "meaning": "Arrêt : manche",
+  "meaning_en": "Stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.3C.3NT",
+  "seq": "(1H) P (2H) 3C",
+  "call": "3NT",
+  "cond": "stop('H') and C >= 2 and hcp >= 11",
+  "forcing": "SO",
+  "meaning": "Arrêt : manche",
+  "meaning_en": "Stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3D.3NT",
+  "seq": "(1S) P (2S) 3D",
+  "call": "3NT",
+  "cond": "stop('S') and D >= 2 and hcp >= 11",
+  "forcing": "SO",
+  "meaning": "Arrêt : manche",
+  "meaning_en": "Stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3C.3NT",
+  "seq": "(1S) P (2S) 3C",
+  "call": "3NT",
+  "cond": "stop('S') and C >= 2 and hcp >= 11",
+  "forcing": "SO",
+  "meaning": "Arrêt : manche",
+  "meaning_en": "Stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.c.4S",
+  "seq": "(1H) P (2H) X (3H)",
+  "call": "4S",
+  "cond": "S >= 4 and hld >= 12",
+  "forcing": "SO",
+  "meaning": "4+ cartes : manche",
+  "meaning_en": "4+ cards: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.c.3S",
+  "seq": "(1H) P (2H) X (3H)",
+  "call": "3S",
+  "cond": "S >= 4 and hld >= 7",
+  "forcing": "NF",
+  "meaning": "4+ cartes, dispute la partielle",
+  "meaning_en": "4+ cards, competing",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.c.4H",
+  "seq": "(1S) P (2S) X (3S)",
+  "call": "4H",
+  "cond": "H >= 4 and hld >= 11",
+  "forcing": "SO",
+  "meaning": "4+ cartes : manche",
+  "meaning_en": "4+ cards: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.2S.c.4S",
+  "seq": "(1H) P (2H) 2S (3H|3C|3D|X)",
+  "call": "4S",
+  "cond": "S >= 3 and hld >= 12",
+  "forcing": "SO",
+  "meaning": "Fit : manche",
+  "meaning_en": "Fit: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.2S.c.3S",
+  "seq": "(1H) P (2H) 2S (3H|3C|3D)",
+  "call": "3S",
+  "cond": "S >= 3 and hld >= 8",
+  "forcing": "NF",
+  "meaning": "Fit, dispute la partielle",
+  "meaning_en": "Fit, competing",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.3H.c.4H",
+  "seq": "(1S) P (2S) 3H (3S|X)",
+  "call": "4H",
+  "cond": "H >= 3 and hld >= 10",
+  "forcing": "SO",
+  "meaning": "Fit : manche",
+  "meaning_en": "Fit: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.H.X.fort.3NT",
+  "seq": "(1H) P (2H) X 2S|3C|3D",
+  "call": "3NT",
+  "cond": "stop('H') and hcp >= 18",
+  "forcing": "SO",
+  "meaning": "Main très forte, arrêt : manche",
+  "meaning_en": "Very strong hand, stopper: game",
+  "status": "infere"
+ },
+ {
+  "id": "s1.S.X.fort.3NT",
+  "seq": "(1S) P (2S) X 3C|3D|3H",
+  "call": "3NT",
+  "cond": "stop('S') and hcp >= 18",
+  "forcing": "SO",
+  "meaning": "Main très forte, arrêt : manche",
+  "meaning_en": "Very strong hand, stopper: game",
+  "status": "infere"
+ },
+ {
   "id": "rv.H.2S",
   "seq": "(1H) P (2H) P",
   "call": "2S",
@@ -23232,6 +23722,154 @@
   "meaning": "Soutien simple : 6-10 HLD",
   "meaning_en": "Simple raise: 6-10 HLD",
   "status": "sef"
+ },
+ {
+  "id": "rep.lt.1H.op4",
+  "seq": [
+   "1H (X|1S|1NT|2C|2D) 2H (2S|2NT|3C|3D|X)",
+   "1H 2H (2S|2NT|3C|3D|X)"
+  ],
+  "call": "4H",
+  "cond": "hld >= 18",
+  "forcing": "SO",
+  "meaning": "Main forte : manche",
+  "meaning_en": "Strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1S.op4",
+  "seq": [
+   "1S (X|1NT|2C|2D|2H) 2S (2NT|3C|3D|3H|X)",
+   "1S 2S (2NT|3C|3D|3H|X)"
+  ],
+  "call": "4S",
+  "cond": "hld >= 18",
+  "forcing": "SO",
+  "meaning": "Main forte : manche",
+  "meaning_en": "Strong hand: game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1H.opX",
+  "seq": "1H 2H (2S|3C|3D)",
+  "call": "X",
+  "cond": "hld >= 16",
+  "forcing": "F1",
+  "meaning": "Contre d'essai : propose la manche (16-17 HLD), il n'y a plus de place pour une autre enchère d'essai",
+  "meaning_en": "Game-try double: invites game (16-17 HLD), no room left for another try",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "rep.lt.1S.opX",
+  "seq": "1S 2S (3C|3D|3H)",
+  "call": "X",
+  "cond": "hld >= 16",
+  "forcing": "F1",
+  "meaning": "Contre d'essai : propose la manche (16-17 HLD), il n'y a plus de place pour une autre enchère d'essai",
+  "meaning_en": "Game-try double: invites game (16-17 HLD), no room left for another try",
+  "status": "infere",
+  "alert": true
+ },
+ {
+  "id": "rep.lt.1H.op2NT",
+  "seq": "1H 2H (X)",
+  "call": "2NT",
+  "cond": "hld >= 16",
+  "forcing": "F1",
+  "meaning": "Enchère d'essai généralisée, malgré le contre",
+  "meaning_en": "General game try, over the double",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1S.op2NT",
+  "seq": "1S 2S (X)",
+  "call": "2NT",
+  "cond": "hld >= 16",
+  "forcing": "F1",
+  "meaning": "Enchère d'essai généralisée, malgré le contre",
+  "meaning_en": "General game try, over the double",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1H.opX.4",
+  "seq": "1H 2H (2S|3C|3D) X",
+  "call": "4H",
+  "cond": "hld >= 8",
+  "forcing": "SO",
+  "meaning": "Maximum : accepte la manche",
+  "meaning_en": "Maximum: accepts game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1S.opX.4",
+  "seq": "1S 2S (3C|3D|3H) X",
+  "call": "4S",
+  "cond": "hld >= 8",
+  "forcing": "SO",
+  "meaning": "Maximum : accepte la manche",
+  "meaning_en": "Maximum: accepts game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1H.opX.3",
+  "seq": "1H 2H (2S|3C|3D) X",
+  "call": "3H",
+  "cond": "true",
+  "forcing": "SO",
+  "meaning": "Minimum : refuse la manche",
+  "meaning_en": "Minimum: declines game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1S.opX.3",
+  "seq": "1S 2S (3C|3D|3H) X",
+  "call": "3S",
+  "cond": "true",
+  "forcing": "SO",
+  "meaning": "Minimum : refuse la manche",
+  "meaning_en": "Minimum: declines game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1H.op2NT.4",
+  "seq": "1H 2H (X) 2NT",
+  "call": "4H",
+  "cond": "hld >= 8",
+  "forcing": "SO",
+  "meaning": "Maximum : accepte la manche",
+  "meaning_en": "Maximum: accepts game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1S.op2NT.4",
+  "seq": "1S 2S (X) 2NT",
+  "call": "4S",
+  "cond": "hld >= 8",
+  "forcing": "SO",
+  "meaning": "Maximum : accepte la manche",
+  "meaning_en": "Maximum: accepts game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1H.op2NT.3",
+  "seq": "1H 2H (X) 2NT",
+  "call": "3H",
+  "cond": "true",
+  "forcing": "SO",
+  "meaning": "Minimum : refuse la manche",
+  "meaning_en": "Minimum: declines game",
+  "status": "infere"
+ },
+ {
+  "id": "rep.lt.1S.op2NT.3",
+  "seq": "1S 2S (X) 2NT",
+  "call": "3S",
+  "cond": "true",
+  "forcing": "SO",
+  "meaning": "Minimum : refuse la manche",
+  "meaning_en": "Minimum: declines game",
+  "status": "infere"
  },
  {
   "id": "rep.lt.1H.op3",

@@ -111,9 +111,33 @@ Deux lots sont joués, chacun avec son total :
 
 - **le banc**, sur lequel les règles sont réglées ;
 - **les donnes de contrôle**
-  ([`par_holdout.jsonl.gz`](../../engine/testdata/par_holdout.jsonl.gz)), 2 000
+  ([`par_holdout.jsonl.gz`](../../engine/testdata/par_holdout.jsonl.gz)), 50 000
   donnes de la graine 77001. Ne pas y régler de seuil : un gain qui n'existe
-  que sur le banc est un sur-ajustement.
+  que sur le banc est un sur-ajustement. Le lot est plus gros que le banc parce
+  qu'une modification ne change l'enchère que de quelques donnes sur mille : il
+  en faut beaucoup pour que le total dépasse son erreur type.
+
+Les deux totaux portent sur des nombres de donnes différents : pour les
+comparer, les ramener à mille donnes. Ne lire le contrôle qu'une fois le réglage
+sur le banc terminé : le consulter après chaque essai reviendrait à régler
+dessus.
+
+Seul le match joue tout le contrôle ; les tests de `go test ./...` qui s'en
+servent s'en tiennent aux 2 000 premières donnes.
+
+Pour l'agrandir encore, garder la graine et augmenter le nombre de donnes : les
+premières ressortent à l'identique. Le solveur n'occupant qu'un cœur, découper
+le calcul (13 processus : une quarantaine de minutes pour 50 000 donnes) :
+
+```bash
+mkdir -p /tmp/h/in
+PAR_AUDIT_DEALS=50000 PAR_AUDIT_SEED=77001 PAR_AUDIT_OUT=/tmp/h/a.jsonl \
+  go test -run TestParAuditDump -count=1 ./engine
+split -l 250 -d -a 3 /tmp/h/a.jsonl /tmp/h/in/c
+ls /tmp/h/in | xargs -P 13 -I{} node tools/par/audit.js /tmp/h/in/{} /tmp/h/out/{}
+node tools/par/bench-export.js engine/testdata/par_holdout.jsonl.gz \
+  $(printf '77001=%s ' /tmp/h/out/*/par.json)
+```
 
 **Gains factices.** Quand l'adversaire contre une enchère forcing et qu'aucune
 règle n'y répond, le partenaire passe : les anciennes règles jouent leur enchère

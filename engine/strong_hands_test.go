@@ -241,6 +241,43 @@ func TestAnswersOverDoubledMajor(t *testing.T) {
 	}
 }
 
+// TestDoubledMinor: after a doubled 1m opener passes a limited answer unless
+// strong or short, responder goes on after a redouble, and the doubler's
+// partner speaks over them.
+func TestDoubledMinor(t *testing.T) {
+	rs := loadTestRules(t)
+	for name, c := range map[string]struct{ hand, seq, want string }{
+		"ouvreur : fit minimum":               {"K5.KQ72.J72.AJ76", "1C (X) 1H", "P"},
+		"ouvreur : fit, proposition":          {"K5.KQ72.72.AQ764", "1C (X) 1H", "3H"},
+		"ouvreur : fit, manche":               {"A5.KQ72.A7.AKJ76", "1C (X) 1H", "4H"},
+		"ouvreur : régulier fort":             {"AQ5.K72.KJ7.AQ96", "1C (X) 1H", "2NT"},
+		"ouvreur : corrige en 1♠":             {"KQ75.72.A7.AJ764", "1C (X) 1H", "1S"},
+		"ouvreur : corrige en 2♣":             {"72.K5.AQJ72.KJ76", "1D (X) 1S", "2C"},
+		"ouvreur : mineure 6e":                {"72.K53.72.AKJ764", "1C (X) 1S", "2C"},
+		"répondant : accepte":                 {"Q73.KJ972.Q72.76", "1C (X) 1H 3H", "4H"},
+		"surcontre : punitif":                 {"KJ95.K65.72.KJ76", "1D (X) XX (1S) P", "X"},
+		"surcontre : majeure 5e":              {"72.KQJ65.K72.K76", "1D (X) XX (1S) P", "2H"},
+		"surcontre : fit de ♥":                {"76.A72.AKJ72.Q65", "1D (X) XX (1S) P 2H", "4H"},
+		"défense sur 1♥ : 4 H":                {"Q976.Q65.J972.76", "(1C) X (1H)", "1S"},
+		"défense sur 1♥ : saut":               {"KQ976.65.K972.76", "(1C) X (1H)", "2S"},
+		"défense sur 1♥ : manche":             {"KQ976.65.AK72.76", "(1C) X (1H)", "4S"},
+		"défense sur 1♥ : rien":               {"9765.Q65.J972.76", "(1C) X (1H)", ""},
+		"défense sur 2♣":                      {"97.KQ65.J9732.76", "(1C) X (2C)", "2H"},
+		"défense sur surcontre":               {"9765.65.J9732.76", "(1D) X (XX)", "1S"},
+		"défense sur surcontre, sans majeure": {"976.65.J9732.765", "(1C) X (XX)", "1D"},
+		"contreur fort : manche":              {"AK85.AK7.KJ72.K5", "(1C) X (1H) 1S", "4S"},
+	} {
+		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
+		got := ""
+		if r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, ""); r != nil {
+			got = r.CallText
+		}
+		if got != c.want {
+			t.Errorf("%s : %q, attendu %q", name, got, c.want)
+		}
+	}
+}
+
 // TestCompetitionAroundNotrump: responder goes on after his Rubensohl
 // transfer, and the partner of a 2M overcall over 1NT can raise.
 func TestCompetitionAroundNotrump(t *testing.T) {

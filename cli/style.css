@@ -1464,8 +1464,8 @@ select:disabled { background: var(--disabled-bg); color: var(--muted); cursor: n
 .train-seat-dialog::backdrop { background: var(--overlay); }
 .train-seat-box { padding: 16px 18px 12px; text-align: center; }
 .train-seat-box h2 { margin: 0 0 10px; font-size: 1.15rem; }
-/* Les donnes : deux choix en contrôle segmenté — tous les thèmes, ou un
-   thème —, puis la liste des thèmes. Deux colonnes, exactement : le contrôle
+/* Les donnes : trois choix en contrôle segmenté — tous les thèmes, un
+   thème, ou au hasard —, puis la liste des thèmes. Trois colonnes, exactement : le contrôle
    occupe alors toute la largeur du panneau, sans case vide à droite. */
 .train-source { margin: 0; padding: 0; border: 0; min-width: 0; }
 .train-source legend,
@@ -1481,7 +1481,7 @@ select:disabled { background: var(--disabled-bg); color: var(--muted); cursor: n
 .train-source legend { width: 100%; text-align: center; }
 .train-source-pills {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, auto);
   border: 1px solid var(--border);
   border-radius: 10px;
   overflow: hidden;
@@ -3493,7 +3493,7 @@ select:disabled { background: var(--disabled-bg); color: var(--muted); cursor: n
 }
 .train-seat-label { margin-top: 18px; }
 
-/* Tous les thèmes / Un thème : la même commande segmentée que les onglets. */
+/* Tous les thèmes / Un thème / Aléatoire : la même commande segmentée que les onglets. */
 .train-source-pills {
   gap: 4px;
   padding: 4px;

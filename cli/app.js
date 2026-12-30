@@ -309,7 +309,7 @@ const UI_TEXT = {
     modesLabel: "Que voulez-vous faire ?",
     modeDealTitle: "Simuler les enchères",
     modeDealDesc: "Tirez, composez ou chargez vos donnes : le système les annonce et commente chaque enchère.",
-    modeTrainDesc: "Enchérissez à la place d'un joueur sur des donnes thématiques, et comparez au système.",
+    modeTrainDesc: "Enchérissez à la place d'un joueur, sur des donnes thématiques ou aléatoires, et comparez au système.",
     trainDealsCount: (n) => `${n.toLocaleString("fr-FR")} donnes`,
     trainThemesCount: (k) => `${k} thème${k > 1 ? "s" : ""}`,
     trainClose: "Fermer l'entraînement",
@@ -320,8 +320,11 @@ const UI_TEXT = {
     trainSource: "Donnes",
     trainSrcAll: "Tous les thèmes",
     trainSrcTheme: "Un thème",
+    trainSrcRandom: "Aléatoire",
     trainSrcHintAll: (n) => `Tirées parmi les ${n.toLocaleString("fr-FR")} donnes d'entraînement`,
     trainSrcHintTheme: (n) => `Tirées parmi les ${n} donnes d'entraînement du thème`,
+    trainSrcHintRandom: "Une donne toute nouvelle à chaque fois, distribuée au hasard",
+    trainRandomLabel: "Donne aléatoire",
     trainSrcNoEnriched: "aucune donne enrichie",
     trainNoEnriched: "Aucune donne d'entraînement : l'enchère de la donne doit être dans son fichier PBN (section [Auction]).",
     trainThemeNoEnriched: "Ce thème n'a aucune donne d'entraînement : l'enchère de la donne doit être dans son fichier PBN (section [Auction]).",
@@ -553,7 +556,7 @@ const UI_TEXT = {
     modesLabel: "What would you like to do?",
     modeDealTitle: "Simulate auctions",
     modeDealDesc: "Draw, build or load your deals: the system bids them and explains every call.",
-    modeTrainDesc: "Bid in place of one player on themed deals, and compare with the system.",
+    modeTrainDesc: "Bid in place of one player, on themed or random deals, and compare with the system.",
     trainDealsCount: (n) => `${n.toLocaleString("en-GB")} deals`,
     trainThemesCount: (k) => `${k} theme${k > 1 ? "s" : ""}`,
     trainClose: "Close the practice",
@@ -564,8 +567,11 @@ const UI_TEXT = {
     trainSource: "Deals",
     trainSrcAll: "All topics",
     trainSrcTheme: "One topic",
+    trainSrcRandom: "Random",
     trainSrcHintAll: (n) => `Drawn from the ${n.toLocaleString("en-GB")} practice deals`,
     trainSrcHintTheme: (n) => `Drawn from the topic's ${n} practice deals`,
+    trainSrcHintRandom: "A brand new deal every time, dealt at random",
+    trainRandomLabel: "Random deal",
     trainSrcNoEnriched: "no enriched deal",
     trainNoEnriched: "No practice deal: each deal's auction must be in its PBN file ([Auction] section).",
     trainThemeNoEnriched: "This topic has no practice deal: each deal's auction must be in its PBN file ([Auction] section).",
@@ -6054,22 +6060,33 @@ function showTrainTable(k) {
   }
 }
 
-// La donne d'une nouvelle table, selon le choix fait au départ : tirée parmi
-// toutes les donnes d'entraînement, ou parmi celles d'un thème. Donneur,
-// vulnérabilité et bornes de points choisis s'appliquent. Une donne ne revient
-// pas dans la même séance. Seules les donnes qui portent leur enchère sont
-// tirées : le moteur d'enchères n'est pas appelé.
-async function drawPracticePBN(lang) {
+// La donne d'une nouvelle table, avec son enchère, selon le choix fait au
+// départ : distribuée au hasard (« random »), tirée parmi toutes les donnes
+// d'entraînement, ou parmi celles d'un thème. Donneur, vulnérabilité et bornes
+// de points choisis s'appliquent. Distribuée, son enchère est calculée par le
+// moteur. Tirée des fichiers, elle ne revient pas dans la même séance, et
+// seules les donnes qui portent leur enchère sont retenues : le moteur n'est
+// pas appelé (voir pbnTrainingResult).
+async function drawPracticeDeal(session) {
+  const lang = session.lang;
   const bad = validateBounds(lang);
   if (bad) throw new Error(bad);
-  const pick = await pickThemedBlock(train.source === "theme" ? train.theme : null, train.used, true);
+  if (session.source === TRAIN_RANDOM) {
+    const pbn = await randomPBN(chosenDealer() || pickRandom(SEATS), chosenVul() || pickRandom(VULS));
+    if (!pbn) throw new Error(CONS_TEXT[lang].errNoDeal);
+    const result = await bidsLocal.bid(pbn, lang);
+    return { pbn, result, label: UI_TEXT[lang].trainRandomLabel };
+  }
+  const pick = await pickThemedBlock(session.source === "theme" ? session.theme : null, session.used, true);
   if (!pick) throw new Error(UI_TEXT[lang].trainNoThemed);
   if (pick.noAuction) {
     throw new Error(UI_TEXT[lang][pick.noAuction === "theme" ? "trainThemeNoEnriched" : "trainNoEnriched"]);
   }
   if (pick.exhausted) throw new Error(UI_TEXT[lang].trainNoMoreDeals);
-  train.used.add(pick.key);
-  return { pbn: pick.block, label: pick.label };
+  session.used.add(pick.key);
+  const result = pbnTrainingResult(pick.block, lang);
+  if (!result) throw new Error(UI_TEXT[lang].trainNoEnriched);
+  return { pbn: pick.block, result, label: pick.label };
 }
 
 // « Camp du déclarant » : la main n'est pas fixée pour la séance, elle se tire
@@ -6084,7 +6101,8 @@ function declaringSeat(result) {
 }
 
 async function newTrainTable() {
-  const lang = train.lang;
+  const session = train;
+  const lang = session.lang;
   const t = UI_TEXT[lang];
   const nextBtn = $("#train-next");
   const newBtn = $("#train-new-btn");
@@ -6093,21 +6111,21 @@ async function newTrainTable() {
   $("#train-error").textContent = "";
   $("#train-turn").textContent = t.trainBusy;
   try {
-    const { pbn, label } = await drawPracticePBN(lang);
-    // L'enchère vient du fichier, avec ses commentaires : le moteur d'enchères
-    // n'est pas appelé (voir pbnTrainingResult).
-    const result = pbnTrainingResult(pbn, lang);
-    if (!result) throw new Error(t.trainNoEnriched);
+    const { pbn, result, label } = await drawPracticeDeal(session);
+    // La fenêtre a pu se fermer, voire une autre séance commencer, pendant le
+    // tirage : la donne n'a plus de table.
+    if (train !== session) return;
     const seat = train.seat === TRAIN_DECLARER ? declaringSeat(result) : train.seat;
     train.tables.push({ result, seat, lang, calls: [], idx: 0,
       correctCount: 0, totalUser: 0, done: false, label, pbn });
     showTrainTable(train.tables.length - 1);
   } catch (err) {
+    if (train !== session) return;
     $("#train-turn").textContent = "";
     $("#train-error").textContent = err.message;
     if (train.tables.length) renderTrainNav();
   } finally {
-    newBtn.disabled = false;
+    if (train === session || !train) newBtn.disabled = false;
   }
 }
 
@@ -6215,8 +6233,10 @@ function startTraining(seat) {
 }
 
 // Les donnes de l'entraînement : « all » (toutes les donnes d'entraînement du
-// système) ou « theme » (le thème choisi dans la liste). Retenu d'une visite à
+// système), « theme » (le thème choisi dans la liste) ou « random » (des donnes
+// distribuées au hasard, que le moteur enchérit). Retenu d'une visite à
 // l'autre, comme la main et le thème.
+const TRAIN_RANDOM = "random";
 const TRAIN_SOURCE_KEY = "bids.trainSource";
 const TRAIN_THEME_KEY = "bids.trainTheme";
 
@@ -6235,7 +6255,8 @@ function renderTrainSource() {
   const files = themeFiles || [];
   const th = files.find((x) => x.file === $("#train-theme").value);
   const total = files.reduce((n, x) => n + trainableDeals(x).length, 0);
-  const hint = !total ? t.trainNoEnriched
+  const hint = src === TRAIN_RANDOM ? t.trainSrcHintRandom
+    : !total ? t.trainNoEnriched
     : src === "all" ? t.trainSrcHintAll(total)
       : th ? t.trainSrcHintTheme(trainableDeals(th).length) : "";
   $("#train-source-hint").textContent = hint;
@@ -6266,9 +6287,9 @@ async function fillTrainThemes() {
   const kept = usable.find((th) => th.file === keep) || sortedThemes(usable, lang)[0];
   if (kept) sel.value = kept.file;
   // Aucune donne d'entraînement dans le système : ni « Tous les thèmes », ni
-  // « Un thème » n'ont quoi que ce soit à tirer.
+  // « Un thème » n'ont quoi que ce soit à tirer. « Aléatoire » reste offert.
   for (const input of trainSeatDialog.querySelectorAll('input[name="train-source"]')) {
-    input.disabled = !usable.length;
+    input.disabled = input.value !== TRAIN_RANDOM && !usable.length;
   }
   renderTrainSource();
 }
@@ -6604,8 +6625,8 @@ const TUTORIAL_STEPS = [
     en: ["The par", "The Par tab gives the tricks each side makes in each denomination, cards face up (double dummy).\nHover or tap a cell: the leads that hold declarer to that number of tricks, and what the others cost."],
   },
   {
-    fr: ["S'entraîner", "La carte S'entraîner, en haut de la page (avec le nombre de donnes disponibles) : choisissez les donnes (Tous les thèmes ou Un thème), puis votre main (Nord, Est, Sud ou Ouest).\nLes donnes sont celles des fichiers PBN du système qui portent leur enchère : l'enchère, ses commentaires et le contrat viennent du fichier, et le moteur n'est pas appelé. Un thème sans aucune donne de ce genre s'annonce et ne se choisit pas.\nVous ne voyez que votre main."],
-    en: ["Practise", "The Practise card, at the top of the page (with the number of deals available): choose the deals (All topics or One topic), then your hand (North, East, South or West).\nThe deals are those of the system's PBN files that carry their auction: the auction, its comments and the contract come from the file, and the engine is not called. A topic with no such deal says so and cannot be chosen.\nYou only see your own hand."],
+    fr: ["S'entraîner", "La carte S'entraîner, en haut de la page (avec le nombre de donnes disponibles) : choisissez les donnes (Tous les thèmes, Un thème ou Aléatoire), puis votre main (Nord, Est, Sud ou Ouest).\nAléatoire distribue une donne toute nouvelle à chaque fois, que le moteur enchérit. Les donnes des thèmes sont celles des fichiers PBN du système qui portent leur enchère : l'enchère, ses commentaires et le contrat viennent du fichier, et le moteur n'est pas appelé. Un thème sans aucune donne de ce genre s'annonce et ne se choisit pas.\nVous ne voyez que votre main."],
+    en: ["Practise", "The Practise card, at the top of the page (with the number of deals available): choose the deals (All topics, One topic or Random), then your hand (North, East, South or West).\nRandom deals a brand new deal every time, bid by the engine. The topics' deals are those of the system's PBN files that carry their auction: the auction, its comments and the contract come from the file, and the engine is not called. A topic with no such deal says so and cannot be chosen.\nYou only see your own hand."],
   },
   {
     fr: ["La table", "Votre main en bas, les trois autres dos tournés ; au centre la boîte des enchères, sièges vulnérables en rouge. Les enchères des autres arrivent d'elles-mêmes.\nÀ votre tour, la boîte à enchères : un palier (1 à 7), puis une couleur ou SA ; ou Passe, X (contre), XX (surcontre). Au clavier : 1 à 7, puis C D H S N, P, X."],

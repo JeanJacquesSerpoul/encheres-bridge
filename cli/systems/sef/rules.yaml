@@ -7708,6 +7708,1078 @@
   meaning: "Sur le surcontre : 3 cartes, faute de mieux"
   meaning_en: "Over the redouble: 3 cards, nothing better"
   status: infere
+# --- 1♣ / 1♦ contré : la main de l'ouvreur face à une réponse de 6-9 H
+# en: doubled 1♣ / 1♦: opener facing a 6-9 HCP answer
+- id: "ouv.1{m}.X.1{M}.4{M}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "4{M}"
+  cond: "{M} >= 4 and hld >= 19"
+  forcing: SO
+  meaning: "Fit 4e et main forte : manche"
+  meaning_en: "4-card fit and a strong hand: game"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.3{M}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "3{M}"
+  cond: "{M} >= 4 and hld >= 16"
+  forcing: INV
+  meaning: "Fit 4e, propose la manche"
+  meaning_en: "4-card fit, invites game"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.2NT"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "2NT"
+  cond: "balanced and 18 <= hl <= 19"
+  forcing: INV
+  meaning: "Régulier 18-19 HL"
+  meaning_en: "Balanced 18-19 HL"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.3NT"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "3NT"
+  cond: "{m} >= 6 and hl >= 19"
+  forcing: SO
+  meaning: "Mineure 6e et main forte : 3SA"
+  meaning_en: "6-card minor and a strong hand: 3NT"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.3{m}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "3{m}"
+  cond: "{m} >= 6 and hl >= 18"
+  forcing: INV
+  meaning: "Mineure 6e, 18 HL"
+  meaning_en: "6-card minor, 18 HL"
+  status: infere
+- id: "ouv.1{m}.X.1H.1S"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1H"
+  call: "1S"
+  cond: "S >= 4 and H <= 2"
+  forcing: NF
+  meaning: "4 piques"
+  meaning_en: "4 spades"
+  status: infere
+- id: "ouv.1D.X.1{M}.2C"
+  for: [{m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1D (X) 1{M}"
+  call: "2C"
+  cond: "C >= 4 and {M} <= 2"
+  forcing: NF
+  meaning: "Bicolore ♦/♣"
+  meaning_en: "Two-suiter ♦/♣"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.2{m}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "2{m}"
+  cond: "{m} >= 6 and {M} <= 2"
+  forcing: NF
+  meaning: "Mineure 6e, minimum"
+  meaning_en: "6-card minor, minimum"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.P"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M}"
+  call: "P"
+  cond: "true"
+  forcing: NF
+  meaning: "Minimum : le répondant est limité à 9 H"
+  meaning_en: "Minimum: responder has at most 9 HCP"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.3{M}.4{M}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M} 3{M}"
+  call: "4{M}"
+  cond: "hld >= 9"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.2NT.4{M}"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M} 2NT"
+  call: "4{M}"
+  cond: "{M} >= 6"
+  forcing: SO
+  meaning: "6 cartes : manche"
+  meaning_en: "6 cards: game"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.2NT.3NT"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M} 2NT"
+  call: "3NT"
+  cond: "hl >= 7"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.1{m}.X.1{M}.3{m}.3NT"
+  for: [{m: "C", M: "H"}, {m: "C", M: "S"}, {m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1{m} (X) 1{M} 3{m}"
+  call: "3NT"
+  cond: "hl >= 8"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "ouv.1D.X.1{M}.2C.2D"
+  for: [{m: "D", M: "H"}, {m: "D", M: "S"}]
+  seq: "1D (X) 1{M} 2C"
+  call: "2D"
+  cond: "D >= 2 and C <= 3"
+  forcing: NF
+  meaning: "Préférence pour la couleur d'ouverture"
+  meaning_en: "Preference for the opening suit"
+  status: infere
+- id: "ouv.1{m}.X.1H.1S.2S"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1H 1S"
+  call: "2S"
+  cond: "S >= 4"
+  forcing: NF
+  meaning: "4 atouts"
+  meaning_en: "4 trumps"
+  status: infere
+- id: "ouv.1{m}.X.1NT.3NT"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1NT"
+  call: "3NT"
+  cond: "hl >= 18"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "ouv.1{m}.X.1NT.2NT"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1NT"
+  call: "2NT"
+  cond: "hl >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "ouv.1{m}.X.1NT.2{m}"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1NT"
+  call: "2{m}"
+  cond: "{m} >= 6"
+  forcing: NF
+  meaning: "6 cartes, minimum"
+  meaning_en: "6 cards, minimum"
+  status: infere
+- id: "ouv.1{m}.X.1NT.P"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1NT"
+  call: "P"
+  cond: "true"
+  forcing: NF
+  meaning: "Minimum"
+  meaning_en: "Minimum"
+  status: infere
+- id: "ouv.1{m}.X.1NT.2NT.3NT"
+  for: [{m: "C"}, {m: "D"}]
+  seq: "1{m} (X) 1NT 2NT"
+  call: "3NT"
+  cond: "hcp >= 8"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+# --- 1♣ / 1♦ contré, surcontré : le répondant décrit sa main quand ils se sauvent
+# en: doubled and redoubled 1♣ / 1♦: responder describes the hand when they run
+- id: "rep.{m}.X.XX.{b}.X"
+  for: [{m: "C", b: "1D", s: "D"}, {m: "C", b: "1H", s: "H"}, {m: "C", b: "1S", s: "S"}, {m: "C", b: "2D", s: "D"}, {m: "C", b: "2H", s: "H"}, {m: "C", b: "2S", s: "S"}, {m: "D", b: "1H", s: "H"}, {m: "D", b: "1S", s: "S"}, {m: "D", b: "2C", s: "C"}, {m: "D", b: "2H", s: "H"}, {m: "D", b: "2S", s: "S"}]
+  seq: ["1{m} (X) XX ({b}) P", "1{m} (X) XX P ({b})"]
+  call: "X"
+  cond: "{s} >= 4"
+  forcing: PEN
+  meaning: "Punitif : 4 cartes dans leur couleur"
+  meaning_en: "Penalty: 4 cards in their suit"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}"
+  for: [{m: "C", b: "1D", s: "D", c: "1H", M: "H", o: "S"}, {m: "C", b: "1D", s: "D", c: "1S", M: "S", o: "H"}, {m: "C", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "C", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2S", M: "S", o: "H"}, {m: "C", b: "2H", s: "H", c: "2S", M: "S", o: "H"}, {m: "D", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "D", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2S", M: "S", o: "H"}, {m: "D", b: "2H", s: "H", c: "2S", M: "S", o: "H"}]
+  seq: ["1{m} (X) XX ({b}) P", "1{m} (X) XX P ({b})"]
+  call: "{c}"
+  cond: "hcp >= 10 and {M} >= 5 and {M} >= {o}"
+  forcing: F1
+  meaning: "Naturel : 5+ cartes, 10+ H, forcing"
+  meaning_en: "Natural: 5+ cards, 10+ HCP, forcing"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.3NT"
+  for: [{m: "C", b: "1D", s: "D"}, {m: "C", b: "1H", s: "H"}, {m: "C", b: "1S", s: "S"}, {m: "C", b: "2D", s: "D"}, {m: "C", b: "2H", s: "H"}, {m: "C", b: "2S", s: "S"}, {m: "D", b: "1H", s: "H"}, {m: "D", b: "1S", s: "S"}, {m: "D", b: "2C", s: "C"}, {m: "D", b: "2H", s: "H"}, {m: "D", b: "2S", s: "S"}]
+  seq: ["1{m} (X) XX ({b}) P", "1{m} (X) XX P ({b})"]
+  call: "3NT"
+  cond: "hcp >= 13 and stop('{s}')"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.2NT"
+  for: [{m: "C", b: "1D", s: "D"}, {m: "C", b: "1H", s: "H"}, {m: "C", b: "1S", s: "S"}, {m: "C", b: "2D", s: "D"}, {m: "C", b: "2H", s: "H"}, {m: "C", b: "2S", s: "S"}, {m: "D", b: "1H", s: "H"}, {m: "D", b: "1S", s: "S"}, {m: "D", b: "2C", s: "C"}, {m: "D", b: "2H", s: "H"}, {m: "D", b: "2S", s: "S"}]
+  seq: ["1{m} (X) XX ({b}) P", "1{m} (X) XX P ({b})"]
+  call: "2NT"
+  cond: "stop('{s}') and (balanced or semibalanced) and 10 <= hcp <= 12"
+  forcing: INV
+  meaning: "Arrêt, 10-12 H"
+  meaning_en: "Stopper, 10-12 HCP"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.3m"
+  for: [{m: "C", b: "1D", s: "D"}, {m: "C", b: "1H", s: "H"}, {m: "C", b: "1S", s: "S"}, {m: "C", b: "2D", s: "D"}, {m: "C", b: "2H", s: "H"}, {m: "C", b: "2S", s: "S"}, {m: "D", b: "1H", s: "H"}, {m: "D", b: "1S", s: "S"}, {m: "D", b: "2C", s: "C"}, {m: "D", b: "2H", s: "H"}, {m: "D", b: "2S", s: "S"}]
+  seq: ["1{m} (X) XX ({b}) P", "1{m} (X) XX P ({b})"]
+  call: "3{m}"
+  cond: "hcp >= 10 and {m} >= 5"
+  forcing: INV
+  meaning: "5 atouts, 10+ H"
+  meaning_en: "5 trumps, 10+ HCP"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.2NT.3NT"
+  for: [{m: "C", b: "1D", s: "D"}, {m: "C", b: "1H", s: "H"}, {m: "C", b: "1S", s: "S"}, {m: "C", b: "2D", s: "D"}, {m: "C", b: "2H", s: "H"}, {m: "C", b: "2S", s: "S"}, {m: "D", b: "1H", s: "H"}, {m: "D", b: "1S", s: "S"}, {m: "D", b: "2C", s: "C"}, {m: "D", b: "2H", s: "H"}, {m: "D", b: "2S", s: "S"}]
+  seq: ["1{m} (X) XX ({b}) P 2NT", "1{m} (X) XX P ({b}) 2NT"]
+  call: "3NT"
+  cond: "hcp >= 14"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.3m.3NT"
+  for: [{m: "C", b: "1D", s: "D"}, {m: "C", b: "1H", s: "H"}, {m: "C", b: "1S", s: "S"}, {m: "C", b: "2D", s: "D"}, {m: "C", b: "2H", s: "H"}, {m: "C", b: "2S", s: "S"}, {m: "D", b: "1H", s: "H"}, {m: "D", b: "1S", s: "S"}, {m: "D", b: "2C", s: "C"}, {m: "D", b: "2H", s: "H"}, {m: "D", b: "2S", s: "S"}]
+  seq: ["1{m} (X) XX ({b}) P 3{m}", "1{m} (X) XX P ({b}) 3{m}"]
+  call: "3NT"
+  cond: "hcp >= 14 and stop('{s}')"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.4H"
+  for: [{m: "C", b: "1D", s: "D", c: "1H", M: "H", o: "S"}, {m: "C", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2H", M: "H", o: "S"}, {m: "D", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2H", M: "H", o: "S"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "4H"
+  cond: "H >= 3 and hld >= 14"
+  forcing: SO
+  meaning: "Fit : manche"
+  meaning_en: "Fit: game"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.3H"
+  for: [{m: "C", b: "1D", s: "D", c: "1H", M: "H", o: "S"}, {m: "C", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2H", M: "H", o: "S"}, {m: "D", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2H", M: "H", o: "S"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "3H"
+  cond: "H >= 3"
+  forcing: INV
+  meaning: "Fit, minimum"
+  meaning_en: "Fit, minimum"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.4S"
+  for: [{m: "C", b: "1D", s: "D", c: "1S", M: "S", o: "H"}, {m: "C", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "C", b: "2D", s: "D", c: "2S", M: "S", o: "H"}, {m: "C", b: "2H", s: "H", c: "2S", M: "S", o: "H"}, {m: "D", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "D", b: "2C", s: "C", c: "2S", M: "S", o: "H"}, {m: "D", b: "2H", s: "H", c: "2S", M: "S", o: "H"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "4S"
+  cond: "S >= 3 and hld >= 14"
+  forcing: SO
+  meaning: "Fit : manche"
+  meaning_en: "Fit: game"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.3S"
+  for: [{m: "C", b: "1D", s: "D", c: "1S", M: "S", o: "H"}, {m: "C", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "C", b: "2D", s: "D", c: "2S", M: "S", o: "H"}, {m: "C", b: "2H", s: "H", c: "2S", M: "S", o: "H"}, {m: "D", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "D", b: "2C", s: "C", c: "2S", M: "S", o: "H"}, {m: "D", b: "2H", s: "H", c: "2S", M: "S", o: "H"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "3S"
+  cond: "S >= 3"
+  forcing: INV
+  meaning: "Fit, minimum"
+  meaning_en: "Fit, minimum"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.3NT"
+  for: [{m: "C", b: "1D", s: "D", c: "1H", M: "H", o: "S"}, {m: "C", b: "1D", s: "D", c: "1S", M: "S", o: "H"}, {m: "C", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "C", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2S", M: "S", o: "H"}, {m: "C", b: "2H", s: "H", c: "2S", M: "S", o: "H"}, {m: "D", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "D", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2S", M: "S", o: "H"}, {m: "D", b: "2H", s: "H", c: "2S", M: "S", o: "H"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "3NT"
+  cond: "hcp >= 14 and stop('{s}')"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.2NT"
+  for: [{m: "C", b: "1D", s: "D", c: "1H", M: "H", o: "S"}, {m: "C", b: "1D", s: "D", c: "1S", M: "S", o: "H"}, {m: "C", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "C", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2S", M: "S", o: "H"}, {m: "C", b: "2H", s: "H", c: "2S", M: "S", o: "H"}, {m: "D", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "D", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2S", M: "S", o: "H"}, {m: "D", b: "2H", s: "H", c: "2S", M: "S", o: "H"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "2NT"
+  cond: "stop('{s}')"
+  forcing: NF
+  meaning: "Arrêt, minimum"
+  meaning_en: "Stopper, minimum"
+  status: infere
+- id: "rep.{m}.X.XX.{b}.{c}.3m"
+  for: [{m: "C", b: "1D", s: "D", c: "1H", M: "H", o: "S"}, {m: "C", b: "1D", s: "D", c: "1S", M: "S", o: "H"}, {m: "C", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "C", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2H", M: "H", o: "S"}, {m: "C", b: "2D", s: "D", c: "2S", M: "S", o: "H"}, {m: "C", b: "2H", s: "H", c: "2S", M: "S", o: "H"}, {m: "D", b: "1H", s: "H", c: "1S", M: "S", o: "H"}, {m: "D", b: "1S", s: "S", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2H", M: "H", o: "S"}, {m: "D", b: "2C", s: "C", c: "2S", M: "S", o: "H"}, {m: "D", b: "2H", s: "H", c: "2S", M: "S", o: "H"}]
+  seq: ["1{m} (X) XX ({b}) P {c}", "1{m} (X) XX P ({b}) {c}"]
+  call: "3{m}"
+  cond: "true"
+  forcing: NF
+  meaning: "Sans fit ni arrêt"
+  meaning_en: "No fit, no stopper"
+  status: infere
+# --- le partenaire du contreur, quand le répondant a parlé ou surcontré (mineure)
+# en: the doubler's partner, when responder bid or redoubled (minor)
+- id: "advX.1C.1D.4S"
+  seq: "(1C) X (1D)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12 and S >= H"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.1D.4H"
+  seq: "(1C) X (1D)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12 and H > S"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.1D.2S"
+  seq: "(1C) X (1D)"
+  call: "2S"
+  cond: "S >= 4 and hld >= 10 and S >= H"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.1D.2H"
+  seq: "(1C) X (1D)"
+  call: "2H"
+  cond: "H >= 4 and hld >= 10 and H > S"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.1D.1S"
+  seq: "(1C) X (1D)"
+  call: "1S"
+  cond: "S >= 4 and hcp >= 4 and S >= H"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.1D.1H"
+  seq: "(1C) X (1D)"
+  call: "1H"
+  cond: "H >= 4 and hcp >= 4 and H > S"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.1D.3NT"
+  seq: "(1C) X (1D)"
+  call: "3NT"
+  cond: "stop('C') and stop('D') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1C.1D.1NT"
+  seq: "(1C) X (1D)"
+  call: "1NT"
+  cond: "stop('C') and stop('D') and (balanced or semibalanced) and hcp >= 8"
+  forcing: NF
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1C.1H.4S"
+  seq: "(1C) X (1H)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.1H.2S"
+  seq: "(1C) X (1H)"
+  call: "2S"
+  cond: "S >= 4 and hld >= 10"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.1H.1S"
+  seq: "(1C) X (1H)"
+  call: "1S"
+  cond: "S >= 4 and hcp >= 4"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.1H.3NT"
+  seq: "(1C) X (1H)"
+  call: "3NT"
+  cond: "stop('C') and stop('H') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1C.1H.1NT"
+  seq: "(1C) X (1H)"
+  call: "1NT"
+  cond: "stop('C') and stop('H') and (balanced or semibalanced) and hcp >= 8"
+  forcing: NF
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1C.1H.2D"
+  seq: "(1C) X (1H)"
+  call: "2D"
+  cond: "D >= 5 and D == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1C.1S.4H"
+  seq: "(1C) X (1S)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.1S.3H"
+  seq: "(1C) X (1S)"
+  call: "3H"
+  cond: "H >= 4 and hld >= 10"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.1S.2H"
+  seq: "(1C) X (1S)"
+  call: "2H"
+  cond: "H >= 4 and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.1S.3NT"
+  seq: "(1C) X (1S)"
+  call: "3NT"
+  cond: "stop('C') and stop('S') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1C.1S.1NT"
+  seq: "(1C) X (1S)"
+  call: "1NT"
+  cond: "stop('C') and stop('S') and (balanced or semibalanced) and hcp >= 8"
+  forcing: NF
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1C.1S.2D"
+  seq: "(1C) X (1S)"
+  call: "2D"
+  cond: "D >= 5 and D == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1C.1NT.4S"
+  seq: "(1C) X (1NT)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12 and S >= H"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.1NT.4H"
+  seq: "(1C) X (1NT)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12 and H > S"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.1NT.3S"
+  seq: "(1C) X (1NT)"
+  call: "3S"
+  cond: "S >= 4 and hld >= 10 and S >= H"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.1NT.3H"
+  seq: "(1C) X (1NT)"
+  call: "3H"
+  cond: "H >= 4 and hld >= 10 and H > S"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.1NT.2S"
+  seq: "(1C) X (1NT)"
+  call: "2S"
+  cond: "S >= 5 and hcp >= 5 and S >= H"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.1NT.2H"
+  seq: "(1C) X (1NT)"
+  call: "2H"
+  cond: "H >= 5 and hcp >= 5 and H > S"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.1NT.3NT"
+  seq: "(1C) X (1NT)"
+  call: "3NT"
+  cond: "stop('C') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1C.1NT.2D"
+  seq: "(1C) X (1NT)"
+  call: "2D"
+  cond: "D >= 5 and D == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1C.2C.4S"
+  seq: "(1C) X (2C)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12 and S >= H"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.2C.4H"
+  seq: "(1C) X (2C)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12 and H > S"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1C.2C.3S"
+  seq: "(1C) X (2C)"
+  call: "3S"
+  cond: "S >= 4 and hld >= 10 and S >= H"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.2C.3H"
+  seq: "(1C) X (2C)"
+  call: "3H"
+  cond: "H >= 4 and hld >= 10 and H > S"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1C.2C.2S"
+  seq: "(1C) X (2C)"
+  call: "2S"
+  cond: "S >= 4 and hcp >= 5 and S >= H"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.2C.2H"
+  seq: "(1C) X (2C)"
+  call: "2H"
+  cond: "H >= 4 and hcp >= 5 and H > S"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1C.2C.3NT"
+  seq: "(1C) X (2C)"
+  call: "3NT"
+  cond: "stop('C') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1C.2C.2NT"
+  seq: "(1C) X (2C)"
+  call: "2NT"
+  cond: "stop('C') and (balanced or semibalanced) and hcp >= 10"
+  forcing: INV
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1C.2C.2D"
+  seq: "(1C) X (2C)"
+  call: "2D"
+  cond: "D >= 5 and D == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1C.c.1H.4H"
+  seq: "(1C) X (1D) 1H"
+  call: "4H"
+  cond: "H >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1C.c.1H.3H"
+  seq: "(1C) X (1D) 1H"
+  call: "3H"
+  cond: "H >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1C.c.2H.i4H"
+  seq: "(1C) X (1D) 2H"
+  call: "4H"
+  cond: "H >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1C.c.2H.4H"
+  seq: "(1C) X (1S|1NT|2C) 2H"
+  call: "4H"
+  cond: "H >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1C.c.2H.3H"
+  seq: "(1C) X (1S|1NT|2C) 2H"
+  call: "3H"
+  cond: "H >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1C.c.3H.i4H"
+  seq: "(1C) X (1S|1NT|2C) 3H"
+  call: "4H"
+  cond: "H >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1C.c.1S.4S"
+  seq: "(1C) X (1D|1H) 1S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1C.c.1S.3S"
+  seq: "(1C) X (1D|1H) 1S"
+  call: "3S"
+  cond: "S >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1C.c.2S.i4S"
+  seq: "(1C) X (1D|1H) 2S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1C.c.2S.4S"
+  seq: "(1C) X (1NT|2C) 2S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1C.c.2S.3S"
+  seq: "(1C) X (1NT|2C) 2S"
+  call: "3S"
+  cond: "S >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1C.c.3S.i4S"
+  seq: "(1C) X (1NT|2C) 3S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1C.XX.1S"
+  seq: "(1C) X (XX)"
+  call: "1S"
+  cond: "S >= 4 and S >= H"
+  forcing: NF
+  meaning: "Sur le surcontre : la couleur la plus longue, une majeure de préférence"
+  meaning_en: "Over the redouble: the longest suit, a major if possible"
+  status: infere
+- id: "advX.1C.XX.1H"
+  seq: "(1C) X (XX)"
+  call: "1H"
+  cond: "H >= 4"
+  forcing: NF
+  meaning: "Sur le surcontre : la couleur la plus longue, une majeure de préférence"
+  meaning_en: "Over the redouble: the longest suit, a major if possible"
+  status: infere
+- id: "advX.1C.XX.1D"
+  seq: "(1C) X (XX)"
+  call: "1D"
+  cond: "true"
+  forcing: NF
+  meaning: "Sur le surcontre : la couleur la plus longue, une majeure de préférence"
+  meaning_en: "Over the redouble: the longest suit, a major if possible"
+  status: infere
+- id: "advX.1D.1H.4S"
+  seq: "(1D) X (1H)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1D.1H.2S"
+  seq: "(1D) X (1H)"
+  call: "2S"
+  cond: "S >= 4 and hld >= 10"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1D.1H.1S"
+  seq: "(1D) X (1H)"
+  call: "1S"
+  cond: "S >= 4 and hcp >= 4"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1D.1H.3NT"
+  seq: "(1D) X (1H)"
+  call: "3NT"
+  cond: "stop('D') and stop('H') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1D.1H.1NT"
+  seq: "(1D) X (1H)"
+  call: "1NT"
+  cond: "stop('D') and stop('H') and (balanced or semibalanced) and hcp >= 8"
+  forcing: NF
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1D.1H.2C"
+  seq: "(1D) X (1H)"
+  call: "2C"
+  cond: "C >= 5 and C == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1D.1S.4H"
+  seq: "(1D) X (1S)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1D.1S.3H"
+  seq: "(1D) X (1S)"
+  call: "3H"
+  cond: "H >= 4 and hld >= 10"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1D.1S.2H"
+  seq: "(1D) X (1S)"
+  call: "2H"
+  cond: "H >= 4 and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1D.1S.3NT"
+  seq: "(1D) X (1S)"
+  call: "3NT"
+  cond: "stop('D') and stop('S') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1D.1S.1NT"
+  seq: "(1D) X (1S)"
+  call: "1NT"
+  cond: "stop('D') and stop('S') and (balanced or semibalanced) and hcp >= 8"
+  forcing: NF
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1D.1S.2C"
+  seq: "(1D) X (1S)"
+  call: "2C"
+  cond: "C >= 5 and C == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1D.1NT.4S"
+  seq: "(1D) X (1NT)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12 and S >= H"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1D.1NT.4H"
+  seq: "(1D) X (1NT)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12 and H > S"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1D.1NT.3S"
+  seq: "(1D) X (1NT)"
+  call: "3S"
+  cond: "S >= 4 and hld >= 10 and S >= H"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1D.1NT.3H"
+  seq: "(1D) X (1NT)"
+  call: "3H"
+  cond: "H >= 4 and hld >= 10 and H > S"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1D.1NT.2S"
+  seq: "(1D) X (1NT)"
+  call: "2S"
+  cond: "S >= 5 and hcp >= 5 and S >= H"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1D.1NT.2H"
+  seq: "(1D) X (1NT)"
+  call: "2H"
+  cond: "H >= 5 and hcp >= 5 and H > S"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1D.1NT.3NT"
+  seq: "(1D) X (1NT)"
+  call: "3NT"
+  cond: "stop('D') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1D.1NT.2C"
+  seq: "(1D) X (1NT)"
+  call: "2C"
+  cond: "C >= 5 and C == max(S, H, D, C) and hcp >= 5"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1D.2D.4S"
+  seq: "(1D) X (2D)"
+  call: "4S"
+  cond: "S >= 4 and hld >= 12 and S >= H"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1D.2D.4H"
+  seq: "(1D) X (2D)"
+  call: "4H"
+  cond: "H >= 4 and hld >= 12 and H > S"
+  forcing: SO
+  meaning: "4+ cartes : manche"
+  meaning_en: "4+ cards: game"
+  status: infere
+- id: "advX.1D.2D.3S"
+  seq: "(1D) X (2D)"
+  call: "3S"
+  cond: "S >= 4 and hld >= 10 and S >= H"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1D.2D.3H"
+  seq: "(1D) X (2D)"
+  call: "3H"
+  cond: "H >= 4 and hld >= 10 and H > S"
+  forcing: INV
+  meaning: "4+ cartes, propose la manche"
+  meaning_en: "4+ cards, invites game"
+  status: infere
+- id: "advX.1D.2D.2S"
+  seq: "(1D) X (2D)"
+  call: "2S"
+  cond: "S >= 4 and hcp >= 5 and S >= H"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1D.2D.2H"
+  seq: "(1D) X (2D)"
+  call: "2H"
+  cond: "H >= 4 and hcp >= 5 and H > S"
+  forcing: NF
+  meaning: "Naturel, sans espoir de manche"
+  meaning_en: "Natural, no game interest"
+  status: infere
+- id: "advX.1D.2D.3NT"
+  seq: "(1D) X (2D)"
+  call: "3NT"
+  cond: "stop('D') and hcp >= 12"
+  forcing: SO
+  meaning: "Arrêt : manche"
+  meaning_en: "Stopper: game"
+  status: infere
+- id: "advX.1D.2D.2NT"
+  seq: "(1D) X (2D)"
+  call: "2NT"
+  cond: "stop('D') and (balanced or semibalanced) and hcp >= 10"
+  forcing: INV
+  meaning: "Naturel, arrêt"
+  meaning_en: "Natural, stopper"
+  status: infere
+- id: "advX.1D.2D.3C"
+  seq: "(1D) X (2D)"
+  call: "3C"
+  cond: "C >= 5 and C == max(S, H, D, C) and hcp >= 8"
+  forcing: NF
+  meaning: "Naturel : 5+ cartes"
+  meaning_en: "Natural: 5+ cards"
+  status: infere
+- id: "advX.1D.c.2H.4H"
+  seq: "(1D) X (1S|1NT|2D) 2H"
+  call: "4H"
+  cond: "H >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1D.c.2H.3H"
+  seq: "(1D) X (1S|1NT|2D) 2H"
+  call: "3H"
+  cond: "H >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1D.c.3H.i4H"
+  seq: "(1D) X (1S|1NT|2D) 3H"
+  call: "4H"
+  cond: "H >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1D.c.1S.4S"
+  seq: "(1D) X (1H) 1S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1D.c.1S.3S"
+  seq: "(1D) X (1H) 1S"
+  call: "3S"
+  cond: "S >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1D.c.2S.i4S"
+  seq: "(1D) X (1H) 2S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1D.c.2S.4S"
+  seq: "(1D) X (1NT|2D) 2S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 20"
+  forcing: SO
+  meaning: "Main forte : manche"
+  meaning_en: "Strong hand: game"
+  status: infere
+- id: "advX.1D.c.2S.3S"
+  seq: "(1D) X (1NT|2D) 2S"
+  call: "3S"
+  cond: "S >= 4 and hld >= 17"
+  forcing: INV
+  meaning: "Propose la manche"
+  meaning_en: "Invites game"
+  status: infere
+- id: "advX.1D.c.3S.i4S"
+  seq: "(1D) X (1NT|2D) 3S"
+  call: "4S"
+  cond: "S >= 4 and hld >= 15"
+  forcing: SO
+  meaning: "Accepte la proposition"
+  meaning_en: "Accepts the invitation"
+  status: infere
+- id: "advX.1D.XX.1S"
+  seq: "(1D) X (XX)"
+  call: "1S"
+  cond: "S >= 4 and S >= H"
+  forcing: NF
+  meaning: "Sur le surcontre : la couleur la plus longue, une majeure de préférence"
+  meaning_en: "Over the redouble: the longest suit, a major if possible"
+  status: infere
+- id: "advX.1D.XX.1H"
+  seq: "(1D) X (XX)"
+  call: "1H"
+  cond: "H >= 4"
+  forcing: NF
+  meaning: "Sur le surcontre : la couleur la plus longue, une majeure de préférence"
+  meaning_en: "Over the redouble: the longest suit, a major if possible"
+  status: infere
+- id: "advX.1D.XX.2C"
+  seq: "(1D) X (XX)"
+  call: "2C"
+  cond: "C >= 4"
+  forcing: NF
+  meaning: "Sur le surcontre : la couleur la plus longue, une majeure de préférence"
+  meaning_en: "Over the redouble: the longest suit, a major if possible"
+  status: infere
+- id: "advX.1D.XX.1H3"
+  seq: "(1D) X (XX)"
+  call: "1H"
+  cond: "H >= 3"
+  forcing: NF
+  meaning: "Sur le surcontre : 3 cartes, faute de mieux"
+  meaning_en: "Over the redouble: 3 cards, nothing better"
+  status: infere
+- id: "advX.1D.XX.1S3"
+  seq: "(1D) X (XX)"
+  call: "1S"
+  cond: "true"
+  forcing: NF
+  meaning: "Sur le surcontre : 3 cartes, faute de mieux"
+  meaning_en: "Over the redouble: 3 cards, nothing better"
+  status: infere
 - id: "s1.H.2S"
   seq: "(1H) P (2H)"
   call: "2S"

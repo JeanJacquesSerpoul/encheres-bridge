@@ -15,7 +15,7 @@ import (
 func TestDoubledForcingBidChangesNothing(t *testing.T) {
 	rs := loadTestRules(t)
 	doubled := 0
-	for _, b := range loadDeals(t, parHoldoutData) {
+	for _, b := range loadHoldoutSample(t) {
 		d := b.parse(t)
 		calls := NewEngine(d).Run()
 		for i, c := range calls {
@@ -124,7 +124,7 @@ func TestDoubledStaymanAuction(t *testing.T) {
 		t.Errorf("enchères :\n %s\nattendu :\n %s …", got, want)
 	}
 	used := 0
-	for _, b := range loadDeals(t, parHoldoutData) {
+	for _, b := range loadHoldoutSample(t) {
 		calls := run(b.parse(t))
 		for _, c := range calls {
 			if c.Undoubled {

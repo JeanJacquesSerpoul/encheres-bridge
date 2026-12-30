@@ -26,8 +26,19 @@ import (
 	"testing"
 )
 
-// parHoldoutData holds deals no threshold was tuned on.
+// parHoldoutData holds deals no threshold was tuned on. They outnumber the
+// bench: a change touches so few deals that a smaller set could not tell a real
+// gain from an overfitted one.
 const parHoldoutData = "testdata/par_holdout.jsonl.gz"
+
+// holdoutSample is how many of them the tests of ./engine replay on every run;
+// only the match plays them all.
+const holdoutSample = 2000
+
+func loadHoldoutSample(t *testing.T) []benchDeal {
+	t.Helper()
+	return loadDeals(t, parHoldoutData)[:holdoutSample]
+}
 
 // matchResult is one deal whose two tables bid differently.
 type matchResult struct {
@@ -239,7 +250,7 @@ func TestMatchSeesWhoGains(t *testing.T) {
 	}
 	was := load("")
 	now := load(`- {id: dbl, seq: "(7NT)", call: X, cond: "true", forcing: PEN, meaning: x, meaning_en: x, status: infere}`)
-	deal := loadDeals(t, parHoldoutData)[0]
+	deal := loadHoldoutSample(t)[0]
 	for _, dealer := range []string{"N", "E"} {
 		b := deal
 		b.Dealer = dealer
@@ -275,7 +286,7 @@ func TestMatchFlagsPassedForcingBid(t *testing.T) {
 	was := load(system)
 	now := load(system + `- {id: dbl, seq: "(1NT) P (2C)", call: X, cond: "true", forcing: PEN, meaning: x, meaning_en: x, status: infere}`)
 	for _, dealer := range []string{"N", "E"} {
-		b := loadDeals(t, parHoldoutData)[0]
+		b := loadHoldoutSample(t)[0]
 		b.Dealer = dealer
 		if m, ok := playMatch(&b, b.parse(t), was, now); !ok || m.Gap != "stayman" {
 			t.Errorf("donneur %s : trou %q, attendu stayman (%+v)", dealer, m.Gap, m)

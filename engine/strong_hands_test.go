@@ -206,6 +206,41 @@ func TestDeclinedGameTry(t *testing.T) {
 	}
 }
 
+// TestAnswersOverDoubledMajor: a doubled 1M gets natural answers, opener and
+// responder go on, and the doubler's partner speaks over them.
+func TestAnswersOverDoubledMajor(t *testing.T) {
+	rs := loadTestRules(t)
+	for name, c := range map[string]struct{ hand, seq, want string }{
+		"soutien, 3 atouts":             {"Q53.J65.K972.J76", "1S (X)", "2S"},
+		"soutien trop faible":           {"953.J65.8762.976", "1S (X)", "P"},
+		"4 atouts : barrage":            {"Q953.65.K972.J76", "1S (X)", "3S"},
+		"1♠ sur 1♥":                     {"KQ97.5.J972.J762", "1H (X)", "1S"},
+		"6 cartes, faible":              {"2.KQ9765.J72.J76", "1S (X)", "2H"},
+		"1SA":                           {"72.K65.KJ72.J976", "1S (X)", "1NT"},
+		"10 H : surcontre":              {"Q53.K65.KJ72.J76", "1S (X)", "XX"},
+		"soutien : manche":              {"AKJ72.K5.AQ72.76", "1S (X) 2S", "4S"},
+		"soutien : essai":               {"AKJ72.K5.Q72.J76", "1S (X) 2S", "2NT"},
+		"soutien : refus":               {"AKJ72.K5.Q72.J76", "1S (X) 2S 2NT 3S", "P"},
+		"couleur 6e : passe":            {"AKJ72.K5.Q72.J76", "1S (X) 2H", "P"},
+		"surcontre : manche":            {"Q53.K65.KJ72.K76", "1S (X) XX (2C) P", "4S"},
+		"surcontre : punitif":           {"53.K65.KJ72.KJ76", "1S (X) XX (2C) P", "X"},
+		"défense sur 2♠ : manche":       {"65.KQ76.A972.K76", "(1S) X (2S)", "4H"},
+		"défense sur 2♠ : 8 H":          {"65.KQ76.K972.765", "(1S) X (2S)", "3H"},
+		"défense sur 2♠ : faible":       {"65.Q876.9732.765", "(1S) X (2S)", ""},
+		"défense sur surcontre":         {"965.Q876.932.765", "(1S) X (XX)", "2H"},
+		"défense sur surcontre, sans ♥": {"9652.876.J9732.7", "(1S) X (XX)", "2D"},
+	} {
+		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
+		got := ""
+		if r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, ""); r != nil {
+			got = r.CallText
+		}
+		if got != c.want {
+			t.Errorf("%s : %q, attendu %q", name, got, c.want)
+		}
+	}
+}
+
 // TestCompetitionAroundNotrump: responder goes on after his Rubensohl
 // transfer, and the partner of a 2M overcall over 1NT can raise.
 func TestCompetitionAroundNotrump(t *testing.T) {

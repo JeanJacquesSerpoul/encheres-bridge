@@ -1,14 +1,14 @@
 {
  "deals": 12000,
- "totalImp": 57397,
- "meanImp": 4.783,
+ "totalImp": 57414,
+ "meanImp": 4.785,
  "cats": [
   3063,
   6619,
   75,
   1306,
-  2135,
-  1977
+  2062,
+  2018
  ],
  "forcingGaps": 0
 }

@@ -5110,6 +5110,26 @@
   "status": "sef"
  },
  {
+  "id": "1H.2H.2NT.3H.pass",
+  "seq": "1H 2H 2NT 3H",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Proposition de manche déclinée",
+  "meaning_en": "Game try declined",
+  "status": "choix"
+ },
+ {
+  "id": "1S.2S.2NT.3S.pass",
+  "seq": "1S 2S 2NT 3S",
+  "call": "P",
+  "cond": "true",
+  "forcing": "NF",
+  "meaning": "Proposition de manche déclinée",
+  "meaning_en": "Game try declined",
+  "status": "choix"
+ },
+ {
   "id": "1H.2NT.4H",
   "seq": "1H 2NT",
   "call": "4H",
@@ -9403,7 +9423,7 @@
  },
  {
   "id": "sl.ess.H.bw",
-  "seq": "1H 2H 2NT 3C|3D|3H|4C|4D",
+  "seq": "1H 2H 2NT 3C|3D|4C|4D",
   "call": "4NT",
   "cond": "hld >= 21 and ((keycards('H') >= 2 or (keycards('H') >= 1 and queen('H'))))",
   "forcing": "ASK",
@@ -56206,7 +56226,7 @@
  },
  {
   "id": "ess.H.4H",
-  "seq": "1H 2H 2NT 3C|3D|3H|4C|4D",
+  "seq": "1H 2H 2NT 3C|3D|4C|4D",
   "call": "4H",
   "cond": "true",
   "forcing": "SO",

@@ -181,6 +181,31 @@ func TestOvercallsAfterSimpleRaise(t *testing.T) {
 	}
 }
 
+// TestDeclinedGameTry: 1M – 2M – 2NT is a try with 16-17 HLD, so opener
+// passes the minimum answer and bids game over a maximum one.
+func TestDeclinedGameTry(t *testing.T) {
+	rs := loadTestRules(t)
+	for name, c := range map[string]struct{ hand, seq, want string }{
+		"♠ : essai":     {"AKJ72.K5.Q72.J76", "1S 2S", "2NT"},
+		"♠ : minimum":   {"Q53.J65.K972.J76", "1S 2S 2NT", "3S"},
+		"♠ : décliné":   {"AKJ72.K5.Q72.J76", "1S 2S 2NT 3S", "P"},
+		"♠ : maximum":   {"AKJ72.K5.Q72.J76", "1S 2S 2NT 3D", "4S"},
+		"♥ : essai":     {"K5.AKJ72.Q72.J76", "1H 2H", "2NT"},
+		"♥ : décliné":   {"K5.AKJ72.Q72.J76", "1H 2H 2NT 3H", "P"},
+		"♥ : maximum":   {"K5.AKJ72.Q72.J76", "1H 2H 2NT 3C", "4H"},
+		"♠ : maximum ♣": {"AKJ72.K5.Q72.J76", "1S 2S 2NT 4C", "4S"},
+	} {
+		d := mustParsePBN(t, "[Dealer \"N\"]\n[Vulnerable \"None\"]\n[Deal \"N:"+completeDeal(c.hand)+"\"]")
+		got := ""
+		if r := rs.choose(strings.Fields(c.seq), newFeatures(d.Hands[0]), nil, ""); r != nil {
+			got = r.CallText
+		}
+		if got != c.want {
+			t.Errorf("%s : %q, attendu %q", name, got, c.want)
+		}
+	}
+}
+
 // TestCompetitionAroundNotrump: responder goes on after his Rubensohl
 // transfer, and the partner of a 2M overcall over 1NT can raise.
 func TestCompetitionAroundNotrump(t *testing.T) {
